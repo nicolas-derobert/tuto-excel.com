@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="fr" prefix="og: http://ogp.me/ns#"><!-- InstanceBegin template="/Templates/modele-imbrique.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<meta charset="UTF-8">
+<!-- Global site tag (gtag.js) - Google Analytics --> 
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FEBNGPJW3"></script> 
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-2FEBNGPJW3');
+</script> 
+
+<!-- Annonces automatiques Google --> 
+<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script> 
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({
+          google_ad_client: "ca-pub-3848499406324603",
+          enable_page_level_ads: true
+     });
+</script> 
+<script defer src="javascript/messcripts.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- InstanceBeginEditable name="zone-attributs" -->
+<meta name="description" content="Il est possible de donner un nom à une cellule ou à un enemble de cellule. Ce mécanisme vous permettra d'accéder facilement à vos données.">
+<meta name="author" content="Nicolas Dérobert" />
+<meta property="og:site_name" content="tuto-excel.com" />
+<meta property="og:title" content="Utiliser les noms de cellule" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://tuto-excel.com/excel-nom-cellule.html" />
+<meta property="og:image" content="https://tuto-excel.com/img/logo/excel-reference.png" />
+<meta property="og:description" content="Il est possible de donner un nom à une cellule ou à un enemble de cellule. Ce mécanisme vous permettra d'accéder facilement à vos données.">
+<link rel="icon" href="img/tuto-excel-icone.ico">
+<title>Comment nommer les cellules dans Excel ?</title>
+<!-- InstanceEndEditable -->
+<!-- Font Awesome -->
+<!--<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">-->
+
+<!-- Bootstrap core CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-CuOF+2SnTUfTwSZjCXf01h7uYhfOBuxIhGKPbfEJ3+FqH/s6cIFN9bGr1HmAg4fQ" crossorigin="anonymous">
+
+<!-- CSS Bouton social -->
+<link rel="stylesheet" type="text/css" href="css/jssocials.css" />
+<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/jsSocials/1.5.0/jssocials-theme-flat.css" />
+<!-- Mon CSS -->
+<link rel="stylesheet" href="css/couleur.css">
+<link rel="stylesheet" href="css/structure.css">
+<link rel="stylesheet" href="css/tv.css">
+<link rel="stylesheet" href="css/neon.css">
+<!-- Pour la gestion des typographies -->
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Abel|Julius+Sans+One|Rubik+Mono+One|Aclonica|Caveat|Comfortaa|Courgette|Crimson+Text|Days+One|Inconsolata|Indie+Flower|Montserrat|Notable|Oswald|Poiret+One|Ranga|Special+Elite|Zilla+SlabBenchNine:300|Wire+One|Work+Sans:400|Yantramanav:100&display=swap" rel="stylesheet">
+
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+
+</head>
+<body>
+<div class="text-center"> <a class="navbar-brand  fw-bolder abel deuxem text-vert" href="../"> <img src="img/logo-site/tuto-excel-com.png" alt="Site tuto-excel.com" width="60px" loading="lazy" class="m-4"> Tuto-excel.com</a> </div>
+<nav class="navbar navbar-expand-lg">
+  <button class="navbar-toggler navbar-dark background-bleu shadow" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation"> <span class="navbar-toggler-icon navbar-dark background-bleu"> </span> </button>
+  <div class="collapse navbar-collapse" id="navbarsExampleDefault">
+    <ul class="nav navbar-nav">
+      <a href="../"> <span class="material-icons text-blanc ml-2 mr-2 mt-3"> home </span> </a>
+      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Généralités<b class="caret"></b></a>
+        <ul class="dropdown-menu multi-column columns-2">
+          <div class="row">
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vert">VERSIONS DE EXCEL</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="quel-abonnement-ou-licence-excel-choisir.html"> Quelle version choisir ?</a> </li>
+                </span>
+              </ul>
+            </div>
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vertclair">INTERFACE EXCEL</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-obtenir-aide-dans-excel.html"> <img  src="img/logo/excel-obtenir-aide-dans-excel.svg" class="img-fluid d-inline background-icone" alt=""> Aide dans Excel</a> </li>
+                <li> <a class="dropdown-item" href="excel-gerer-le-ruban-dans-excel.html"> <img  src="img/logo/excel-gerer-le-ruban-dans-excel.svg" class="img-fluid d-inline background-icone" alt=""> Gérer le ruban</a> </li>
+                <li> <a class="dropdown-item" href="excel-feuille-nom-onglet.html"> <img  src="img/logo/excel-feuille-nom-onglet.svg" class="img-fluid d-inline background-icone" alt=""> Renommer les feuilles</a> </li>
+                <li> <a class="dropdown-item" href="excel-feuille-couleur-onglet.html"> <img  src="img/logo/excel-feuille-couleur-onglet.svg" class="img-fluid d-inline background-icone" alt=""> Modifier la couleur des feuilles</a> </li>
+                <li> <a class="dropdown-item" href="excel-raccourcis-clavier-se-deplacer-naviguer-selectionner-dans-tableau.html"> <img  src="img/logo/excel-raccourcis-clavier-se-deplacer-naviguer-selectionner-dans-tableau.svg" class="img-fluid d-inline background-icone" alt=""> <strong></strong> Raccourcis clavier pour naviguer dans un tableau</a> </li>
+                </span>
+              </ul>
+            </div>
+          </div>
+        </ul>
+      </li>
+      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Les bases<b class="caret"></b></a>
+        <ul class="dropdown-menu multi-column columns-2">
+          <div class="row">
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vertclair">PREMIER NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-base-fonctionnement.html"> <img  src="img/logo/excel-base-fonctionnement.svg" class="img-fluid d-inline background-icone" alt=""> Premiers pas</a> </li>
+                <li> <a class="dropdown-item" href="excel-inserer-ligne.html"> <img  src="img/logo/excel-inserer-ligne.svg" class="img-fluid d-inline background-icone" alt=""> Insérer une ligne</a> </li>
+                <li> <a class="dropdown-item" href="excel-addition-cellules.html"> <img  src="img/logo/excel-addition-cellules.svg" class="img-fluid d-inline background-icone" alt=""> Réaliser une addition</a> </li>
+                <li> <a class="dropdown-item" href="excel-date.html"> <img  src="img/logo/excel-date.svg" class="img-fluid d-inline background-icone" alt=""> Les dates</a> </li>
+                <li> <a class="dropdown-item" href="excel-calendrier-2021.html"> <img  src="img/logo/excel-calendrier-2021.svg" class="img-fluid d-inline background-icone" alt=""> Calendrier avec Excel</a> </li>
+                </span>
+              </ul>
+            </div>
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vert">DEUXIEME NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-protection-cellules-classeurs.html"> <img  src="img/logo/excel-protection-cellules-classeurs.svg" class="img-fluid d-inline background-icone" alt=""> Protection de données</a> </li>
+                <li> <a class="dropdown-item" href="excel-liste-deroulante.html"> <img  src="img/logo/excel-liste-deroulante.svg" class="img-fluid d-inline background-icone" alt=""> Liste déroulante</a> </li>
+                <li> <a class="dropdown-item" href="excel-references-cellules.html"> <img  src="img/logo/excel-references-cellules.svg" class="img-fluid d-inline background-icone" alt=""> References de cellules</a> </li>
+                <li> <a class="dropdown-item" href="excel-nom-cellule.html"> <img  src="img/logo/excel-nom-cellule.svg" class="img-fluid d-inline background-icone" alt=""> Noms de cellules</a> </li>
+                <li> <a class="dropdown-item" href="excel-gerer-le-ruban-dans-excel.html"> <img  src="img/logo/excel-gerer-le-ruban-dans-excel.svg" class="img-fluid d-inline background-icone" alt=""> Raccourcis clavier</a> </li>
+                </span>
+              </ul>
+            </div>
+          </div>
+        </ul>
+      </li>
+      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Formules de calcul<b class="caret"></b></a>
+        <ul class="dropdown-menu multi-column columns-2">
+          <div class="row">
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vertclair">PREMIER NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-addition-cellules.html"> <img  src="img/logo/excel-addition-cellules.svg" class="img-fluid d-inline background-icone" alt=""> Réaliser une addition</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules.html"> <img  src="img/logo/excel-formules.svg" class="img-fluid d-inline background-icone" alt=""> Formules</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-nommees.html"> <img  src="img/logo/excel-formules-nommees.svg" class="img-fluid d-inline background-icone" alt=""> Formules nommées</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-matricielles.html"> <img  src="img/logo/excel-formules-matricielles.svg" class="img-fluid d-inline background-icone" alt=""> Formules matricielles</a> </li>
+                </span>
+              </ul>
+            </div>
+          </div>
+        </ul>
+      </li>
+      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Fonctions<b class="caret"></b></a>
+        <ul class="dropdown-menu multi-column columns-2">
+          <div class="row">
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vertclair">FONCTION TEXTE</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-formules-texte.html"> <img  src="img/logo/excel-formules-texte.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions text</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-extraire.html"> <img  src="img/logo/excel-formules-texte-extraire.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions pour extraire texte</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-modifier.html"> <img  src="img/logo/excel-formules-texte-modifier.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions pour modifier texte</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-supprimer.html"> <img  src="img/logo/excel-formules-texte-supprimer.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions pour supprimer textes</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-compter-nbcar.html"> <img  src="img/logo/excel-formules-texte-compter-nbcar.svg" class="img-fluid d-inline background-icone" alt=""> NBCAR</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-chercher-cherche.html"> <img  src="img/logo/excel-formules-texte-chercher-cherche.svg" class="img-fluid d-inline background-icone" alt=""> CHERCHE</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-chercher-trouve.html"> <img  src="img/logo/excel-formules-texte-chercher-trouve.svg" class="img-fluid d-inline background-icone" alt=""> TROUVE</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-extraire-gauche.html"> <img  src="img/logo/excel-formules-texte-extraire-gauche.svg" class="img-fluid d-inline background-icone" alt=""> GAUCHE</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-extraire-droite.html"> <img  src="img/logo/excel-formules-texte-extraire-droite.svg" class="img-fluid d-inline background-icone" alt=""> DROITE</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-extraire-stxt.html"> <img  src="img/logo/excel-formules-texte-extraire-stxt.svg" class="img-fluid d-inline background-icone" alt=""> STXT</a> </li>
+                </span>
+              </ul>
+            </div>
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vert">DEUXIEME NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-fonction.html"> <img  src="img/logo/excel-fonction.svg" class="img-fluid d-inline background-icone" alt=""> Fonction</a> </li>
+                <li> <a class="dropdown-item" href="excel-fonction-si.html"> <img  src="img/logo/excel-fonction-si.svg" class="img-fluid d-inline background-icone" alt=""> SI()</a> </li>
+                <li> <a class="dropdown-item" href="excel-fonction-somme-si.html"> <img  src="img/logo/excel-fonction-somme-si.svg" class="img-fluid d-inline background-icone" alt=""> SOMME.SI()</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-statistiques.html"> <img  src="img/logo/excel-formules-statistiques.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions statistiques</a> </li>
+                <li> <a class="dropdown-item" href="excel-recherchev.html"> <img  src="img/logo/excel-recherchev.svg" class="img-fluid d-inline background-icone" alt=""> RECHECHEV()</a> </li>
+                </span>
+              </ul>
+            </div>
+          </div>
+        </ul>
+      </li>
+      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Les graphiques<strong class="caret"></strong></a>
+        <ul class="dropdown-menu multi-column columns-2">
+          <div class="row">
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vertclair">PREMIER NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-graphique-selection-donnees.html"> <img  src="img/logo/excel-graphique-selection-donnees.svg" class="img-fluid d-inline background-icone" alt=""> Graphique Excel</a> </li>
+                </span>
+              </ul>
+            </div>
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vert">DEUXIEME NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-diagramme-gantt.html"> <img  src="img/logo/excel-diagramme-gantt.svg" class="img-fluid d-inline background-icone" alt=""> Diagramme de Gantt</a> </li>
+                </span>
+              </ul>
+            </div>
+          </div>
+        </ul>
+      </li>
+      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Tableau croisée dynamique<b class="caret"></b></a>
+        <ul class="dropdown-menu multi-column columns-2">
+          <div class="row">
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vertclair">PREMIER NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-tableau-croise-dynamique-calcul-somme-nombre-champs-de-valeurs.html"> <img  src="img/logo/excel-tableau-croise-dynamique-calcul-somme-nombre-champs-de-valeurs.svg" class="img-fluid d-inline background-icone" alt=""> Tableau croisé dynamique - Champs valeur</a> </li>
+                </span>
+              </ul>
+            </div>
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vert">DEUXIEME NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-tableau-croise-dynamique-calcul-champs-calcule.html"> <img  src="img/logo/excel-tableau-croise-dynamique-calcul-champs-calcule.svg" class="img-fluid d-inline background-icone" alt=""> Tableau croisé dynamique - Champs calculés</a> </li>
+                <li> <a class="dropdown-item" href="excel-diagramme-gantt.html"> <img  src="img/logo/excel-diagramme-gantt.svg" class="img-fluid d-inline background-icone" alt=""> Diagramme de Gantt</a> </li>
+                </span>
+              </ul>
+            </div>
+          </div>
+        </ul>
+      </li>
+      <!--<li class="dropdown">
+        <a href="#" class="" data-toggle="dropdown">Contact<b class="caret"></b></a>
+        <ul class="dropdown-menu multi-column">
+          <ul class="multi-column-dropdown">
+            <li>
+              <a class="dropdown-item" href="../contact.html">Contact</a>
+            </li>
+          </ul>
+        </ul>
+      </li>-->
+    </ul>
+  </div>
+
+</nav>
+<main role="main"> 
+  <div class="d-flex m-4 align-items-center justify-content-center flex-row"  > 
+    <!-- LEAN EN LIGNE--> 
+    <!--  <a class="w-25 m-1" href="https://www.leanenligne.com/link/ofJr5Q/KITGDP20?url=https%3A%2F%2Fwww.leanenligne.com%2Fcourse%2Fkit-gestion-de-projet"> <img class="w-75" src="../img/affiliation/affiliation.png" alt="Kit projet"/> </a> --> 
+    <div class="w-75 " >
+    <a class="" href="mailto:derobert.pro@gmail.com" ><img class="w-100 "src="img/affiliation/prestation.png" alt="Prestation conseil excel"/> </a> </div>
+    <!--<div class="row d-flex align-items-center background-vertmedian rounded">
+      <div class="col-12 col-sm-6"> 
+        <p><strong>🌟Accompagnement Sur-Mesure </strong>: De la question ponctuelle au parcours de formation complet, nous adaptons nos services à vos besoins.&nbsp;</p>
+        <p><strong>🔍Formations Ciblées</strong> : Accédez directement aux compétences essentielles, sans perte de temps.
+          
+        ⚡Réactivité Garantie : Obtenez des réponses en moins de 48 heures.&nbsp;</p>
+        <p><strong>🎁Votre Première Heure Offerte </strong>: Découvrez nos services sans engagement (Tarif suivant : 40€/heure).</p>
+        <p><strong>🚀Réservez votre session gratuite</strong> en m'envoyant un mail à <a class="" href="mailto:derobert.pro@gmail.com">derobert.pro@gmail.com</a></p>
+      </div>
+      <div class="col-12 col-sm-6"> <a class="" href="mailto:derobert.pro@gmail.com"><img src="../img/moi/nicolas.derobert-avec-bordure-et fond-vert.png" alt="Kit projet"/></a> </div>
+    </div>-->
+    <!----> 
+    
+  </div>
+  <!-- InstanceBeginEditable name="jumbotron" -->
+  <div class="jumbotron imagefond background-blanc">
+    <div class="row">
+      <div class="col-sm-2"></div>
+      <div class="col-sm-1 divlogo d-inline-block text-center">
+        <img  src="img/logo/excel-references-cellules.png" class="img-fluid d-inline" alt="Reference cellule Excel symbole dollar">
+      </div>
+      <div class="col-sm-6 vertical-center ">
+        <div class="container rounded">
+          <h1 class="text-center">Comment nommer les cellules dans Excel ?</h1>
+        </div>
+      </div>
+      <div class="col-sm-3">
+      </div>
+    </div>
+  </div>
+  <!-- InstanceEndEditable -->
+  <div class="container-fluid"> 
+    <div class="row container-principal"> <!-- InstanceBeginEditable name="colonne-gauche" -->
+      <div class="col-md-3 text-center"> </div>
+    <!-- InstanceEndEditable --><!--Mon commentaire--><!-- InstanceBeginEditable name="colonne-centrale" -->
+    <div class="col-md-7 mr-auto background-blanc">
+      <h2>Utiliser des noms</h2>
+      <h3>Découverte des noms</h3>
+      <p>Excel offre la possibilité de nommer différents éléments. Par exemple, vous pouvez nommer une cellule. </p>
+      <h4>Exemple</h4>
+      <h5>1. Sélectionner la cellule à nommer:</h5>
+      <p class="text-center">
+        <img src="img/excel/exelnom1.jpg" class="img-fluid d-inline" alt="Cellule nommée"  loading="lazy"/>
+      </p>
+      <h5>2. Ensuite, vous devez cliquer sur le bouton "Définir un nom" de l’onglet "Formule":</h5>
+      <p class="text-center">
+        <img src="img/excel/excelnom2.jpg" class="img-fluid d-inline" alt="Définir un nom de l’onglet Formule"  loading="lazy"/>
+      </p>
+      <h5>3. Indiquer le nom que vous souhaitez attribuer à la cellule "B2"</h5>
+      <p class="text-center">
+        <img src="img/excel/excelnom3.jpg" class="img-fluid d-inline" alt="Définir un nom" loading="lazy"/>
+      </p>
+      <p>Une autre solution consiste à taper directement le nom dans la zone nom. (liste déroulante à gauche de la barre formule)</p>
+      <p class="text-center">
+        <img src="img/excel/excelnom4.jpg" class="img-fluid d-inline" alt="Zone nom
+"  loading="lazy"/>
+      </p>
+      <p>L'utilisation des noms permet d'avoir des repères plus parlant qu'une référence de cellule tel que "$B$2".</p>
+      <p>Le nom "resultats" pourra ensuite avantageusement être utilisé dans le contexte suivant : </p>
+      <p class="text-center">
+        <img src="img/excel/excelnom6.jpg" class="img-fluid d-inline" alt="Réutilisation des noms dans une formule.
+"  loading="lazy"/>
+      </p>
+      <p>Cela équivaut à la formule suivante, avec l'avantage d'être beaucoup plus explicite.</p>
+      <p class="text-center">
+        <img src="img/excel/excelnom8.jpg" class="img-fluid d-inline" alt="Formule standard
+" loading="lazy"/>
+      </p>
+      <p>Dans les deux cas le résultat est le suivant : </p>
+      <p class="text-center">
+        <img src="img/excel/excelnom7.jpg" class="img-fluid d-inline" alt="Réutilisation des noms dans une formule -résultat
+" loading="lazy"/>
+      </p>
+      <h3>Création automatique de zones noms</h3>
+      <p>Excel permet de créer automatiquement des zones noms à partir des intitulés d'un tableau</p>
+      <p class="text-center">
+        <img src="img/excel/excelnom10.jpg" class="img-fluid d-inline" alt="Création automatique de zones noms"  loading="lazy"/>
+      </p>
+      <p class="text-center">
+        <img src="img/excel/excelnom9.jpg" class="img-fluid d-inline" alt="Création automatique de zones noms - boite de dialogue : Créer des noms à partir de la sélection
+" loading="lazy"/>
+      </p>
+      <p>Vous remarquez que la plage de cellules correspondant à la ligne hiver est nommé "Hiver"</p>
+      <p>Il en sera de même pour la plage de  cellules  de la colonne min qui sera nommée "min"</p>
+      <p class="text-center">
+        <img src="img/excel/excelnom11.jpg" class="img-fluid d-inline" alt="Création automatique de zones noms des lignes" loading="lazy"/>
+      </p>
+      <p>La somme des températures minimum sera obtenue par la formule suivante : <p class="text-center"> <img src="img/excel/excelnom12.jpg" class="img-fluid d-inline" alt="Création automatique de zones noms des colonnes
+" loading="lazy"/>
+      </p>
+      <p>Le résultat suivant s'affiche :</p>
+      <p class="text-center">
+        <img src="img/excel/excelnom13.jpg" class="img-fluid d-inline" alt="Création automatique de zones noms - résultat
+"  loading="lazy"/>
+      </p>
+      <h3>Les intersections des noms</h3>
+      <p>Il est possible de faire référence à l'intersection de 2 plages en utilisant l'opérateur intersection. L'opérateur intersection est en fait le caractère "espace".</p>
+      <p class="text-center">
+        <img src="img/excel/excelnom14.jpg" class="img-fluid d-inline" alt="Création automatique de zones noms - intersection des lignes et colonnes
+" loading="lazy"/>
+      </p>
+      <p>Le résultat affiché est effectivement la valeur "12".</p>
+      <p class="text-center">
+        <img src="img/excel/excelnom15.jpg" class="img-fluid d-inline" alt="Création automatique de zones noms - intersection des lignes et colonnes - résultat" loading="lazy"/>
+      </p>
+       <div class="card" >
+        <div class="card-header bg-gradient text-white background-bleu font-weight-bold"> <svg width="3em" height="3em" viewBox="0 0 16 16" class="bi bi-book-half" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+  <path fill-rule="evenodd" d="M8.5 2.687v9.746c.935-.53 2.12-.603 3.213-.493 1.18.12 2.37.461 3.287.811V2.828c-.885-.37-2.154-.769-3.388-.893-1.33-.134-2.458.063-3.112.752zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783z"/>
+</svg> <svg width="1.5em" height="1.5em" viewBox="0 0 16 16" class="bi bi-chevron-double-right" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+  <path fill-rule="evenodd" d="M3.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L9.293 8 3.646 2.354a.5.5 0 0 1 0-.708z"/>
+  <path fill-rule="evenodd" d="M7.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L13.293 8 7.646 2.354a.5.5 0 0 1 0-.708z"/>
+</svg> Pour en savoir plus, achetez ce livre !</div>
+        <div class="card-body align-content-center d-lg-inline-flex">
+          <div class="text-center">
+            <a target="_blank"  href="https://www.amazon.fr/gp/product/2753511829/ref=as_li_tl?ie=UTF8&camp=1642&creative=6746&creativeASIN=2753511829&linkCode=as2&tag=commentprogre-21&linkId=7a9099c1a70c841c3545f895dc732147"><img border="0" src="//ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&MarketPlace=FR&ASIN=2753511829&ServiceVersion=20070822&ID=AsinImage&WS=1&Format=_SL250_&tag=commentprogre-21" ></a>
+            <img src="//ir-fr.amazon-adsystem.com/e/ir?t=commentprogre-21&l=am2&o=8&a=2753511829" width="1" height="1" border="0" alt="" style="border:none !important; margin:0px !important;" loading="lazy"/>
+          </div>
+          <p class="card-text"><strong>Titre</strong> : Statistique descriptive et inférentielle avec Excel: Approche par l'exemple<br>
+            <strong>Auteur</strong> : Argentine Vidal <br>
+            <strong>Éditeur</strong> : Presses universitaires de Rennes, 2010 <br>
+            <strong>ISBN</strong> : 2868479537, 9782868479532 <br>
+            <strong>Longueur</strong> : 286 pages</p>
+        </div>
+      </div><!-- #BeginLibraryItem "/Library/Autres dossiers Excel.lbi" -->
+<h2 class="nocount">Ces dossiers pourraient vous intéresser</h2>
+      <p>Pour les curieux, voici d'autres tutos</p>
+      <div class="row row-cols-xl-7 row-cols-lg-5 row-cols-md-4 row-cols-sm-4 row-cols-3  m-auto">
+        <div class="col text-center">
+          <div class="card wall text-center block border-0">
+            <a href="excel-formules.html">
+            <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules dans Excel">
+            <img src="img/logo/excel-formules.svg" class="text-center d-inline background-icone" width="" alt="Formules dans Excel" >
+            </button>
+            </a>
+          </div>
+        </div>
+        <div class="col text-center">
+          <div class="card wall text-center block border-0">
+            <a href="excel-formules-texte.html">
+            <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules dans Excel pour le texte">
+            <img src="img/logo/excel-formules-texte.svg" class="text-center d-inline background-icone" width="" alt="Formules dans Excel pour le texte" >
+            </button>
+            </a>
+          </div>
+        </div>
+        <div class="col text-center">
+          <div class="card wall text-center block border-0">
+            <a href="excel-formules-texte-extraire.html">
+            <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules dans Excel pour extraire le texte">
+            <img src="img/logo/excel-formules-texte-extraire.svg" class="text-center d-inline background-icone" width="" alt="Formules dans Excel pour extraire le texte" >
+            </button>
+            </a>
+          </div>
+        </div>
+        <div class="col text-center">
+          <div class="card wall text-center block border-0">
+            <a href="excel-formules-texte-modifier.html">
+            <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules dans Excel pour modifier le texte">
+            <img src="img/logo/excel-formules-texte-modifier.svg" class="text-center d-inline background-icone" width="" alt="Formules dans Excel pour modifier le texte" >
+            </button>
+            </a>
+          </div>
+        </div>
+        <div class="col text-center">
+          <div class="card wall text-center block border-0">
+            <a href="excel-formules-texte-supprimer.html">
+            <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules dans Excel pour supprimer des éléments de texte">
+            <img src="img/logo/excel-formules-texte-supprimer.svg" class="text-center d-inline background-icone" width="" alt="Formules dans Excel pour supprimer des éléments de texte" >
+            </button>
+            </a>
+          </div>
+        </div>
+        <div class="col text-center">
+          <div class="card wall text-center block border-0">
+            <a href="excel-base-fonctionnement.html">
+            <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Base de Excel">
+            <img src="img/logo/excel-base-fonctionnement.svg" class="text-center d-inline background-icone" width="" alt="Base de Excel" >
+            </button>
+            </a>
+          </div>
+        </div>
+        <div class="col text-center">
+          <div class="card wall text-center block border-0">
+            <a href="excel-calendrier-2021.html">
+            <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Calendrier dans Excel">
+            <img src="img/logo/excel-calendrier-2021.svg" class="text-center d-inline background-icone" width="" alt="Calendrier dans Excel" >
+            </button>
+            </a>
+          </div>
+        </div>
+        <div class="col text-center">
+          <div class="card wall text-center block border-0">
+            <a href="excel-formules-matricielles.html">
+            <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules matricielles">
+            <img src="img/logo/excel-formules-matricielles.svg" class="text-center d-inline background-icone" width="" alt="Formules matricielles" >
+            </button>
+            </a>
+          </div>
+        </div>
+        <div class="col text-center">
+          <div class="card wall text-center block border-0">
+            <a href="excel-formules-statistiques.html">
+            <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules statistique dans Excel">
+            <img src="img/logo/excel-formules-statistiques.svg" class="text-center d-inline background-icone" width="" alt="Formules statistique dans Excel" >
+            </button>
+            </a>
+          </div>
+        </div>
+        <div class="col text-center">
+          <div class="card wall text-center block border-0">
+            <a href="excel-graphique-selection-donnees.html">
+            <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Graphiques dans Excel">
+            <img src="img/logo/excel-graphique-selection-donnees.svg" class="text-center d-inline background-icone" width="" alt="Graphiques dans Excel" >
+            </button>
+            </a>
+          </div>
+        </div>
+        <div class="col text-center">
+          <div class="card wall text-center block border-0">
+            <a href="excel-liste-deroulante.html">
+            <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Listes déroulantes dans Excel">
+            <img src="img/logo/excel-liste-deroulante.svg" class="text-center d-inline background-icone" width="" alt="Listes déroulantes dans Excel" >
+            </button>
+            </a>
+          </div>
+        </div>
+        <div class="col text-center">
+          <div class="card wall text-center block border-0">
+            <a href="excel-protection-cellules-classeurs.html">
+            <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Protections de cellules dans Excel">
+            <img src="img/logo/excel-protection-cellules-classeurs.svg" class="text-center d-inline background-icone" width="" alt="Protections de cellules dans Excel" >
+            </button>
+            </a>
+          </div>
+        </div>
+        <div class="col text-center">
+          <div class="card wall text-center block border-0">
+            <a href="excel-recherchev.html">
+            <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Fonctions recherchev() dans Excel">
+            <img src="img/logo/excel-recherchev.svg" class="text-center d-inline background-icone" width="" alt="Fonctions recherchev() dans Excel" >
+            </button>
+            </a>
+          </div>
+        </div>
+        <div class="col text-center">
+          <div class="card wall text-center block border-0">
+            <a href="excel-references-cellules.html">
+            <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Référence de cellules dans Excel">
+            <img src="img/logo/excel-references-cellules.svg" class="text-center d-inline background-icone" width="" alt="Référence de cellules dans Excel" >
+            </button>
+            </a>
+          </div>
+        </div>
+        <div class="col text-center">
+          <div class="card wall text-center block border-0">
+            <a href="excel-tableau-croise-dynamique-calcul-champs-calcule.html">
+            <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Tableau croisé dynamique dans Excel">
+            <img src="img/logo/excel-tableau-croise-dynamique-calcul-somme-nombre-champs-de-valeurs.svg" class="text-center d-inline background-icone" width="" alt="Tableau croisé dynamique dans Excel" >
+            </button>
+            </a>
+          </div>
+        </div>
+      </div><!-- #EndLibraryItem --></div>
+    <!-- InstanceEndEditable --> <!-- InstanceBeginEditable name="EditRegion4" -->
+      <div class="col-md-2 d-none d-md-block mr-auto background-blanc "></div>
+      <!-- InstanceEndEditable --></div>
+     </div>
+  <!-- /container --> 
+</main>
+<footer class="">
+  <nav class="navbar text-center row border-top">
+  </nav>
+</footer>
+<script>
+$(function () {
+  $('[data-toggle="tooltip"]').tooltip()
+})
+</script>
+<!-- Bootstrap core JavaScript
+    ================================================== -->
+<!-- Popper.js first, then Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-alpha3/dist/js/bootstrap.bundle.min.js" integrity="sha384-popRpmFF9JQgExhfw5tZT4I9/CI5e2QcuUZPOVXb1m7qUmeR2b50u+YFEYe1wgzy" crossorigin="anonymous"></script>
+<!--Lancement des pop up toast-->
+<script>
+$(document).ready(function(){
+  $('.toast').toast('show');
+});
+</script>
+</body>
+<!-- InstanceEnd --></html>

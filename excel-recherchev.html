@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="fr" prefix="og: http://ogp.me/ns#"><!-- InstanceBegin template="/Templates/modele-imbrique.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<meta charset="UTF-8">
+<!-- Global site tag (gtag.js) - Google Analytics --> 
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FEBNGPJW3"></script> 
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-2FEBNGPJW3');
+</script> 
+
+<!-- Annonces automatiques Google --> 
+<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script> 
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({
+          google_ad_client: "ca-pub-3848499406324603",
+          enable_page_level_ads: true
+     });
+</script> 
+<script defer src="javascript/messcripts.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- InstanceBeginEditable name="zone-attributs" -->
+<meta name="description" content="Apprenez à maîtriser la fonction RECHERCHEV dans Excel avec ce tutoriel détaillé incluant des exemples pratiques.">
+<meta name="author" content="Nicolas Dérobert" />
+<meta property="og:title" content="Fonction RECHERCHEV() - Etape pour apprnedre à l'utiliser ?" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://tuto-excel.com/excel-recherchev.html" />
+<meta property="og:image" content="https://tuto-excel.com/img/logo/excel-recherchev.png" />
+<meta property="og:description" content="Apprenez à maîtriser la fonction RECHERCHEV dans Excel avec ce tutoriel détaillé incluant des exemples pratiques.">
+<meta property="og:site_name" content="tuto-excel.com" />
+<link rel="icon" href="img/tuto-excel-icone.ico">
+<title>RECHERCHEV() - Tutoriel : Explications et Exemples Pratiques</title>
+<!-- InstanceEndEditable -->
+<!-- Font Awesome -->
+<!--<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">-->
+
+<!-- Bootstrap core CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-CuOF+2SnTUfTwSZjCXf01h7uYhfOBuxIhGKPbfEJ3+FqH/s6cIFN9bGr1HmAg4fQ" crossorigin="anonymous">
+
+<!-- CSS Bouton social -->
+<link rel="stylesheet" type="text/css" href="css/jssocials.css" />
+<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/jsSocials/1.5.0/jssocials-theme-flat.css" />
+<!-- Mon CSS -->
+<link rel="stylesheet" href="css/couleur.css">
+<link rel="stylesheet" href="css/structure.css">
+<link rel="stylesheet" href="css/tv.css">
+<link rel="stylesheet" href="css/neon.css">
+<!-- Pour la gestion des typographies -->
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Abel|Julius+Sans+One|Rubik+Mono+One|Aclonica|Caveat|Comfortaa|Courgette|Crimson+Text|Days+One|Inconsolata|Indie+Flower|Montserrat|Notable|Oswald|Poiret+One|Ranga|Special+Elite|Zilla+SlabBenchNine:300|Wire+One|Work+Sans:400|Yantramanav:100&display=swap" rel="stylesheet">
+
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+
+</head>
+<body>
+<div class="text-center"> <a class="navbar-brand  fw-bolder abel deuxem text-vert" href="../"> <img src="img/logo-site/tuto-excel-com.png" alt="Site tuto-excel.com" width="60px" loading="lazy" class="m-4"> Tuto-excel.com</a> </div>
+<nav class="navbar navbar-expand-lg">
+  <button class="navbar-toggler navbar-dark background-bleu shadow" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation"> <span class="navbar-toggler-icon navbar-dark background-bleu"> </span> </button>
+  <div class="collapse navbar-collapse" id="navbarsExampleDefault">
+    <ul class="nav navbar-nav">
+      <a href="../"> <span class="material-icons text-blanc ml-2 mr-2 mt-3"> home </span> </a>
+      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Généralités<b class="caret"></b></a>
+        <ul class="dropdown-menu multi-column columns-2">
+          <div class="row">
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vert">VERSIONS DE EXCEL</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="quel-abonnement-ou-licence-excel-choisir.html"> Quelle version choisir ?</a> </li>
+                </span>
+              </ul>
+            </div>
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vertclair">INTERFACE EXCEL</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-obtenir-aide-dans-excel.html"> <img  src="img/logo/excel-obtenir-aide-dans-excel.svg" class="img-fluid d-inline background-icone" alt=""> Aide dans Excel</a> </li>
+                <li> <a class="dropdown-item" href="excel-gerer-le-ruban-dans-excel.html"> <img  src="img/logo/excel-gerer-le-ruban-dans-excel.svg" class="img-fluid d-inline background-icone" alt=""> Gérer le ruban</a> </li>
+                <li> <a class="dropdown-item" href="excel-feuille-nom-onglet.html"> <img  src="img/logo/excel-feuille-nom-onglet.svg" class="img-fluid d-inline background-icone" alt=""> Renommer les feuilles</a> </li>
+                <li> <a class="dropdown-item" href="excel-feuille-couleur-onglet.html"> <img  src="img/logo/excel-feuille-couleur-onglet.svg" class="img-fluid d-inline background-icone" alt=""> Modifier la couleur des feuilles</a> </li>
+                <li> <a class="dropdown-item" href="excel-raccourcis-clavier-se-deplacer-naviguer-selectionner-dans-tableau.html"> <img  src="img/logo/excel-raccourcis-clavier-se-deplacer-naviguer-selectionner-dans-tableau.svg" class="img-fluid d-inline background-icone" alt=""> <strong></strong> Raccourcis clavier pour naviguer dans un tableau</a> </li>
+                </span>
+              </ul>
+            </div>
+          </div>
+        </ul>
+      </li>
+      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Les bases<b class="caret"></b></a>
+        <ul class="dropdown-menu multi-column columns-2">
+          <div class="row">
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vertclair">PREMIER NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-base-fonctionnement.html"> <img  src="img/logo/excel-base-fonctionnement.svg" class="img-fluid d-inline background-icone" alt=""> Premiers pas</a> </li>
+                <li> <a class="dropdown-item" href="excel-inserer-ligne.html"> <img  src="img/logo/excel-inserer-ligne.svg" class="img-fluid d-inline background-icone" alt=""> Insérer une ligne</a> </li>
+                <li> <a class="dropdown-item" href="excel-addition-cellules.html"> <img  src="img/logo/excel-addition-cellules.svg" class="img-fluid d-inline background-icone" alt=""> Réaliser une addition</a> </li>
+                <li> <a class="dropdown-item" href="excel-date.html"> <img  src="img/logo/excel-date.svg" class="img-fluid d-inline background-icone" alt=""> Les dates</a> </li>
+                <li> <a class="dropdown-item" href="excel-calendrier-2021.html"> <img  src="img/logo/excel-calendrier-2021.svg" class="img-fluid d-inline background-icone" alt=""> Calendrier avec Excel</a> </li>
+                </span>
+              </ul>
+            </div>
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vert">DEUXIEME NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-protection-cellules-classeurs.html"> <img  src="img/logo/excel-protection-cellules-classeurs.svg" class="img-fluid d-inline background-icone" alt=""> Protection de données</a> </li>
+                <li> <a class="dropdown-item" href="excel-liste-deroulante.html"> <img  src="img/logo/excel-liste-deroulante.svg" class="img-fluid d-inline background-icone" alt=""> Liste déroulante</a> </li>
+                <li> <a class="dropdown-item" href="excel-references-cellules.html"> <img  src="img/logo/excel-references-cellules.svg" class="img-fluid d-inline background-icone" alt=""> References de cellules</a> </li>
+                <li> <a class="dropdown-item" href="excel-nom-cellule.html"> <img  src="img/logo/excel-nom-cellule.svg" class="img-fluid d-inline background-icone" alt=""> Noms de cellules</a> </li>
+                <li> <a class="dropdown-item" href="excel-gerer-le-ruban-dans-excel.html"> <img  src="img/logo/excel-gerer-le-ruban-dans-excel.svg" class="img-fluid d-inline background-icone" alt=""> Raccourcis clavier</a> </li>
+                </span>
+              </ul>
+            </div>
+          </div>
+        </ul>
+      </li>
+      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Formules de calcul<b class="caret"></b></a>
+        <ul class="dropdown-menu multi-column columns-2">
+          <div class="row">
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vertclair">PREMIER NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-addition-cellules.html"> <img  src="img/logo/excel-addition-cellules.svg" class="img-fluid d-inline background-icone" alt=""> Réaliser une addition</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules.html"> <img  src="img/logo/excel-formules.svg" class="img-fluid d-inline background-icone" alt=""> Formules</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-nommees.html"> <img  src="img/logo/excel-formules-nommees.svg" class="img-fluid d-inline background-icone" alt=""> Formules nommées</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-matricielles.html"> <img  src="img/logo/excel-formules-matricielles.svg" class="img-fluid d-inline background-icone" alt=""> Formules matricielles</a> </li>
+                </span>
+              </ul>
+            </div>
+          </div>
+        </ul>
+      </li>
+      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Fonctions<b class="caret"></b></a>
+        <ul class="dropdown-menu multi-column columns-2">
+          <div class="row">
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vertclair">FONCTION TEXTE</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-formules-texte.html"> <img  src="img/logo/excel-formules-texte.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions text</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-extraire.html"> <img  src="img/logo/excel-formules-texte-extraire.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions pour extraire texte</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-modifier.html"> <img  src="img/logo/excel-formules-texte-modifier.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions pour modifier texte</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-supprimer.html"> <img  src="img/logo/excel-formules-texte-supprimer.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions pour supprimer textes</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-compter-nbcar.html"> <img  src="img/logo/excel-formules-texte-compter-nbcar.svg" class="img-fluid d-inline background-icone" alt=""> NBCAR</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-chercher-cherche.html"> <img  src="img/logo/excel-formules-texte-chercher-cherche.svg" class="img-fluid d-inline background-icone" alt=""> CHERCHE</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-chercher-trouve.html"> <img  src="img/logo/excel-formules-texte-chercher-trouve.svg" class="img-fluid d-inline background-icone" alt=""> TROUVE</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-extraire-gauche.html"> <img  src="img/logo/excel-formules-texte-extraire-gauche.svg" class="img-fluid d-inline background-icone" alt=""> GAUCHE</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-extraire-droite.html"> <img  src="img/logo/excel-formules-texte-extraire-droite.svg" class="img-fluid d-inline background-icone" alt=""> DROITE</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-extraire-stxt.html"> <img  src="img/logo/excel-formules-texte-extraire-stxt.svg" class="img-fluid d-inline background-icone" alt=""> STXT</a> </li>
+                </span>
+              </ul>
+            </div>
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vert">DEUXIEME NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-fonction.html"> <img  src="img/logo/excel-fonction.svg" class="img-fluid d-inline background-icone" alt=""> Fonction</a> </li>
+                <li> <a class="dropdown-item" href="excel-fonction-si.html"> <img  src="img/logo/excel-fonction-si.svg" class="img-fluid d-inline background-icone" alt=""> SI()</a> </li>
+                <li> <a class="dropdown-item" href="excel-fonction-somme-si.html"> <img  src="img/logo/excel-fonction-somme-si.svg" class="img-fluid d-inline background-icone" alt=""> SOMME.SI()</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-statistiques.html"> <img  src="img/logo/excel-formules-statistiques.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions statistiques</a> </li>
+                <li> <a class="dropdown-item" href="excel-recherchev.html"> <img  src="img/logo/excel-recherchev.svg" class="img-fluid d-inline background-icone" alt=""> RECHECHEV()</a> </li>
+                </span>
+              </ul>
+            </div>
+          </div>
+        </ul>
+      </li>
+      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Les graphiques<strong class="caret"></strong></a>
+        <ul class="dropdown-menu multi-column columns-2">
+          <div class="row">
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vertclair">PREMIER NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-graphique-selection-donnees.html"> <img  src="img/logo/excel-graphique-selection-donnees.svg" class="img-fluid d-inline background-icone" alt=""> Graphique Excel</a> </li>
+                </span>
+              </ul>
+            </div>
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vert">DEUXIEME NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-diagramme-gantt.html"> <img  src="img/logo/excel-diagramme-gantt.svg" class="img-fluid d-inline background-icone" alt=""> Diagramme de Gantt</a> </li>
+                </span>
+              </ul>
+            </div>
+          </div>
+        </ul>
+      </li>
+      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Tableau croisée dynamique<b class="caret"></b></a>
+        <ul class="dropdown-menu multi-column columns-2">
+          <div class="row">
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vertclair">PREMIER NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-tableau-croise-dynamique-calcul-somme-nombre-champs-de-valeurs.html"> <img  src="img/logo/excel-tableau-croise-dynamique-calcul-somme-nombre-champs-de-valeurs.svg" class="img-fluid d-inline background-icone" alt=""> Tableau croisé dynamique - Champs valeur</a> </li>
+                </span>
+              </ul>
+            </div>
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vert">DEUXIEME NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-tableau-croise-dynamique-calcul-champs-calcule.html"> <img  src="img/logo/excel-tableau-croise-dynamique-calcul-champs-calcule.svg" class="img-fluid d-inline background-icone" alt=""> Tableau croisé dynamique - Champs calculés</a> </li>
+                <li> <a class="dropdown-item" href="excel-diagramme-gantt.html"> <img  src="img/logo/excel-diagramme-gantt.svg" class="img-fluid d-inline background-icone" alt=""> Diagramme de Gantt</a> </li>
+                </span>
+              </ul>
+            </div>
+          </div>
+        </ul>
+      </li>
+      <!--<li class="dropdown">
+        <a href="#" class="" data-toggle="dropdown">Contact<b class="caret"></b></a>
+        <ul class="dropdown-menu multi-column">
+          <ul class="multi-column-dropdown">
+            <li>
+              <a class="dropdown-item" href="../contact.html">Contact</a>
+            </li>
+          </ul>
+        </ul>
+      </li>-->
+    </ul>
+  </div>
+
+</nav>
+<main role="main"> 
+  <div class="d-flex m-4 align-items-center justify-content-center flex-row"  > 
+    <!-- LEAN EN LIGNE--> 
+    <!--  <a class="w-25 m-1" href="https://www.leanenligne.com/link/ofJr5Q/KITGDP20?url=https%3A%2F%2Fwww.leanenligne.com%2Fcourse%2Fkit-gestion-de-projet"> <img class="w-75" src="../img/affiliation/affiliation.png" alt="Kit projet"/> </a> --> 
+    <div class="w-75 " >
+    <a class="" href="mailto:derobert.pro@gmail.com" ><img class="w-100 "src="img/affiliation/prestation.png" alt="Prestation conseil excel"/> </a> </div>
+    <!--<div class="row d-flex align-items-center background-vertmedian rounded">
+      <div class="col-12 col-sm-6"> 
+        <p><strong>🌟Accompagnement Sur-Mesure </strong>: De la question ponctuelle au parcours de formation complet, nous adaptons nos services à vos besoins.&nbsp;</p>
+        <p><strong>🔍Formations Ciblées</strong> : Accédez directement aux compétences essentielles, sans perte de temps.
+          
+        ⚡Réactivité Garantie : Obtenez des réponses en moins de 48 heures.&nbsp;</p>
+        <p><strong>🎁Votre Première Heure Offerte </strong>: Découvrez nos services sans engagement (Tarif suivant : 40€/heure).</p>
+        <p><strong>🚀Réservez votre session gratuite</strong> en m'envoyant un mail à <a class="" href="mailto:derobert.pro@gmail.com">derobert.pro@gmail.com</a></p>
+      </div>
+      <div class="col-12 col-sm-6"> <a class="" href="mailto:derobert.pro@gmail.com"><img src="../img/moi/nicolas.derobert-avec-bordure-et fond-vert.png" alt="Kit projet"/></a> </div>
+    </div>-->
+    <!----> 
+    
+  </div>
+  <!-- InstanceBeginEditable name="jumbotron" -->
+  <div class="jumbotron imagefond background-blanc">
+    <div class="row">
+      <div class="col-sm-2"></div>
+      <div class="col-sm-1 divlogo d-inline-block text-center">
+        <img  src="img/logo/excel-recherchev.svg" class="img-fluid d-inline background-icone" alt="La fonction Recherchev
+">
+      </div>
+      <div class="col-sm-6 vertical-center ">
+        <div class="container rounded">
+          <h1 class="text-center">Comment utiliser la fonction RechercheV(....) ?</h1>
+        </div>
+      </div>
+      <div class="col-sm-3">
+      </div>
+    </div>
+  </div>
+  <!-- InstanceEndEditable -->
+  <div class="container-fluid"> 
+    <div class="row container-principal"> <!-- InstanceBeginEditable name="colonne-gauche" -->
+      <div class="col-md-3 text-center"><!-- #BeginLibraryItem "/Library/Liste fonctions - vertical.lbi" --><ul class="list-group liensbasdepages liensverticaux text-start">
+          <p class="dropdown-header ">FONCTION TEXTE</p>
+          <a  class="list-group-item list-group-item-action"  href="excel-formules-texte.html">
+          <img  src="img/logo/excel-formules-texte.png" class="background-icone" alt="">
+          Fonctions text</a>
+          <a  class="list-group-item list-group-item-action"  href="excel-formules-texte-extraire.html">
+          <img  src="img/logo/excel-formules-texte-extraire.png" class="background-icone" alt="">
+          Fonctions pour extraire texte</a>
+          <a  class="list-group-item list-group-item-action"  href="excel-formules-texte-modifier.html">
+          <img  src="img/logo/excel-formules-texte-modifier.png" class="background-icone" alt="">
+          Fonctions pour modifier texte</a>
+          <a  class="list-group-item list-group-item-action"  href="excel-formules-texte-supprimer.html">
+          <img  src="img/logo/excel-formules-texte-supprimer.png" class="background-icone" alt="">
+          Fonctions pour supprimer textes</a>
+          <a  class="list-group-item list-group-item-action"  href="excel-formules-texte-compter-nbcar.html">
+          <img  src="img/logo/excel-formules-texte-compter-nbcar.png" class="background-icone" alt="">
+          NBCAR</a>
+          <a  class="list-group-item list-group-item-action"  href="excel-formules-texte-chercher-cherche.html">
+          <img  src="img/logo/excel-formules-texte-chercher-cherche.png" class="background-icone" alt="">
+          CHERCHE</a>
+          <a  class="list-group-item list-group-item-action"  href="excel-formules-texte-chercher-trouve.html">
+          <img  src="img/logo/excel-formules-texte-chercher-trouve.png" class="background-icone" alt="">
+          TROUVE</a>
+          <a  class="list-group-item list-group-item-action"  href="excel-formules-texte-extraire-gauche.html">
+          <img  src="img/logo/excel-formules-texte-extraire-gauche.png" class="background-icone" alt="">
+          GAUCHE</a>
+          <a  class="list-group-item list-group-item-action"  href="excel-formules-texte-extraire-droite.html">
+          <img  src="img/logo/excel-formules-texte-extraire-droite.png" class="background-icone" alt="">
+          DROITE</a>
+          <a  class="list-group-item list-group-item-action"  href="excel-formules-texte-extraire-stxt.html">
+          <img  src="img/logo/excel-formules-texte-extraire-stxt.png" class="background-icone" alt="">
+          STXT</a>
+         
+          <p class="dropdown-header ">DEUXIEME NIVEAU</p>
+          <a  class="list-group-item list-group-item-action"  href="excel-fonction.html">
+          <img  src="img/logo/excel-fonction.png" class="background-icone" alt="">
+          Fonction</a>
+          <a  class="list-group-item list-group-item-action"  href="excel-fonction-si.html">
+          <img  src="img/logo/excel-fonction-si.png" class="background-icone" alt="">
+          Fonction SI()</a>
+          <a  class="list-group-item list-group-item-action"  href="excel-fonction-somme-si.html">
+          <img  src="img/logo/excel-fonction-somme-si.png" class="background-icone" alt="">
+          Fonction SOMME.SI()</a>
+          <a  class="list-group-item list-group-item-action"  href="excel-formules-statistiques.html">
+          <img  src="img/logo/excel-formules-statistiques.png" class="background-icone" alt="">
+          Fonctions statistiques</a>
+          <a  class="list-group-item list-group-item-action"  href="excel-recherchev.html">
+          <img  src="img/logo/excel-recherchev.png" class="background-icone" alt="">
+          Fonction rechercheV()</a>
+    
+        </ul><!-- #EndLibraryItem --></div>
+      <!-- InstanceEndEditable --><!--Mon commentaire--><!-- InstanceBeginEditable name="colonne-centrale" -->
+      <div class="col-md-7 mr-auto background-blanc">
+        <div class="row">
+          <div class="col-sm-6">
+            <div class="mescadresvertclair">
+              <p class="titrecadre">Contenu de la page</p>
+              <ul class="bulletspecial2">
+                <li><strong>Un exemple</strong> très simple pour comprendre le fonctionnement de la fonction RECHERCHEV() </li>
+                <li><strong>Explication très claire</strong> avec un code couleur pour vous aider à retrouver les éléments de la formule.</li>
+                <li>Un&nbsp;
+                  <a href="fichiers/excel/recherchev.xlsx">fichier à télécharger</a>
+                  en guise d'exemple.</li>
+              </ul>
+            </div>
+            <h2>À quoi sert la fonction RECHERCHEV ?</h2>
+            <p><strong>RECHERCHEV() </strong>est une <strong>fonction</strong> permettant de rechercher et d'extraire les données d'une colonne spécifique dans une table. Elle permet d'utiliser Excel comme une base de données.</p>
+          </div>
+          <div class="col-sm-6">
+            <!--            <div class="monitor">
+              <div class="monitorscreen">
+                <video  autoplay controls>
+                  <source src="video/recherchev/recherche-v-excel-mode-emploi.mp4" type="video/mp4" >
+                </video>
+              </div>
+            </div>-->
+            <h2 class="m-0">Tuto en vidéo de la fonction rechercheV()</h2>
+            <p class="lead">Comprendre la rechercheV en 37 secondes.</p>
+            <div class="laptop-wrapper">
+              <div class="laptop-screen-frame">
+                <div class="laptop-screen-content">
+                  <video  controls muted>
+                    <source src="video/recherchev/recherche-v-excel-mode-emploi.mp4" type="video/mp4" >
+                  </video>
+                </div>
+              </div>
+              <div class="laptop-body">
+                <div class="laptop-button">
+                </div>
+              </div>
+              <div class="laptop-base">
+              </div>
+            </div>
+            <div class="containerscreen">
+              <div class="laptop">
+                <div class="screen">
+                </div>
+              </div>
+            </div>
+         <div class="mescadresblanc">
+          <p class="titrecadre">Fonction</p>
+          <p class="specialelite">RECHERCHEV(<strong class="text-bleu">valeur_cherchée</strong>, <strong class="text-jaune">table_matrice</strong>, <strong class="text-rouge">no_index_col</strong>, <strong class="text-vert">valeur_proche (facultatif)</strong>) </p>
+        </div> </div>
+        </div>
+        <h2>Comprendre la fonction RECHERCHEV avec un exemple</h2>
+        <div class="row">
+          <div class="col-sm-5">
+            <div class="mescadresblanc">
+              <p class="titrecadre">Vue globale</p>
+              <p>En général, deux tableaux coexistent.</p>
+              <p>Vous devez identifier dans votre situation : </p>
+              <ul>
+                <li>Le <strong class="badge bleubadge jaune text-dark">tableau source</strong> (là où on va chercher des informations)</li>
+                <li>Le&nbsp;
+                  <strong class="badge bleubadge bleu text-dark">tableau de restitution</strong> (là où on veut ajouter des nouvelles informations)</li>
+              </ul>
+            </div>
+
+          </div>
+          <div class="col-sm-7">
+            <div class="text-center">
+              <img src="img/excel/recherchev/recherchev-tableau-exemple-fonctionnement-etape.png" class="img-fluid d-inline" alt="Fonctionnement de la fonction recherchev dans Excel avec un exemple
+" loading="lazy"/>
+            </div>
+          </div>
+        </div><h3>Cas réel </h3>
+              <p><strong>Le tableau source </strong>: Dans notre exemple, nous avons à notre disposition un tableau contenant un <strong class="badge bleubadge jaune text-dark">tableau source</strong> associant la population à un pays. </p>
+              <p><strong>Objectif</strong> : est de récupérer automatiquement ces valeurs pour 4 pays dans un <strong class="badge bleubadge bleu text-dark">tableau de restitution</strong>. <br>
+                Plutôt que de rechercher ces valeurs manuellement, nous utilisons ici la fonction recherchev().</p>
+              <p class=""><strong>Note</strong> : La cellule dans laquelle sera saisie la fonction RECHERCHEV est en <strong class="text-danger">rouge</strong>.</p>
+        <h2>Etapes pour utiliser la fonction rechercheV()</h2>
+        <p>La fonction <strong>rechercheV</strong> est composée de quatre éléments que nous allons découvrir à l'aide d'un exemple.
+          Voici comment elle se présente : <br>
+        </p>
+        
+        <p>Nous allons appliquer la fonction rechercheV() en suivant les 4 étapes suivantes : </p>
+        <ol class="list-numbered">
+          <li>          <p><strong>Indiquer  </strong> : "<strong class="text-bleu">Valeur_cherchée</strong>"</p> <div class="row"><div class="col-sm-6"><p>La valeur cherchée est le premier argument de la fonction. Il faut indiquer la valeur que l'on recherche. Cette valeur dans notre exemple se trouve dans la première colonne du <strong class="badge bleubadge bleu text-dark">tableau de restitution</strong>.</p></div><div class="col-sm-6"><div class="mescadresblanc">
+              <p class="titrecadre">Fonction</p>
+              <p class="specialelite zeroneufem  m-3">RECHERCHEV(<strong class="text-bleu">valeur_cherchée</strong>, <strong>table_matrice</strong>, <strong>no_index_col</strong>, <strong>valeur_proche (facultatif)</strong></p>
+            </div></div></div>
+            
+            
+            <div class="text-center">
+              <img src="img/excel/recherchev/recherchev-tableau-exemple-fonctionnement-etape1.png" class="img-fluid d-inline" alt="Fonction recherchev -
+valeur recherchée" loading="lazy"/>
+            </div>
+          </li>
+          <li>
+            <p><strong>Renseigner</strong> : "<strong class="text-jaune">table_matrice</strong>"</p><div class="row"><div class="col-sm-6"><p>La 'table_matrice' fait référence au tableau source à partir duquel extraire une valeur. Il faut obligatoirement indiquer une plage de cellules répartie sur au moins 2 colonnes.</p></div><div class="col-sm-6"><div class="mescadresblanc">
+              <p class="titrecadre">Fonction</p>
+              <p class="specialelite zeroneufem  m-3">RECHERCHEV(<strong>valeur_cherchée</strong>, <strong class="text-jaune">table_matrice</strong>, <strong>no_index_col</strong>, <strong>valeur_proche (facultatif)</strong></p>
+            </div></div></div>
+            
+            
+            <div class="text-center">
+              <img src="img/excel/recherchev/recherchev-tableau-exemple-fonctionnement-etape2.png" class="img-fluid d-inline" alt="Fonction recherchev -
+table matrice" loading="lazy"/>
+            </div>
+            <p class="note-astuce"> Il arrive parfois que de nouvelles lignes s'ajoutent à votre <strong class="badge bleubadge jaune text-dark">tableau source</strong>. <br>
+              Si vous indiquez une zone spécifique tel que "A3:B26", la nouvelle ligne que vous allez ajouter en ligne 27 ne sera pas prises en compte. Pour remédier à cela, il est préférable de sélectionner des colonnes complètes. <br>
+              Il faut alors remplacer "A3:B26" par "A:B" .</p>
+            <p class="note-attention"> La première colonne de la plage sélectionnée doit contenir la valeur où est recherchée la correspondance.</p>
+           
+          </li>
+          <li>
+            <p><strong>Renseigner</strong> : "<strong class="text-rouge">no_col_index</strong>"</p><div class="row"><div class="col-sm-6"><p>Dans cette zone il faut indiquer un numéro, il s'agit donc d'utiliser un <strong>nombre entier</strong>. Ce nombre entier indique le numéro de la colonne de la table à partir de laquelle extraire une valeur. </p></div><div class="col-sm-6"><div class="mescadresblanc">
+              <p class="titrecadre">Fonction</p>
+              <p class="specialelite zeroneufem  m-3">RECHERCHEV(<strong>valeur_cherchée</strong>, <strong>table_matrice</strong>, <strong class="text-rouge">no_index_col</strong>, <strong>valeur_proche (facultatif)</strong>) </p>
+            </div></div></div>
+            
+            
+            <div class="text-center">
+              <img src="img/excel/recherchev/recherchev-tableau-exemple-fonctionnement-etape3.png" class="img-fluid d-inline" alt="Fonction recherchev -
+no_col_index" loading="lazy"/>
+            </div>
+            <p class="note-attention">Dans cet exemple, la comptabilisation est simple puisque le tableau a 2 colonnes. La valeur que l'on souhaite receuillir est localisée dans la seconde colonne. <br> Si le tableau a de<strong> nombreuses colonnes</strong> et que le résultat est dans une colonne éloignée, prenez le temps de <strong>compter</strong> consciencieusement le nombre de colonnes qui séparent la colonne de la valeur recherchée de la colonne de la valeur à retourner.</p>
+          </li>
+          <li>
+            <p><strong>Renseigner </strong> : "<strong class="text-vert">Valeur proche</strong>"</p><div class="row"><div class="col-sm-6"><p>La valeur proche peut prendre les valeurs <strong>VRAI</strong> ou <strong>FAUX</strong>. </p>
+            <ul>
+              <li>VRAI = correspondance approximative (par défaut).</li>
+              <li>FAUX = correspondance exacte.</li>
+            </ul></div><div class="col-sm-6"><div class="mescadresblanc">
+              <p class="titrecadre">Fonction</p>
+              <p class="specialelite zeroneufem  m-3">RECHERCHEV(<strong>valeur_cherchée</strong>, <strong>table_matrice</strong>, <strong>no_index_col</strong>, <strong class="text-vert">valeur_proche (facultatif)</strong>) </p>
+            </div></div></div>
+            
+            
+            <div class="text-center">
+              <img src="img/excel/recherchev/recherchev-tableau-exemple-fonctionnement-etape4.png" class="img-fluid d-inline" alt="Fonction recherchev -
+valeur_proche (facultatif)" loading="lazy"/>
+            </div>
+            <p><strong>Conseil</strong> : Utilisez de préférence la <strong>correspondance absolue</strong>. ( FAUX ) La correspondance approximative (VRAI) est à utiliser, en générale, si vous travaillez avec des nombres et qu'une approximation est acceptable pour vous.</p>
+          </li>
+        </ol>
+        <h2>Résultat de la fonction recherchev()</h2>
+        <div class="text-center">
+          <img src="img/excel/recherchev/recherchev-tableau-exemple-fonctionnement-etape5.png" class="img-fluid d-inline" alt="Fonction recherchev " loading="lazy"/>
+        </div>
+        <h3>Remplir une colonne complète avec la fonction recherchev</h3>
+        <p>Vous pouvez remplir les 3 cellules suivantes en recopiant la formule. Si vous n'avez pas sélectionner la colonne complète, veillez à convertir les cellules en
+          <a href="excel-references-cellules.html">référence absolue</a>
+          .</p>
+        <p class="note-astuce"> Lorsque vous avez saisi le code suivant : "=MAJUSCULE(A1), en appuyant sur la touche <kbd>F4</kbd> vous obtiendrez automatiquement le résultat suivant "=MAJUSCULE($A$1)" en référence absolue.</p>
+        <p>Vous devez obtenir le résultat ci-dessous.</p>
+        <div class="text-center">
+          <img src="img/excel/recherchev/recherchev-tableau-exemple-fonctionnement-colonne-complete.png" class="img-fluid d-inline" alt="Remplir une colonne complète avec Recherchev
+" loading="lazy"/>
+        </div>
+        <p></p>
+        <p>Vous pouvez ensuite recopier la formule avec la poignée de recopie. (
+          <a href="excel-base-fonctionnement.html">Fonctionnement de Excel</a>
+          )</p>
+        <div class="text-center">
+          <img src="img/excel/recherchev/recherchev-tableau-exemple-fonctionnement-colonne-complete-etape2.png" class="img-fluid d-inline" alt="Colonne remplie avec une même fonction : Recherchev" loading="lazy"/>
+        </div>
+        <h2>Remarques </h2>
+        <p><strong>Note 1</strong> : La fonction RECHERCHEV recherche une valeur dans la première colonne d'un tableau, les résultats ne peuvent donc pas se situer à gauche de la colonne de recherche. </p>
+        <p><strong>Note 2</strong> : La fonction RECHERCHEV prend en charge la correspondance approximative et exacte, ainsi que les caractères génériques (* ?) pour les correspondances partielles. Le "V" signifie "vertical". </p>
+        <h2>Problèmes fréquents avec la fonction recherchev()</h2>
+        <h3>#n/a et rechechev</h3>
+        <p>Il est possible que : </p>
+        <ul>
+          <li>vous ayez oublié le 4<sup>ème</sup> paramètre</li>
+          <li>que votre recherche n'aboutisse pas </li>
+          <li>la référence de votre <strong class="badge bleubadge jaune text-dark">tableau source</strong> ne soit pas bloquée par une référence absolue </li>
+        </ul>
+        <h3>La valeur retournée n'est pas la bonne</h3>
+        <p>Si certaines colonnes sont masquées, il est possible que nous oublions de comptabiliser certaines colonnes. Ainsi le 3<sup>ème</sup> paramètre est faux. </p>
+          <h2>Pour aller plus loin avec des ressources externes</h2><p>Voici quelques ressources supplémentaires en anglais sur la fonction RECHERCHEV (VLOOKUP en anglais) dans Excel :</p>
+<ul>
+    <li><a href="https://support.microsoft.com/en-us/office/vlookup-function-0bbc8083-26fe-4963-8ab8-93a18ad188a1" target="_blank" rel="noopener noreferrer">Microsoft Support : Tutoriel sur la fonction VLOOKUP</a></li>
+    <li><a href="https://www.excel-easy.com/examples/vlookup.html" target="_blank" rel="noopener noreferrer">Excel Easy : Comment utiliser la fonction VLOOKUP dans Excel</a></li>
+</ul>
+        <!-- <p>RECHERCHEV est conçu pour récupérer des données dans une table organisée en lignes verticales, chaque ligne représentant un nouvel enregistrement. Le "V" dans RECHERCHEV signifie vertical:
+          
+          RECHERCHEV est pour les données verticales
+          
+          Si vous avez des données organisées horizontalement, utilisez la fonction HLOOKUP.
+          
+          RECHERCHEV semble juste
+          RECHERCHEV nécessite une table de recherche avec des valeurs de recherche dans la colonne la plus à gauche. Les données que vous souhaitez récupérer (valeurs de résultat) peuvent apparaître dans n’importe quelle colonne à droite:
+          
+          RECHERCHEV ne peut que regarder vers la droite
+          
+          RECHERCHEV récupère les données en fonction du numéro de colonne
+          Lorsque vous utilisez RECHERCHEV, imaginez que chaque colonne du tableau soit numérotée, en commençant par la gauche. Pour obtenir une valeur d'une colonne particulière, indiquez simplement le nombre approprié en tant qu '"index de colonne":
+          
+          Exemple de correspondance exacte avec RECHERCHEV
+          
+          = RECHERCHEV (H3, B4: E13,2, FALSE) // premier
+          = RECHERCHEV (H3, B4: E13,3, FALSE) // dernier
+          = RECHERCHEV (H3, B4: E13,4, FALSE) // email
+          RECHERCHEV a deux modes correspondants, exact et approximatif
+          RECHERCHEV a deux modes de correspondance: exact et approximatif, qui sont contrôlés par le 4ème argument, appelé "range_lookup". Définissez range_lookup sur FALSE pour forcer la correspondance exacte et TRUE pour une correspondance approximative.
+          
+          Important: range_lookup a la valeur TRUE par défaut. RECHERCHEV utilisera la correspondance approximative par défaut:
+          
+          = RECHERCHEV (valeur, table, colonne) // valeur par défaut, correspondance approximative
+          = RECHERCHEV (valeur, table, colonne, TRUE) // correspondance approximative
+          = RECHERCHEV (valeur, table, colonne, FALSE) // correspondance exacte
+          Exemple 1: correspondance exacte
+          Dans la plupart des cas, vous voudrez probablement utiliser RECHERCHEV en mode de correspondance exacte. Cela a du sens lorsque vous avez une clé unique à utiliser comme valeur de recherche, par exemple le titre du film dans ces données:
+          
+          RECHERCHEV correspondance exacte avec des films
+          
+          La formule dans H6 à l'année de recherche basée sur une correspondance exacte du titre du film est la suivante:
+          
+          = RECHERCHEV (H4, B5: E9,2, FALSE) // FALSE = correspondance exacte
+          Exemple 2: correspondance approximative
+          Vous voudrez utiliser le mode approximatif dans les cas où vous recherchez la meilleure correspondance, pas une correspondance exacte. Un exemple classique consiste à trouver le bon taux de commission basé sur un numéro de vente mensuel. Dans ce cas, vous voulez que RECHERCHEV vous obtienne la meilleure correspondance pour une valeur de recherche donnée. Dans l'exemple ci-dessous, la formule de D5 effectue une correspondance approximative pour récupérer la commission correcte.
+          
+          RECHERCHEV taux de commission de correspondance approximatif
+          
+          = RECHERCHEV (C5, $ G $ 5: $ H $ 10,2, VRAI) // VRAI = correspondance approximative
+          Remarque: vos données doivent être triées par ordre croissant par valeur de recherche lorsque vous utilisez le mode de correspondance approximative avec RECHERCHEV.
+          
+          En savoir plus sur RECHERCHEV:
+          
+          Exemples détaillés de RECHERCHEV
+          23 choses à savoir sur RECHERCHEV
+          Comment trouver le premier ou le dernier match
+          Autres notes
+          Range_lookup contrôle si la valeur doit correspondre exactement ou non. La valeur par défaut est TRUE = autoriser la correspondance non exacte.
+          Définissez range_lookup sur FALSE pour exiger une correspondance exacte et TRUE pour autoriser une correspondance non exacte.
+          Si range_lookup a la valeur TRUE (paramètre par défaut), une correspondance non exacte fera que la fonction RECHERCHEV correspond à la valeur la plus proche de la table qui est toujours inférieure à la valeur.
+          Lorsque range_lookup est omis, la fonction RECHERCHEV autorisera une correspondance non exacte, mais elle utilisera une correspondance exacte s'il en existe une.
+          Si range_lookup a la valeur TRUE (paramètre par défaut), assurez-vous que les valeurs de recherche de la première ligne du tableau sont triées par ordre croissant. Sinon, RECHERCHEV peut renvoyer une valeur incorrecte ou inattendue.
+          Si range_lookup vaut FALSE (nécessite une correspondance exacte), il n'est pas nécessaire de trier les valeurs de la première colonne de la table.</p>-->
+        <!-- #BeginLibraryItem "/Library/Livre-conseil-statistique-avec-exel.lbi" -->
+        <div class="container-neon-vert mescadreslivres">
+          <p class="d-lg-inline-flex titrecadre neon-vert-dynamique">Livre <br>
+            incontournable &rsaquo;&rsaquo;
+          </p>
+          <div class="align-content-center d-lg-inline-flex neon-vert-statique livre-references ">
+            <div class="text-center">
+              <a target="_blank"  href="https://www.amazon.fr/gp/product/2753511829/ref=as_li_tl?ie=UTF8&camp=1642&creative=6746&creativeASIN=2753511829&linkCode=as2&tag=commentprogre-21&linkId=d70d6e73d4148b951e3fe592595eb737">
+                <img border="0" src="//ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&MarketPlace=FR&ASIN=2753511829&ServiceVersion=20070822&ID=AsinImage&WS=1&Format=_SL160_&tag=commentprogre-21" >
+              </a>
+            </div>
+            <p class="text-start"><strong>Titre</strong> : Statistique descriptive et inférentielle avec Excel: Approche par l'exemple<br>
+              <strong>Auteur</strong> : Argentine Vidal <br>
+              <strong>Éditeur</strong> : Presses universitaires de Rennes, 2010 <br>
+              <strong>ISBN</strong> : 2868479537, 9782868479532 <br>
+              <strong>Longueur</strong> : 286 pages</p>
+          </div>
+        </div>
+        <!-- #EndLibraryItem -->
+<h2>Autres dossiers sur Excel</h2>
+        <p>Retrouvez d'autres dossiers pour vous aidez avec l'outil Excel</p>
+        <div class="row row-cols-xl-7 row-cols-lg-5 row-cols-md-4 row-cols-sm-4 row-cols-3  m-auto">
+          <div class="col text-center">
+            <div class="card wall text-center block border-0">
+              <a href="excel-formules.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules dans Excel">
+              <img src="img/logo/excel-formules.png" class="text-center d-inline" width="" alt="Formules dans Excel" >
+              </button>
+              </a>
+            </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0">
+              <a href="excel-formules-texte.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules dans Excel pour le texte">
+              <img src="img/logo/excel-formules-texte.png" class="text-center d-inline" width="" alt="Formules dans Excel pour le texte" >
+              </button>
+              </a>
+            </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0">
+              <a href="excel-formules-texte-extraire.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules dans Excel pour extraire le texte">
+              <img src="img/logo/excel-formules-texte-extraire.png" class="text-center d-inline" width="" alt="Formules dans Excel pour extraire le texte" >
+              </button>
+              </a>
+            </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0">
+              <a href="excel-formules-texte-modifier.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules dans Excel pour modifier le texte">
+              <img src="img/logo/excel-formules-texte-modifier.png" class="text-center d-inline" width="" alt="Formules dans Excel pour modifier le texte" >
+              </button>
+              </a>
+            </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0">
+              <a href="excel-formules-texte-supprimer.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules dans Excel pour supprimer des éléments de texte">
+              <img src="img/logo/excel-formules-texte-supprimer.png" class="text-center d-inline" width="" alt="Formules dans Excel pour supprimer des éléments de texte" >
+              </button>
+              </a>
+            </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0">
+              <a href="excel-base-fonctionnement.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Base de Excel">
+              <img src="img/logo/excel-base-fonctionnement.png" class="text-center d-inline" width="" alt="Base de Excel" >
+              </button>
+              </a>
+            </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0">
+              <a href="excel-calendrier-2021.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Calendrier dans Excel">
+              <img src="img/logo/excel-calendrier-2021.png" class="text-center d-inline" width="" alt="Calendrier dans Excel" >
+              </button>
+              </a>
+            </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0">
+              <a href="excel-formules-matricielles.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules matricielles">
+              <img src="img/logo/excel-formules-matricielles.png" class="text-center d-inline" width="" alt="Formules matricielles" >
+              </button>
+              </a>
+            </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0">
+              <a href="excel-formules-statistiques.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules statistique dans Excel">
+              <img src="img/logo/excel-formules-statistiques.png" class="text-center d-inline" width="" alt="Formules statistique dans Excel" >
+              </button>
+              </a>
+            </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0">
+              <a href="excel-graphique-selection-donnees.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Graphiques dans Excel">
+              <img src="img/logo/excel-graphique-selection-donnees.png" class="text-center d-inline" width="" alt="Graphiques dans Excel" >
+              </button>
+              </a>
+            </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0">
+              <a href="excel-liste-deroulante.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Listes déroulantes dans Excel">
+              <img src="img/logo/excel-liste-deroulante.png" class="text-center d-inline" width="" alt="Listes déroulantes dans Excel" >
+              </button>
+              </a>
+            </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0">
+              <a href="excel-protection-cellules-classeurs.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Protections de cellules dans Excel">
+              <img src="img/logo/excel-protection-cellules-classeurs.png" class="text-center d-inline" width="" alt="Protections de cellules dans Excel" >
+              </button>
+              </a>
+            </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0">
+              <a href="excel-recherchev.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Fonctions recherchev() dans Excel">
+              <img src="img/logo/excel-recherchev.png" class="text-center d-inline" width="" alt="Fonctions recherchev() dans Excel" >
+              </button>
+              </a>
+            </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0">
+              <a href="excel-references-cellules.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Référence de cellules dans Excel">
+              <img src="img/logo/excel-references-cellules.png" class="text-center d-inline" width="" alt="Référence de cellules dans Excel" >
+              </button>
+              </a>
+            </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0">
+              <a href="excel-tableau-croise-dynamique-calcul-champs-calcule.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Tableau croisé dynamique dans Excel">
+              <img src="img/logo/excel-tableau-croise-dynamique-calcul-champs-calcule.png" class="text-center d-inline" width="" alt="Tableau croisé dynamique dans Excel" >
+              </button>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- InstanceEndEditable --> <!-- InstanceBeginEditable name="EditRegion4" -->
+      <div class="abel d-none d-md-block mr-auto background-blanc"></div>
+      <!-- InstanceEndEditable --></div>
+     </div>
+  <!-- /container --> 
+</main>
+<footer class="">
+  <nav class="navbar text-center row border-top">
+  </nav>
+</footer>
+<script>
+$(function () {
+  $('[data-toggle="tooltip"]').tooltip()
+})
+</script>
+<!-- Bootstrap core JavaScript
+    ================================================== -->
+<!-- Popper.js first, then Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-alpha3/dist/js/bootstrap.bundle.min.js" integrity="sha384-popRpmFF9JQgExhfw5tZT4I9/CI5e2QcuUZPOVXb1m7qUmeR2b50u+YFEYe1wgzy" crossorigin="anonymous"></script>
+<!--Lancement des pop up toast-->
+<script>
+$(document).ready(function(){
+  $('.toast').toast('show');
+});
+</script>
+</body>
+<!-- InstanceEnd --></html>

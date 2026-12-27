@@ -1,0 +1,782 @@
+@charset "utf-8";
+.list-numbered > li:before {
+  background-color: rgba(10, 117, 60, 1.00);
+  color: #fff;
+}
+.list-unordered > li:before {
+  background-color: rgba(10, 117, 60, 1.00);
+  color: #fff;
+}
+.icon-legend {
+  color: rgba(10, 117, 60, 1.00);
+  background-color: rgba(225, 238, 247, 1.00);
+}
+.elementscles {
+  background-color: #FFFFFF;
+}
+.blockquote p {
+  font-family: 'Indie Flower', cursive;
+}
+.navbar-collapse {}
+.navbar-toggler-icon {
+  /* [disabled]color: rgba(255, 255, 255, 1.00); 
+    background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3e%3cpath stroke='rgba(255,255,255,1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");*/
+}
+.dropdown-toggle {
+  color: rgba(255, 255, 255, 1.00);
+}
+.navbar-toggler {
+  /* [disabled]border-color: rgba(13,161,82,1.00); */
+  border-style: solid;
+  -webkit-box-shadow: 1px 1px 6px 5px rgba(15, 190, 97, 1.00);
+  box-shadow: 1px 1px 6px 5px rgba(15, 190, 97, 1.00);
+  border-width: 1px;
+}
+.dropdown > a {
+  color: rgba(255, 255, 255, 1.00);
+}
+li.dropdown > a:hover {}
+.dropdown:hover {
+  background-color: rgba(33, 193, 100, 1.00);
+}
+.dropdown-header {
+  color: black;
+}
+.dropdown-item img {
+  box-shadow: 0 0px, 0 0px 0px rgba(0, 0, 0, 0.24);
+  -webkit-box-shadow: 0 0px, 0 0px 0px rgba(0, 0, 0, 0.24);
+}
+.navbar-collaps > ul > li > a {
+  color: white;
+}
+.navbar-collaps > ul > li > a:hover {
+  color: white;
+}
+.sous-section p {
+  background-color: rgba(255, 255, 255, 1.00);
+}
+.icon-legend {
+  color: rgba(10, 117, 60, 1.00);
+  background-color: rgba(225, 238, 247, 1.00);
+}
+.dropdown-menu {
+  background: linear-gradient(180deg, rgba(33, 193, 100, 1.00), 2%, rgba(255, 255, 255, 1.00) 4%) !important;
+  border-color: rgba(33, 193, 100, 1.00);
+}
+.dropdown-menu li a {
+  color: #333;
+}
+.dropdown-menu .divider {
+  background-color: #e5e5e5;
+}
+.multi-column-dropdown li a {
+  color: #333;
+}
+.multi-column-dropdown li a:hover {
+  color: #262626;
+  background-color: rgba(33, 193, 100, 1.00);
+}
+.panel {
+  background-color: #fff;
+  border: solid 1px #818181;
+  box-shadow: 0 6px 6px -6px #000;
+  background-image: linear-gradient(45deg, white 25%, lightblue, deepskyblue, deepskyblue, lightblue);
+}
+.speech {
+  background-color: #fff;
+  border: solid 2px #000;
+}
+.triangle-isosceles2 {
+  color: #000;
+  background: #f3961c; /* default background for browsers without gradient support */
+  /* css3 */
+  background: -webkit-gradient(linear, 0 0, 0 100%, from(rgba(19, 228, 117, 1.00)), to(rgba(199, 232, 213, 1.00)));
+  background: -moz-linear-gradient(rgba(19, 228, 117, 1.00), rgba(199, 232, 213, 1.00));
+  background: -o-linear-gradient(rgba(19, 228, 117, 1.00), rgba(199, 232, 213, 1.00));
+  background: linear-gradient(rgba(19, 228, 117, 1.00), rgba(199, 232, 213, 1.00));
+}
+.triangle-isosceles2:after {
+  border-color: rgba(199, 232, 213, 1.00) transparent;
+}
+.triangle-isosceles {}
+/* creates triangle */
+.triangle-isosceles:after {}
+.speech2 {
+  background-color: #fff;
+  border: solid 1px #000;
+}
+.text {
+  background-color: #fff;
+  border: solid 1px #000;
+}
+footer {
+  background-color: rgba(236, 236, 236, 1.00);
+}
+.navbar {
+  background-color: rgba(67, 143, 93, 1.00);
+}
+mark {
+  background-color: rgba(221, 231, 245, 1.00);
+}
+kbd {
+  background-color: rgba(70, 88, 110, 1.00);
+  -webkit-box-shadow: 1px 1px rgba(56, 73, 91, 1.00);
+  box-shadow: 1px 1px rgba(56, 73, 91, 1.00);
+}
+.caracteres {
+/*  background: -webkit-gradient(linear, 0 0, 0 100%, from(rgba(19, 228, 117, 1.00)), to(rgba(199, 232, 213, 1.00)));
+  background: -moz-linear-gradient(rgba(19, 228, 117, 1.00), rgba(16, 195, 100, 1.00));
+  background: -o-linear-gradient(rgba(19, 228, 117, 1.00), rgba(16, 195, 100, 1.00));
+  background: linear-gradient(rgba(19, 228, 117, 1.00), rgba(16, 195, 100, 1.00));*/
+	background-color: rgba(169, 219, 186, 1.00);
+  color: rgba(50, 50, 50, 1.00);
+  box-shadow: 0px 0px 0px rgba(67, 143, 93, 1.00) !important;
+  -webkit-box-shadow: 0px 0px 0px rgba(67, 143, 93, 1.00);
+}
+.titre-toast {
+  background: -webkit-gradient(linear, 0 0, 0 100%, from(rgba(19, 228, 117, 1.00)), to(rgba(199, 232, 213, 1.00)));
+  background: -moz-linear-gradient(rgba(19, 228, 117, 1.00), rgba(16, 195, 100, 1.00));
+  background: -o-linear-gradient(rgba(19, 228, 117, 1.00), rgba(16, 195, 100, 1.00));
+  background: linear-gradient(rgba(19, 228, 117, 1.00), rgba(16, 195, 100, 1.00));
+  color: white;
+}
+.fonctionengrand {
+  color: rgba(0, 0, 0, 1.00);
+  background: rgba(199, 232, 213, 1.00);
+  border-style: solid;
+  border-width: 0.04px;
+  border-color: rgba(134, 199, 164, 1.00);
+  box-shadow:1px 1px 3px rgba(99,183,138,1.00) !important;
+  -webkit-box-shadow: 1px 1px 3px rgba(99,183,138,1.00);
+}
+/*import*/
+h2::before {
+  background: rgba(67, 143, 93, 1.00);
+  border-radius: 5px 10px 0px 0px;
+  color: white;
+}
+h2, .h2 {
+color: rgba(67, 143, 93, 1.00);
+  background: rgba(199, 232, 213, 1.00);
+
+}
+h3::before {
+  background: rgba(67, 143, 93, 1.00);
+  border-radius: 5px 10px 0px 0px;
+  color: white;
+}
+h3, .h3 {
+	color: rgba(67, 143, 93, 1.00)
+}
+h4::before {
+  background: rgba(67, 143, 93, 1.00);
+  border-radius: 5px 10px 0px 0px;
+  color: white;
+}
+h4, .h4 {
+  color: rgba(67, 143, 93, 1.00);
+}
+h5::before {
+  background: rgba(67, 143, 93, 1.00);
+  border-radius: 5px 10px 0px 0px;
+  color: white;
+}
+h5, .h5 {
+  color: rgba(67, 143, 93, 1.00);
+}
+h6::before {
+  background: rgba(67, 143, 93, 1.00)r;
+  border-radius: 5px 10px 0px 0px;
+  color: white;
+}
+h6, .h6 {
+  color: rgba(67, 143, 93, 1.00);
+}
+
+.mescadresvertclair .titrecadre {
+  background-color: rgba(10, 117, 60, 1.00);
+  color: rgba(255, 255, 255, 1.00);
+}
+.mescadresrouge .titrecadre {
+  background-color: rgba(184, 78, 78, 1.00);
+  color: rgba(255, 255, 255, 1.00);
+}
+.mescadresblanc .titrecadre {
+  background-color: rgba(138, 152, 160, 1.00);
+  color: rgba(255, 255, 255, 1.00);
+}
+.mescadresvertclair .titre-cadre-sans-fond {
+  background-color: rgba(10, 117, 60, 1.00);
+  color: rgba(255, 255, 255, 1.00);
+}
+.mescadresrouge .titre-cadre-sans-fond {
+  background-color: rgba(184, 78, 78, 1.00);
+  color: rgba(255, 255, 255, 1.00);
+}
+.mescadresblanc .titre-cadre-sans-fond {
+    /* [disabled]background-color: rgba(255,255,255,1.00); */
+    border: thin solid rgba(239,239,239,1.00);
+    -webkit-box-shadow: 0.5px 0.5px 1px rgba(221,221,221,1.00);
+    box-shadow: 0.5px 0.5px 1px rgba(221,221,221,1.00);
+
+}
+
+.modal h5 {
+  color: rgba(0, 0, 0, 1.00);
+}
+main a {
+  color: chocolate;
+}
+main a:hover {
+  color: darkgoldenrod;
+}
+.blocmenu a {
+  color: black;
+}
+.bulletspecial li:before {
+  color: rgba(82, 102, 128, 1.00);
+}
+.bulletspecial2 li:before {
+  color: rgba(0, 176, 240, 1.00);
+}
+.img-fluid {
+/*  box-shadow: 0 1px 30px rgba(0, 0, 0, 0.12), 0 4px 4px rgba(0, 0, 0, 0.24);
+*/  background-color: white;
+}
+.container-reseau img {
+  box-shadow: 0 1px 30px rgba(0, 0, 0, 0.12), 0 4px 4px rgba(0, 0, 0, 0.24);
+}
+.mescadres {
+  background-color: rgba(227, 228, 232, 1.00);
+  border: thin solid #D1DCDD;
+}
+.mescadresblanc {
+    background-color: rgba(255, 255, 255, 1.00);
+    border: thin solid rgba(239,239,239,1.00);
+    -webkit-box-shadow: 2px 2px 1px rgba(216,216,216,1.00);
+    box-shadow: 2px 2px 1px rgba(216,216,216,1.00);
+}
+.mescadresrouge {
+  background-color: rgba(241, 160, 162, 1.00);
+  border: thin none rgba(250, 101, 110, 1.00);
+  -webkit-box-shadow: 0.2px 0.2px 0.6px rgba(160, 5, 15, 1.00);
+  box-shadow: 0.2px 0.2px 0.6px rgba(160, 5, 15, 1.00);
+}
+.mescadresvertclair {
+  background-color: rgba(227, 250, 237, 1.00);
+  border: thin none rgba(10, 117, 60, 1.00);
+  -webkit-box-shadow: 0.2px 0.2px 0.6px rgba(180, 242, 206, 1.00);
+  box-shadow: 0.2px 0.2px 0.6px rgba(180, 242, 206, 1.00);
+}
+.mescadresvertclair .card-header {
+  background-color: #00B0F0;
+  color: white
+}
+.mescadresvertclair .card-body {
+  background-color: rgba(255, 255, 255, 1.00);
+}
+.mescadresblanc h4, .mescadresblanc h3 {
+  border-color: rgba(202, 202, 202, 1.00);
+}
+.mescadresvertclair h4, .mescadresvertclair h3, .mescadresorangeclair h4, .mescadresorangeclair h3 {
+  background-color: white;
+  color: black;
+}
+.card .wall {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+}
+.card img {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+}
+.card:hover img {
+  box-shadow: 0 0 10px 3px rgba(11, 119, 174, 1.00)
+}
+.banierecote h2 {
+  text-shadow: 0px 0px 0.5px #000000;
+  color: #FFFFFF;
+}
+.list-group-item-action:hover {
+  background-image: linear-gradient(to right, rgba(67,143,93,1.00) 0%, rgba(67,143,93,1.00) 100%);
+	color: white;
+	border: none;
+}
+.list-group-item-action {
+border-radius: 0em;
+background-color: rgba(255,255,255,1.00);
+}
+.list-group-item-action:hover a {
+  color: white;
+}
+.bulletspecial li:before {
+  color: rgba(82, 102, 128, 1.00)
+}
+.bulletspecial2 li:before {
+  color: rgba(82, 102, 128, 1.00)
+}
+section #services li div {
+  color: rgba(255, 255, 255, 1.00);
+}
+section #services2 li {
+  color: rgba(255, 255, 255, 1.00);
+}
+section #services2 li div {
+  color: #74d4b3;
+}
+section .liste-reseaux li div {
+  color: #74d4b3;
+}
+div.linkedin a {
+  color: #fff;
+  border-color: rgba(0, 119, 181, 1.00);
+}
+div.linkedin {
+  border-color: rgba(0, 119, 181, 1.00);
+  background-color: rgba(0, 119, 181, 1.00);
+}
+div.facebook a {
+  color: #fff;
+  border-color: rgba(66, 103, 178, 1.00);
+}
+div.facebook {
+  border-color: rgba(66, 103, 178, 1.00);
+  background-color: rgba(66, 103, 178, 1.00);
+}
+div.mail a {
+  color: #fff;
+  border-color: rgba(127, 140, 141, 1.00);
+}
+div.mail {
+  border-color: rgba(127, 140, 141, 1.00);
+  background-color: rgba(127, 140, 141, 1.00);
+}
+div.pinterest a {
+  color: #fff;
+  border-color: rgba(227, 6, 15, 1.00);
+}
+div.pinterest {
+  border-color: rgba(227, 6, 15, 1.00);
+  background-color: rgba(227, 6, 15, 1.00);
+}
+/*Couleurs*/
+.grisblancclair {
+  background-color: rgba(236, 240, 241, 1.00)
+}
+.grisblanc {
+  background-color: rgba(189, 195, 199, 1.00)
+}
+.blanc {
+  border-radius: 0.1px;
+  background-color: rgba(255, 255, 255, 1.00)
+}
+.gris {
+  background-color: rgba(127, 140, 141, 1.00)
+}
+.grisclair {
+  background-color: rgba(149, 165, 166, 1.00)
+}
+.bleu {
+  background-color: rgba(0, 176, 240, 1.00)
+}
+.bleuclair {
+  background-color: rgba(221, 235, 247, 1.00)
+}
+.orange {
+  background-color: rgba(237, 125, 49, 1.00)
+}
+.orangeclair {
+  background-color: rgba(253, 228, 214, 1.00)
+}
+.bleugris {
+  background-color: rgba(82, 102, 128, 1.00)
+}
+.bleugrisclair {
+  background-color: rgba(237, 240, 244, 1.00)
+}
+.jaune {
+  background-color: rgba(255, 192, 0, 1.00)
+}
+.jauneclair {
+  background-color: rgba(255, 242, 204, 1.00)
+}
+.vert {
+  background-color: rgba(112, 160, 133, 1.00)
+}
+.vertclair {
+  background-color: rgba(226, 239, 218, 1.00)
+}
+.rouge {
+  color: rgba(226, 143, 143, 1.00)
+}
+.couleurexcel {
+  background-color: #1abc9c;
+  border-color: #16a085;
+}
+.couleurfondtresclair {
+  background-color: #D3E9FD
+}
+.couleurfondclair {
+  background-color: #486B8D
+}
+.couleurfond {
+  background-color: #244D73
+}
+/*textCouleurs */
+.text-noir {
+  color: rgba(0, 0, 0, 1.00)
+}
+.text-grisblancclair {
+  color: rgba(236, 240, 241, 1.00)
+}
+.text-grisblanc {
+  color: rgba(189, 195, 199, 1.00)
+}
+.text-blanc {
+  color: rgba(255, 255, 255, 1.00)
+}
+.text-gris {
+  color: rgba(127, 140, 141, 1.00)
+}
+.text-grisclair {
+  color: rgba(149, 165, 166, 1.00)
+}
+.text-bleu {
+  color: rgba(10, 117, 60, 1.00);
+}
+.text-bleuclair {
+  color: rgba(0, 164, 224, 1.00)
+}
+.text-bleugris {
+  color: rgba(123, 147, 177, 1.00)
+}
+.text-bleugrisfonce {
+  color: rgba(82, 102, 128, 1.00)
+}
+.text-bleugrisclair {
+  color: rgba(216, 223, 232, 1.00)
+}
+.text--bleugrisclairclair {
+  color: rgba(248, 249, 250, 1.00)
+}
+.text-orange {
+  color: rgba(244, 110, 19, 1.00)
+}
+.text-orangeclair {
+  color: rgba(253, 228, 214, 1.00)
+}
+.text-bleugris {
+  color: rgba(82, 102, 128, 1.00)
+}
+.text-bleugrisclair {
+  color: rgba(237, 240, 244, 1.00)
+}
+.text-jaune {
+  color: rgba(227, 176, 22, 1.00)
+}
+.text-jauneclair {
+  color: rgba(255, 242, 204, 1.00)
+}
+.text-vert {
+  color: rgba(10, 117, 60, 1.00)
+}
+.text-vertclair {
+  color: rgba(226, 239, 218, 1.00)
+}
+.text-rouge {
+  color: rgba(252, 0, 0, 1.00)
+}
+.text-marron {
+  color: rgba(155, 97, 39, 1.00)
+}
+/*borderCouleurs */
+.border-grisblancclair {
+  border-color: rgba(236, 240, 241, 1.00)
+}
+.border-grisblanc {
+  border-color: rgba(189, 195, 199, 1.00)
+}
+.border-blanc {
+  border-radius: 0.1px;
+  border-color: rgba(255, 255, 255, 1.00)
+}
+.border-gris {
+  border-color: rgba(127, 140, 141, 1.00)
+}
+.border-grisclair {
+  border-color: rgba(149, 165, 166, 1.00)
+}
+.border-bleu {
+  border-color: rgba(0, 176, 240, 1.00)
+}
+.border-bleuclair {
+  border-color: rgba(221, 235, 247, 1.00)
+}
+.border-orange {
+  border-color: rgba(237, 125, 49, 1.00)
+}
+.border-orangeclair {
+  border-color: rgba(253, 228, 214, 1.00)
+}
+.border-bleugris {
+  border-color: rgba(82, 102, 128, 1.00)
+}
+.border-bleugrisclair {
+  border-color: rgba(237, 240, 244, 1.00)
+}
+.border-jaune {
+  border-color: rgba(255, 192, 0, 1.00)
+}
+.border-jauneclair {
+  border-color: rgba(255, 242, 204, 1.00)
+}
+.border-vert {
+  border-color: rgba(112, 160, 133, 1.00)
+}
+.border-vertclair {
+  border-color: rgba(226, 239, 218, 1.00)
+}
+.border-rouge {
+  border-color: rgba(226, 143, 143, 1.00)
+}
+/*background Couleurs */
+.background-grisblancclair {
+  background-color: rgba(236, 240, 241, 1.00) !important
+}
+.background-grisblanc {
+  background-color: rgba(189, 195, 199, 1.00) !important
+}
+.background-blanc {
+  background-color: rgba(255, 255, 255, 1.00) !important
+}
+.zone-mode-operatoire {}
+.background-gris {
+  background-color: rgba(127, 140, 141, 1.00) !important
+}
+.background-vertfluodegrade {
+  background: -webkit-gradient(linear, 0 0, 0 100%, from(rgba(19, 228, 117, 1.00)), to(rgba(199, 232, 213, 1.00)));
+  background: -moz-linear-gradient(rgba(19, 228, 117, 1.00), rgba(199, 232, 213, 1.00));
+  background: -o-linear-gradient(rgba(19, 228, 117, 1.00), rgba(199, 232, 213, 1.00));
+  background: linear-gradient(rgba(19, 228, 117, 1.00), rgba(199, 232, 213, 1.00));
+}
+.background-icone {
+  background: -webkit-gradient(linear, 0 0, 0 100%, from(rgba(19, 228, 117, 1.00)), to(rgba(48,118,77,1.00)));
+  background: -moz-linear-gradient(rgba(19, 228, 117, 1.00), rgba(48,118,77,1.00));
+  background: -o-linear-gradient(rgba(19, 228, 117, 1.00), rgba(48,118,77,1.00));
+  background: linear-gradient(rgba(19, 228, 117, 1.00), rgba(48,118,77,1.00));
+}
+.background-grisclair {
+  background-color: rgba(149, 165, 166, 1.00) !important
+}
+.background-bleuclair {
+  background-color: rgba(93, 211, 255, 1.00) !important
+}
+.background-orange {
+  background-color: rgba(236, 120, 41, 1.00) !important
+}
+.background-orangeclair {
+  background-color: rgba(250, 191, 159, 1.00) !important
+}
+.background-orangeclairclair {
+  background-color: rgba(253, 231, 219, 1.00) !important
+}
+.background-bleu {
+  background-color: rgba(10, 117, 60, 1.00) !important
+}
+.background-bleuclairdegradelineaire {
+  background: linear-gradient(45deg, rgba(93, 211, 255, 1), 53%, rgba(143, 197, 217, 1) 91%) !important
+}
+.background-bleudegradelineaire {
+  background: linear-gradient(90deg, rgba(10, 117, 60, 1.00) -10%, rgba(255, 255, 255, 1) 50%, rgba(10, 117, 60, 1.00) 110%) !important;
+}
+.background-bleugris {
+  background-color: rgba(147, 166, 191, 1.00) !important
+}
+.background-bleugrisfonce {
+  background-color: rgba(111, 134, 163, 1.00) !important
+}
+.background-bleugrisfoncefonce {
+  background-color: rgba(92, 115, 145, 1.00)
+}
+.background-bleugrisclair {
+  background-color: rgba(216, 223, 232, 1.00) !important
+}
+.background-bleugrisclairclair {
+  background-color: rgba(228, 232, 236, 1.00) !important
+}
+.background-jaunefonce {
+  background-color: rgba(255, 201, 38, 1.00) !important
+}
+.background-jaune {
+  background-color: rgba(255, 219, 112, 1.00) !important
+}
+.background-jauneclair {
+  background-color: rgba(255, 242, 204, 1.00) !important
+}
+.background-vert {
+  background-color: rgba(58, 168, 106, 1.00) !important
+}
+.background-vertmedian {
+  background-color: rgba(133,212,168,1.00)  !important
+}
+.background-vertclair {
+  background-color: rgba(226, 239, 218, 1.00) !important
+}
+.background-rouge {
+  background-color: rgba(216, 105, 105, 1.00) !important
+}
+.background-rougeclair {
+  background-color: rgba(227, 180, 180, 1.00) !important
+}
+.background-violet {
+  background-color: rgba(182, 79, 192, 1.00) !important
+}
+.background-couleur-principe {
+  background-color: rgba(0, 159, 179, 1.00) !important;
+}
+.background-couleur-assurance-qualite {
+  background-color: rgba(0, 184, 164, 1.00) !important
+}
+.background-couleur-controle {
+  background-color: rgba(25, 213, 255, 1.00) !important
+}
+.background-couleur-histoire {
+  background-color: rgba(151, 151, 151, 1.00) !important
+}
+.background-pilotage {
+  background-color: rgba(224, 13, 16, 1.00) !important
+}
+.couleurexcel {
+  background-color: #1abc9c;
+  border-color: #16a085;
+}
+.couleurfondtresclair {
+  background-color: #D3E9FD
+}
+.couleurfondclair {
+  background-color: #486B8D
+}
+.couleurfond {
+  background-color: #244D73
+}
+.bg-clear {
+  background: transparent;
+}
+.navbar-dark .navbar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.99);
+}
+.timeline:before {
+  background-color: #eeeeee;
+}
+.timeline > li > .timeline-panel {
+  border: 1px solid #d4d4d4;
+  -webkit-box-shadow: 0 1px 6px rgba(0, 0, 0, 0.175);
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.175);
+}
+.timeline > li > .timeline-panel:before {
+  border-left: 15px solid #ccc;
+  border-right: 0 solid #ccc;
+  border-bottom: 15px solid transparent;
+  content: " ";
+}
+.timeline > li > .timeline-panel:after {
+  border-left: 14px solid #fff;
+  border-right: 0 solid #fff;
+}
+.timeline > li > .timeline-badge {
+  color: #fff;
+  background-color: #999999;
+}
+.timeline-badge.primary {
+  background-color: #2e6da4 !important;
+}
+.timeline-badge.success {
+  background-color: #3f903f !important;
+}
+.timeline-badge.warning {
+  background-color: #f0ad4e !important;
+}
+.timeline-badge.danger {
+  background-color: #d9534f !important;
+}
+.timeline-badge.info {
+  background-color: #5bc0de !important;
+}
+.telecharger a {
+  color: rgba(0, 162, 221, 1.00)
+}
+.stepwizard-row:before {
+  background-color: #ccc;
+} /* Timeline */
+.timeline2 {
+  border-left: 8px solid #42A5F5;
+  color: #333;
+}
+.timeline2 .event {
+  border-bottom: 1px solid rgba(160, 160, 160, 0.2);
+}
+.timeline2 .event:before {
+  color: #212121;
+}
+.timeline2 .event:after {
+  box-shadow: 0 0 0 8px #42A5F5;
+  background: #212121;
+}
+.francais {
+  background: rgb(0, 101, 168);
+  background: linear-gradient(90deg, rgba(0, 101, 168, 1) 69%, rgba(255, 255, 255, 1) 80%, rgba(227, 30, 36, 1) 91%);
+}
+.note {
+  color: rgba(0, 0, 0, 1.00);
+  background: rgba(208, 235, 219, 1.00);
+  border-color: rgba(134, 199, 164, 1.00);
+}
+.note-attention {
+  color: rgba(0, 0, 0, 1.00);
+  background-color: rgba(227, 185, 185, 1.00);
+}
+.note-astuce {
+   color: rgba(0, 0, 0, 1.00);
+  background: rgba(208, 235, 219, 1.00);
+  border-color: rgba(134, 199, 164, 1.00);
+  
+}
+.note-exemple {
+color: rgba(0, 0, 0, 1.00);
+  background: rgba(218, 235, 246, 1.00);
+  border-color: rgba(134, 199, 164, 1.00);
+}
+
+.note-attention:before {
+  background-color: rgba(184, 78, 78, 1.00);
+  color: rgba(255, 255, 255, 1.00);
+}
+.note-astuce:before {
+  color: white;
+  background-color: rgba(67, 143, 93, 1.00);
+}
+.note-exemple::before {
+  color: white;
+  background-color: rgba(37, 113, 165, 1.00);;
+}
+
+.note::before {
+  color: white;
+  background-color: rgba(67, 143, 93, 1.00);
+}
+
+.num01, .num02,.num03{
+  color: rgba(0, 0, 0, 1.00);
+  background: rgba(167,217,188,1.00);
+  border-color: rgba(134, 199, 164, 1.00);
+}
+.num01::before,.num02::before,.num03::before {
+  color: white;
+  background-color: rgba(67, 143, 93, 1.00);
+}
+.etape{
+    color: rgba(0, 155, 33, 1.00);
+	background: rgba(225,239,230,1.00);
+    border: thin solid rgba(239,239,239,1.00);
+    -webkit-box-shadow: 0.5px 0.5px 1px rgba(239,239,239,1.00);
+    box-shadow: 0.5px 0.5px 1px rgba(239,239,239,1.00);
+    text-shadow: 0.2px 0.2px 0px rgba(144,255,167,1.00);
+}

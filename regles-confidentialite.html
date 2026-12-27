@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="fr" prefix="og: http://ogp.me/ns#"><!-- InstanceBegin template="/Templates/modele-imbrique.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<meta charset="UTF-8">
+<!-- Global site tag (gtag.js) - Google Analytics --> 
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FEBNGPJW3"></script> 
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-2FEBNGPJW3');
+</script> 
+
+<!-- Annonces automatiques Google --> 
+<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script> 
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({
+          google_ad_client: "ca-pub-3848499406324603",
+          enable_page_level_ads: true
+     });
+</script> 
+<script defer src="javascript/messcripts.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- InstanceBeginEditable name="zone-attributs" -->
+<meta name="description" content="Guide pour modifier les champs de valeurs dans le tableau croisée dynamique">
+<meta name="author" content="Nicolas Dérobert" />
+<meta property="og:title" content="Excel - Comment modifier le calcul du tableau croisée dynamique?" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://tuto-excel.com/excel-tableau-croise-dynamique-calcul-somme-nombre-champs-de-valeurs.html" />
+<meta property="og:image" content="https://tuto-excel.com/img/logo/excel-tableau-croise-dynamique.png" />
+<meta property="og:description" content="Guide pour modifier les champs de valeurs dans le tableau croisée dynamique">
+<link rel="icon" href="img/tuto-excel-icone.ico">
+<title>Excel - Comment modifier le calcul du tableau croisée dynamique?</title>
+<!-- InstanceEndEditable -->
+<!-- Font Awesome -->
+<!--<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">-->
+
+<!-- Bootstrap core CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-CuOF+2SnTUfTwSZjCXf01h7uYhfOBuxIhGKPbfEJ3+FqH/s6cIFN9bGr1HmAg4fQ" crossorigin="anonymous">
+
+<!-- CSS Bouton social -->
+<link rel="stylesheet" type="text/css" href="css/jssocials.css" />
+<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/jsSocials/1.5.0/jssocials-theme-flat.css" />
+<!-- Mon CSS -->
+<link rel="stylesheet" href="css/couleur.css">
+<link rel="stylesheet" href="css/structure.css">
+<link rel="stylesheet" href="css/tv.css">
+<link rel="stylesheet" href="css/neon.css">
+<!-- Pour la gestion des typographies -->
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Abel|Julius+Sans+One|Rubik+Mono+One|Aclonica|Caveat|Comfortaa|Courgette|Crimson+Text|Days+One|Inconsolata|Indie+Flower|Montserrat|Notable|Oswald|Poiret+One|Ranga|Special+Elite|Zilla+SlabBenchNine:300|Wire+One|Work+Sans:400|Yantramanav:100&display=swap" rel="stylesheet">
+
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+
+</head>
+<body>
+<div class="text-center"> <a class="navbar-brand  fw-bolder abel deuxem text-vert" href="../"> <img src="img/logo-site/tuto-excel-com.png" alt="Site tuto-excel.com" width="60px" loading="lazy" class="m-4"> Tuto-excel.com</a> </div>
+<nav class="navbar navbar-expand-lg">
+  <button class="navbar-toggler navbar-dark background-bleu shadow" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation"> <span class="navbar-toggler-icon navbar-dark background-bleu"> </span> </button>
+  <div class="collapse navbar-collapse" id="navbarsExampleDefault">
+    <ul class="nav navbar-nav">
+      <a href="../"> <span class="material-icons text-blanc ml-2 mr-2 mt-3"> home </span> </a>
+      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Généralités<b class="caret"></b></a>
+        <ul class="dropdown-menu multi-column columns-2">
+          <div class="row">
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vert">VERSIONS DE EXCEL</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="quel-abonnement-ou-licence-excel-choisir.html"> Quelle version choisir ?</a> </li>
+                </span>
+              </ul>
+            </div>
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vertclair">INTERFACE EXCEL</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-obtenir-aide-dans-excel.html"> <img  src="img/logo/excel-obtenir-aide-dans-excel.svg" class="img-fluid d-inline background-icone" alt=""> Aide dans Excel</a> </li>
+                <li> <a class="dropdown-item" href="excel-gerer-le-ruban-dans-excel.html"> <img  src="img/logo/excel-gerer-le-ruban-dans-excel.svg" class="img-fluid d-inline background-icone" alt=""> Gérer le ruban</a> </li>
+                <li> <a class="dropdown-item" href="excel-feuille-nom-onglet.html"> <img  src="img/logo/excel-feuille-nom-onglet.svg" class="img-fluid d-inline background-icone" alt=""> Renommer les feuilles</a> </li>
+                <li> <a class="dropdown-item" href="excel-feuille-couleur-onglet.html"> <img  src="img/logo/excel-feuille-couleur-onglet.svg" class="img-fluid d-inline background-icone" alt=""> Modifier la couleur des feuilles</a> </li>
+                <li> <a class="dropdown-item" href="excel-raccourcis-clavier-se-deplacer-naviguer-selectionner-dans-tableau.html"> <img  src="img/logo/excel-raccourcis-clavier-se-deplacer-naviguer-selectionner-dans-tableau.svg" class="img-fluid d-inline background-icone" alt=""> <strong></strong> Raccourcis clavier pour naviguer dans un tableau</a> </li>
+                </span>
+              </ul>
+            </div>
+          </div>
+        </ul>
+      </li>
+      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Les bases<b class="caret"></b></a>
+        <ul class="dropdown-menu multi-column columns-2">
+          <div class="row">
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vertclair">PREMIER NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-base-fonctionnement.html"> <img  src="img/logo/excel-base-fonctionnement.svg" class="img-fluid d-inline background-icone" alt=""> Premiers pas</a> </li>
+                <li> <a class="dropdown-item" href="excel-inserer-ligne.html"> <img  src="img/logo/excel-inserer-ligne.svg" class="img-fluid d-inline background-icone" alt=""> Insérer une ligne</a> </li>
+                <li> <a class="dropdown-item" href="excel-addition-cellules.html"> <img  src="img/logo/excel-addition-cellules.svg" class="img-fluid d-inline background-icone" alt=""> Réaliser une addition</a> </li>
+                <li> <a class="dropdown-item" href="excel-date.html"> <img  src="img/logo/excel-date.svg" class="img-fluid d-inline background-icone" alt=""> Les dates</a> </li>
+                <li> <a class="dropdown-item" href="excel-calendrier-2021.html"> <img  src="img/logo/excel-calendrier-2021.svg" class="img-fluid d-inline background-icone" alt=""> Calendrier avec Excel</a> </li>
+                </span>
+              </ul>
+            </div>
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vert">DEUXIEME NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-protection-cellules-classeurs.html"> <img  src="img/logo/excel-protection-cellules-classeurs.svg" class="img-fluid d-inline background-icone" alt=""> Protection de données</a> </li>
+                <li> <a class="dropdown-item" href="excel-liste-deroulante.html"> <img  src="img/logo/excel-liste-deroulante.svg" class="img-fluid d-inline background-icone" alt=""> Liste déroulante</a> </li>
+                <li> <a class="dropdown-item" href="excel-references-cellules.html"> <img  src="img/logo/excel-references-cellules.svg" class="img-fluid d-inline background-icone" alt=""> References de cellules</a> </li>
+                <li> <a class="dropdown-item" href="excel-nom-cellule.html"> <img  src="img/logo/excel-nom-cellule.svg" class="img-fluid d-inline background-icone" alt=""> Noms de cellules</a> </li>
+                <li> <a class="dropdown-item" href="excel-gerer-le-ruban-dans-excel.html"> <img  src="img/logo/excel-gerer-le-ruban-dans-excel.svg" class="img-fluid d-inline background-icone" alt=""> Raccourcis clavier</a> </li>
+                </span>
+              </ul>
+            </div>
+          </div>
+        </ul>
+      </li>
+      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Formules de calcul<b class="caret"></b></a>
+        <ul class="dropdown-menu multi-column columns-2">
+          <div class="row">
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vertclair">PREMIER NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-addition-cellules.html"> <img  src="img/logo/excel-addition-cellules.svg" class="img-fluid d-inline background-icone" alt=""> Réaliser une addition</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules.html"> <img  src="img/logo/excel-formules.svg" class="img-fluid d-inline background-icone" alt=""> Formules</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-nommees.html"> <img  src="img/logo/excel-formules-nommees.svg" class="img-fluid d-inline background-icone" alt=""> Formules nommées</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-matricielles.html"> <img  src="img/logo/excel-formules-matricielles.svg" class="img-fluid d-inline background-icone" alt=""> Formules matricielles</a> </li>
+                </span>
+              </ul>
+            </div>
+          </div>
+        </ul>
+      </li>
+      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Fonctions<b class="caret"></b></a>
+        <ul class="dropdown-menu multi-column columns-2">
+          <div class="row">
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vertclair">FONCTION TEXTE</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-formules-texte.html"> <img  src="img/logo/excel-formules-texte.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions text</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-extraire.html"> <img  src="img/logo/excel-formules-texte-extraire.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions pour extraire texte</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-modifier.html"> <img  src="img/logo/excel-formules-texte-modifier.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions pour modifier texte</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-supprimer.html"> <img  src="img/logo/excel-formules-texte-supprimer.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions pour supprimer textes</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-compter-nbcar.html"> <img  src="img/logo/excel-formules-texte-compter-nbcar.svg" class="img-fluid d-inline background-icone" alt=""> NBCAR</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-chercher-cherche.html"> <img  src="img/logo/excel-formules-texte-chercher-cherche.svg" class="img-fluid d-inline background-icone" alt=""> CHERCHE</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-chercher-trouve.html"> <img  src="img/logo/excel-formules-texte-chercher-trouve.svg" class="img-fluid d-inline background-icone" alt=""> TROUVE</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-extraire-gauche.html"> <img  src="img/logo/excel-formules-texte-extraire-gauche.svg" class="img-fluid d-inline background-icone" alt=""> GAUCHE</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-extraire-droite.html"> <img  src="img/logo/excel-formules-texte-extraire-droite.svg" class="img-fluid d-inline background-icone" alt=""> DROITE</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-texte-extraire-stxt.html"> <img  src="img/logo/excel-formules-texte-extraire-stxt.svg" class="img-fluid d-inline background-icone" alt=""> STXT</a> </li>
+                </span>
+              </ul>
+            </div>
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vert">DEUXIEME NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-fonction.html"> <img  src="img/logo/excel-fonction.svg" class="img-fluid d-inline background-icone" alt=""> Fonction</a> </li>
+                <li> <a class="dropdown-item" href="excel-fonction-si.html"> <img  src="img/logo/excel-fonction-si.svg" class="img-fluid d-inline background-icone" alt=""> SI()</a> </li>
+                <li> <a class="dropdown-item" href="excel-fonction-somme-si.html"> <img  src="img/logo/excel-fonction-somme-si.svg" class="img-fluid d-inline background-icone" alt=""> SOMME.SI()</a> </li>
+                <li> <a class="dropdown-item" href="excel-formules-statistiques.html"> <img  src="img/logo/excel-formules-statistiques.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions statistiques</a> </li>
+                <li> <a class="dropdown-item" href="excel-recherchev.html"> <img  src="img/logo/excel-recherchev.svg" class="img-fluid d-inline background-icone" alt=""> RECHECHEV()</a> </li>
+                </span>
+              </ul>
+            </div>
+          </div>
+        </ul>
+      </li>
+      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Les graphiques<strong class="caret"></strong></a>
+        <ul class="dropdown-menu multi-column columns-2">
+          <div class="row">
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vertclair">PREMIER NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-graphique-selection-donnees.html"> <img  src="img/logo/excel-graphique-selection-donnees.svg" class="img-fluid d-inline background-icone" alt=""> Graphique Excel</a> </li>
+                </span>
+              </ul>
+            </div>
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vert">DEUXIEME NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-diagramme-gantt.html"> <img  src="img/logo/excel-diagramme-gantt.svg" class="img-fluid d-inline background-icone" alt=""> Diagramme de Gantt</a> </li>
+                </span>
+              </ul>
+            </div>
+          </div>
+        </ul>
+      </li>
+      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Tableau croisée dynamique<b class="caret"></b></a>
+        <ul class="dropdown-menu multi-column columns-2">
+          <div class="row">
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vertclair">PREMIER NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-tableau-croise-dynamique-calcul-somme-nombre-champs-de-valeurs.html"> <img  src="img/logo/excel-tableau-croise-dynamique-calcul-somme-nombre-champs-de-valeurs.svg" class="img-fluid d-inline background-icone" alt=""> Tableau croisé dynamique - Champs valeur</a> </li>
+                </span>
+              </ul>
+            </div>
+            <div class="col-sm-6">
+              <ul class="multi-column-dropdown">
+                <span class="sous-section">
+                <li class="divider"></li>
+                <p class="dropdown-header background-vert">DEUXIEME NIVEAU</p>
+                <li class="divider"></li>
+                <li> <a class="dropdown-item" href="excel-tableau-croise-dynamique-calcul-champs-calcule.html"> <img  src="img/logo/excel-tableau-croise-dynamique-calcul-champs-calcule.svg" class="img-fluid d-inline background-icone" alt=""> Tableau croisé dynamique - Champs calculés</a> </li>
+                <li> <a class="dropdown-item" href="excel-diagramme-gantt.html"> <img  src="img/logo/excel-diagramme-gantt.svg" class="img-fluid d-inline background-icone" alt=""> Diagramme de Gantt</a> </li>
+                </span>
+              </ul>
+            </div>
+          </div>
+        </ul>
+      </li>
+      <!--<li class="dropdown">
+        <a href="#" class="" data-toggle="dropdown">Contact<b class="caret"></b></a>
+        <ul class="dropdown-menu multi-column">
+          <ul class="multi-column-dropdown">
+            <li>
+              <a class="dropdown-item" href="../contact.html">Contact</a>
+            </li>
+          </ul>
+        </ul>
+      </li>-->
+    </ul>
+  </div>
+
+</nav>
+<main role="main"> 
+  <div class="d-flex m-4 align-items-center justify-content-center flex-row"  > 
+    <!-- LEAN EN LIGNE--> 
+    <!--  <a class="w-25 m-1" href="https://www.leanenligne.com/link/ofJr5Q/KITGDP20?url=https%3A%2F%2Fwww.leanenligne.com%2Fcourse%2Fkit-gestion-de-projet"> <img class="w-75" src="../img/affiliation/affiliation.png" alt="Kit projet"/> </a> --> 
+    <div class="w-75 " >
+    <a class="" href="mailto:derobert.pro@gmail.com" ><img class="w-100 "src="img/affiliation/prestation.png" alt="Prestation conseil excel"/> </a> </div>
+    <!--<div class="row d-flex align-items-center background-vertmedian rounded">
+      <div class="col-12 col-sm-6"> 
+        <p><strong>🌟Accompagnement Sur-Mesure </strong>: De la question ponctuelle au parcours de formation complet, nous adaptons nos services à vos besoins.&nbsp;</p>
+        <p><strong>🔍Formations Ciblées</strong> : Accédez directement aux compétences essentielles, sans perte de temps.
+          
+        ⚡Réactivité Garantie : Obtenez des réponses en moins de 48 heures.&nbsp;</p>
+        <p><strong>🎁Votre Première Heure Offerte </strong>: Découvrez nos services sans engagement (Tarif suivant : 40€/heure).</p>
+        <p><strong>🚀Réservez votre session gratuite</strong> en m'envoyant un mail à <a class="" href="mailto:derobert.pro@gmail.com">derobert.pro@gmail.com</a></p>
+      </div>
+      <div class="col-12 col-sm-6"> <a class="" href="mailto:derobert.pro@gmail.com"><img src="../img/moi/nicolas.derobert-avec-bordure-et fond-vert.png" alt="Kit projet"/></a> </div>
+    </div>-->
+    <!----> 
+    
+  </div>
+  <!-- InstanceBeginEditable name="jumbotron" -->
+  <div class="jumbotron imagefond background-blanc">
+    <div class="row">
+      <div class="col-sm-2"></div>
+      <div class="col-sm-1 divlogo d-inline-block text-center"> <img  src="img/logo/excel-tableau-croise-dynamique-calcul-somme-nombre-champs-de-valeurs.svg" class="img-fluid d-inline background-icone" alt="Tableau croisé dynamique dans Excel"> </div>
+      <div class="col-sm-6 vertical-center ">
+        <div class="container rounded">
+          <h1 class="text-center">Politique de confidentialité de commentprogresser.com</h1>
+        </div>
+      </div>
+      <div class="col-sm-3"> </div>
+    </div>
+  </div>
+  <!-- InstanceEndEditable -->
+  <div class="container-fluid"> 
+    <div class="row container-principal"> <!-- InstanceBeginEditable name="colonne-gauche" -->
+      <div class="col-md-3 text-center"> </div>
+      <!-- InstanceEndEditable --><!--Mon commentaire--><!-- InstanceBeginEditable name="colonne-centrale" -->
+      <div class="col-md-7 mr-auto background-blanc">
+        <div class="iub_content legal_pp">
+          <div class="iub_header">
+            <p>Pour recevoir des informations sur les Données personnelles, les objectifs et les parties avec qui elles sont partagées, veuillez contacter le Propriétaire.</p>
+          </div>
+          <!-- /header -->
+          
+          <div class="one_line_col">
+            <h2 id="owner_of_the_data"> Propriétaire et Responsable du traitement </h2>
+          </div>
+          <div class="one_line_col">
+            <h2 id="types_of_data"> Types de Données collectées </h2>
+            <p>Le propriétaire ne fournit pas de liste des types de Données personnelles collectées.</p>
+            <p>Les détails complets sur chaque type de Données personnelles collectées sont fournis dans les parties consacrées à la présente politique de confidentialité ou par des textes d’explication spécifiques publiés avant la collecte des Données.<br>
+              Les Données personnelles peuvent être librement fournies par l’Utilisateur, ou, en cas de Données d’utilisation, collectées automatiquement lorsque vous utilisez cette Application.<br>
+              Sauf indication contraire, toutes les Données demandées par cette Application sont obligatoires et leur absence peut rendre impossible la fourniture des Services par cette Application. Dans le cas où cette Application précise que certaines Données ne sont pas obligatoires, les Utilisateurs sont libres de ne pas les communiquer sans entraîner de conséquences sur la disponibilité ou le fonctionnement du Service.<br>
+              Les Utilisateurs qui auraient des doutes sur les Données personnelles obligatoires sont invités à contacter le Propriétaire.<br>
+              Toute utilisation des Cookies – ou d’autres outils de suivi – par cette Application ou par les propriétaires de services tiers utilisés par cette Application vise à fournir le Service demandé par l’Utilisateur, outre les autres finalités décrites dans le présent document et dans la Politique relative aux cookies, si elle est disponible.</p>
+            <p>Les Utilisateurs sont responsables de toute Donnée personnelle de tiers obtenue, publiée ou communiquée par l’intermédiaire de cette Application et confirment qu’ils obtiennent le consentement du tiers pour fournir les Données au Propriétaire.</p>
+          </div>
+          <div class="one_line_col">
+            <h2 id="place_of_processing">Mode et lieu de traitement des Données</h2>
+            <h3 class="iub-subheading iub-subheading-legal-mode-processing"> Méthodes de traitement </h3>
+            <p>Le Propriétaire prend les mesures de sécurité appropriées afin d’empêcher l’accès, la divulgation, la modification ou la destruction non autorisés des Données.<br>
+              Le traitement des Données est effectué à l’aide d’ordinateurs ou d’outils informatiques, en suivant les procédures et les modes organisationnels étroitement liés aux finalités indiquées. Outre le Propriétaire, les Données peuvent être accessibles, dans certains cas, à certaines catégories de personnes en charge du fonctionnement de cette Application (administration, ventes, marketing, service juridique, administration du système) ou à des parties externes (telles que les fournisseurs tiers de services techniques, les services de messagerie, les fournisseurs d’hébergement, les entreprises informatiques, les agences de communication) désignées, le cas échéant, comme Sous-traitantes par le Propriétaire. La liste mise à jour de ces parties peut être demandée à tout moment au Propriétaire.</p>
+            <h3 class="iub-subheading iub-subheading-legal-basis-of-processing"> Base juridique du traitement </h3>
+            <p>Le Propriétaire peut traiter les Données personnelles relatives aux Utilisateurs si l'une des conditions suivantes s’applique&nbsp;: </p>
+            <ul>
+              <li>les Utilisateurs ont donné leur consentement pour une ou plusieurs finalités spécifiques&nbsp;; A noter&nbsp;: Selon certaines législations, le Propriétaire peut être autorisé à traiter des Données personnelles jusqu'à ce que l'Utilisateur s'y oppose («&nbsp;opt-out&nbsp;»), sans avoir à dépendre du consentement ou de l'une des bases juridiques suivantes. Cette condition ne s'applique toutefois pas lorsque le traitement des Données personnelles est soumis à la loi européenne sur la protection des données&nbsp;;</li>
+              <li>la fourniture de Données est nécessaire pour l'exécution d'un accord avec l'Utilisateur ou pour toute obligation précontractuelle de celui-ci&nbsp;;</li>
+              <li>le traitement est nécessaire pour se conformer à une obligation légale à laquelle le Propriétaire est soumis&nbsp;;</li>
+              <li>le traitement est lié à une tâche effectuée dans l'intérêt public ou dans l'exercice de l'autorité publique dévolue au Propriétaire&nbsp;;</li>
+              <li>le traitement est nécessaire aux fins des intérêts légitimes poursuivis par le Propriétaire ou par un tiers.</li>
+            </ul>
+            <p>Dans tous les cas, le Propriétaire vous aidera volontiers à clarifier la base juridique spécifique qui s'applique au traitement, et en particulier si la fourniture de Données personnelles est une exigence légale ou contractuelle, ou une exigence nécessaire pour conclure un contrat.</p>
+            <h3 class="iub-subheading iub-subheading-legal-place"> Lieu de traitement </h3>
+            <p>Les Données sont traitées au siège du Propriétaire et dans tous les autres lieux où sont situées les parties responsables du traitement.<br>
+              Selon la localisation de l’Utilisateur, les transferts de données peuvent entraîner le transfert des Données de ce dernier vers un pays autre que le sien. Pour en savoir plus sur le lieu de traitement de ces Données transférées, les Utilisateurs peuvent consulter la section qui contient des détails sur le traitement des Données personnelles.</p>
+            <p>Les Utilisateurs ont également le droit de connaître la base juridique des transferts de Données vers un pays situé en dehors de l'Union européenne ou vers toute organisation internationale régie par le droit international public ou créée par deux pays ou plus, comme l'ONU, ainsi que les mesures de sécurité prises par le Propriétaire pour sauvegarder leurs Données.<br>
+              <br>
+              Si un tel transfert a lieu, les Utilisateurs peuvent en savoir plus en consultant les sections correspondantes du présent document ou se renseigner auprès du Propriétaire en utilisant les informations fournies dans la section de contact.</p>
+            <h3 class="iub-subheading iub-subheading-legal-time"> Temps de conservation </h3>
+            <p>Les Données personnelles sont traitées et conservées aussi longtemps que requis pour la finalité pour laquelle elles ont été collectées.</p>
+            <p>Par conséquent&nbsp;:</p>
+            <ul>
+              <li>Les Données personnelles collectées à des fins liées à l'exécution d'un contrat entre le Propriétaire et l'Utilisateur doivent être conservées jusqu'à la pleine exécution du contrat.</li>
+              <li>Les Données personnelles collectées aux fins des intérêts légitimes du Propriétaire doivent être conservées aussi longtemps que nécessaire pour atteindre ces objectifs. Les Utilisateurs peuvent trouver des informations spécifiques concernant les intérêts légitimes poursuivis par le Propriétaire dans les sections correspondantes du présent document ou en contactant le Propriétaire.</li>
+            </ul>
+            <p>Le Propriétaire peut être autorisé à conserver des Données personnelles plus longtemps chaque fois que l’Utilisateur a donné son consentement à un tel traitement, tant que ce consentement n’est pas retiré. En outre, le Propriétaire peut être obligé de conserver des Données personnelles plus longtemps chaque fois que cela est requis pour l'exécution d'une obligation légale ou sur ordre d'une autorité.<br>
+              <br>
+              Une fois la période de conservation expirée, les Données personnelles seront supprimées. Par conséquent, le droit d'accès, le droit d'effacement, le droit de rectification et le droit à la portabilité des données ne peuvent être appliqués après l'expiration de la période de conservation.</p>
+          </div>
+          <div data-locale="fr"></div>
+          <div data-locale="fr"></div>
+          <div class="one_line_col">
+            <h2 id="rights_subjects">Droits des Utilisateurs</h2>
+            <p>Les Utilisateurs peuvent exercer certains droits concernant leurs Données traitées par le Propriétaire.</p>
+            <p>Les Utilisateurs ont notamment le droit de faire ce qui suit, dans la mesure où la loi le permet :</p>
+            <ul>
+              <li><strong>Retirer leur consentement à tout moment.</strong> Les Utilisateurs ont le droit de retirer leur consentement s'ils ont déjà donné leur consentement au traitement de leurs Données personnelles.</li>
+              <li><strong>S'opposer au traitement de leurs Données.</strong> Les Utilisateurs ont le droit de s'opposer au traitement de leurs Données si le traitement est effectué sur une base juridique autre que le consentement. Des précisions sont ajoutées dans la section correspondante ci-dessous.</li>
+              <li><strong>Accéder à leurs Données.</strong> Les Utilisateurs ont le droit de savoir si les Données sont traitées par le Propriétaire, d'obtenir des informations sur certains aspects du traitement et d'obtenir une copie des Données en cours de traitement.</li>
+              <li><strong>Vérifier et obtenir une rectification.</strong> Les Utilisateurs ont le droit de vérifier l'exactitude de leurs Données et de demander qu'elles soient mises à jour ou corrigées.</li>
+              <li><strong>Limiter le traitement de leurs Données.</strong> Les Utilisateurs ont le droit de limiter le traitement de leurs Données. Dans ce cas, le Propriétaire traitera leurs Données uniquement pour les stocker.</li>
+              <li><strong>Faire supprimer ou effacer leurs Données personnelles.</strong> Les Utilisateurs ont le droit d'obtenir l'effacement de leurs Données auprès du Propriétaire.</li>
+              <li><strong>Récupérer leurs Données et les faire transférer à un autre responsable du traitement.</strong> Les Utilisateurs ont le droit de récupérer leurs Données dans un format structuré, couramment utilisé et lisible par machine et, si cela est techniquement possible, de les faire transmettre à un autre responsable du traitement sans obstacle d'aucune sorte.</li>
+              <li><strong>Déposer plainte.</strong> Les Utilisateurs ont le droit de déposer une plainte auprès de leur autorité compétente en matière de protection des données.</li>
+            </ul>
+            <h3 class="iub-subheading iub-subheading-legal-right-to-object"> Informations concernant le droit d'opposition au traitement </h3>
+            <p>Lorsque les Données personnelles sont traitées dans l'intérêt public, dans l'exercice d'une autorité officielle dévolue au Propriétaire ou aux fins des intérêts légitimes poursuivis par celui-ci, les Utilisateurs peuvent s'opposer à ce traitement en fournissant un motif lié à leur situation particulière devant justifier cette opposition.</p>
+            <p>Les Utilisateurs doivent cependant savoir que si leurs Données personnelles sont traitées à des fins de marketing direct, ils peuvent s'opposer à ce traitement à tout moment, gratuitement et sans aucune justification. Lorsque l’Utilisateur s’oppose au traitement à des fins de prospection, les Données personnelles ne seront plus traitées à ces fins. Pour savoir si le Propriétaire traite des Données personnelles à des fins de marketing direct, les Utilisateurs peuvent se reporter aux sections correspondantes du présent document.</p>
+            <h3 class="iub-subheading iub-subheading-legal-how-to-exercise"> Comment exercer ces droits </h3>
+            <p>Toute demande d'exercice des droits de l'Utilisateur peut être adressée au Propriétaire grâce aux coordonnées fournies dans le présent document. Ces demandes peuvent être exercées gratuitement et recevront une réponse du Propriétaire, apportant aux Utilisateurs les informations requises par la loi, le plus tôt possible et toujours dans un délai d'un mois. Toute rectification ou tout effacement de Données personnelles ou toute limitation du traitement seront communiqués par le Propriétaire à chaque destinataire auquel les Données personnelles ont été communiquées, le cas échéant, sauf si cela s’avère impossible ou implique un effort disproportionné. À la demande des Utilisateurs, le Propriétaire les renseignera sur ces destinataires.</p>
+          </div>
+          <div class="one_line_col">
+            <h2 id="further_data_processing_info">Informations supplémentaires sur le traitement et la collecte des Données</h2>
+            <h3 class="iub-subheading iub-subheading-legal-protection"> Action en justice </h3>
+            <p>Les Données personnelles de l’Utilisateur peuvent être utilisées à des fins juridiques par le Propriétaire devant les tribunaux ou dans les étapes pouvant conduire à une action en justice résultant d’une utilisation inappropriée de cette Application ou des Services connexes.<br>
+              L’Utilisateur est conscient du fait que le Propriétaire peut être amené à révéler des Données personnelles à la demande des autorités publiques.</p>
+            <h3 class="iub-subheading iub-subheading-legal-specific-info"> Informations supplémentaires concernant les Données personnelles de l’Utilisateur </h3>
+            <p>Outre les informations contenues dans la présente politique de confidentialité, cette Application peut fournir à l’Utilisateur des renseignements complémentaires et des informations contextuelles concernant des services particuliers ou la collecte et le traitement des Données personnelles.</p>
+            <h3 class="iub-subheading iub-subheading-legal-maintenance"> Journaux système et maintenance </h3>
+            <p>À des fins d'exploitation et de maintenance, cette Application et tout service tiers peuvent collecter des fichiers qui enregistrent les interactions avec cette Application (journaux système) ou utiliser à cette fin d'autres Données personnelles (telles que l'adresse IP).</p>
+            <h3 class="iub-subheading iub-subheading-legal-information-not-contained"> Informations non incluses dans la présente politique </h3>
+            <p>De plus amples renseignements concernant la collecte ou le traitement des Données personnelles peuvent à tout moment être demandés au Propriétaire. Veuillez consulter les coordonnées figurant au début du présent document.</p>
+            <h3 class="iub-subheading iub-subheading-legal-how-do-not-track"> Comment les demandes «&nbsp;Ne pas pister&nbsp;» sont traitées </h3>
+            <p>Cette Application ne prend pas en charge les demandes «&nbsp;Ne pas pister&nbsp;».<br>
+              Référez-vous à la politique de confidentialité des services tiers pour déterminer s’ils acceptent ou non aux demandes «&nbsp;Ne pas pister&nbsp;».</p>
+            <h3 class="iub-subheading iub-subheading-legal-changes-to-this-privacy-policy"> Modifications de la présente politique de confidentialité </h3>
+            <p>Le Propriétaire se réserve le droit d'apporter des modifications à la présente politique de confidentialité, à tout moment, en informant ses Utilisateurs sur cette page et éventuellement dans cette cette Application ou – pour autant que cela soit techniquement et légalement possible – en envoyant une notification aux Utilisateurs par l'intermédiaire des coordonnées disponibles pour le Propriétaire. Il est fortement recommandé de consulter cette page fréquemment, en se référant à la date de la dernière modification indiquée en bas.<br>
+              <br>
+              Si les modifications influencent les activités de traitement effectuées sur la base du consentement de l'Utilisateur, le Propriétaire doit recueillir un nouveau consentement de l'Utilisateur lorsque nécessaire.</p>
+          </div>
+          <div class="one_line_col">
+            <div class="box_primary box_10 definitions expand">
+              <h3 id="definitions_and_legal_references" class="expand-click w_icon_24 icon_ribbon"> Définitions et références légales </h3>
+              <div class="expand-content">
+                <h4>Données personnelles (ou Données)</h4>
+                <p>Toute information qui, directement, indirectement ou en relation avec d'autres informations – y compris un numéro d'identification personnel – permet l'identification ou l'identifiabilité d'une personne physique.</p>
+                <h4>Données d’utilisation</h4>
+                <p>Les informations collectées automatiquement par cette Application (ou par des services tiers employés par cette Application), qui peuvent inclure les adresses IP ou les noms de domaines des ordinateurs utilisés par les Utilisateurs qui utilisent cette Application, les adresses URI (Uniform Resource Identifier ou identifiant uniforme de ressource), l’heure de la demande, la méthode utilisée pour soumettre la demande au serveur, la taille du fichier reçu en réponse, le code numérique indiquant le statut de la réponse du serveur (résultat favorable, erreur, etc.), le pays d’origine, les caractéristiques du navigateur et du système d’exploitation utilisés par l’Utilisateur, les différents détails relatifs au temps par visite (p. ex. temps passé sur chaque page dans l’Application) et les détails relatifs au chemin suivi dans l’Application avec une référence spéciale à la séquence des pages visitées, et d’autres paramètres concernant le système d’exploitation ou l’environnement informatique de l’Utilisateur.</p>
+                <h4>Utilisateur</h4>
+                <p>La personne utilisant cette Application qui, sauf indication contraire, correspond à la Personne concernée.</p>
+                <h4>Personne concernée</h4>
+                <p>La personne physique à laquelle les Données personnelles font référence.</p>
+                <h4>Sous-traitant</h4>
+                <p>La personne physique ou morale, l'autorité publique, l'institution ou tout autre organisme qui traite les Données personnelles pour le compte du Responsable du traitement, tel que décrit dans la présente politique de confidentialité.</p>
+                <h4>Responsable du traitement (ou Propriétaire)</h4>
+                <p>La personne physique ou morale, l’autorité publique, l'institution ou toute autre organisme qui, seul ou conjointement avec d’autres, détermine les finalités et les moyens du traitement de Données personnelles, y compris les mesures de sécurité concernant le fonctionnement et l'utilisation de cette Application. Sauf mention contraire, le Responsable du traitement est le Propriétaire de cette Application.</p>
+                <h4>Cette Application</h4>
+                <p>Les moyens par lesquels les Données personnelles de l'Utilisateur sont collectées et traitées.</p>
+                <h4>Service</h4>
+                <p>Le service fourni par cette Application comme décrit dans les conditions s'y rapportant (le cas échéant) et sur ce site/cette application.</p>
+                <h4>Union européenne (ou UE)</h4>
+                <p>Sauf indication contraire, toutes les références faites dans le présent document à l'Union européenne incluent tous les États membres actuels de l'Union européenne et de l'Espace économique européen.</p>
+                <hr>
+                <h4>Informations légales</h4>
+                <p>La présente politique de confidentialité a été préparée en exécution des dispositions de plusieurs législations, notamment de l'article 13/14 du règlement européen 2016/679 (règlement général sur la protection des données).</p>
+                <p>Cette politique de confidentialité concerne uniquement cette Application, sauf indication contraire dans le présent document.</p>
+              </div>
+            </div>
+          </div>
+          <script type="text/javascript">
+  window.tryFunc = function(fName,args){
+    if(typeof window[fName]==='function'){
+      window[fName](args);
+    }else{
+      if(args){
+        /* default behaviour is link */
+        if(args.href){
+          /* default link is target='_blank' */
+          window.open(args.href)
+        }
+      }
+    }
+    return false; /* inhibit default behaviour */
+  }
+</script> 
+        </div>
+        <!-- #BeginLibraryItem "/Library/Autres dossiers Excel.lbi" -->
+        <h2 class="nocount">Ces dossiers pourraient vous intéresser</h2>
+        <p>Pour les curieux, voici d'autres tutos</p>
+        <div class="row row-cols-xl-7 row-cols-lg-5 row-cols-md-4 row-cols-sm-4 row-cols-3  m-auto">
+          <div class="col text-center">
+            <div class="card wall text-center block border-0"> <a href="excel-formules.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules dans Excel"> <img src="img/logo/excel-formules.svg" class="text-center d-inline background-icone" width="" alt="Formules dans Excel" > </button>
+              </a> </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0"> <a href="excel-formules-texte.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules dans Excel pour le texte"> <img src="img/logo/excel-formules-texte.svg" class="text-center d-inline background-icone" width="" alt="Formules dans Excel pour le texte" > </button>
+              </a> </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0"> <a href="excel-formules-texte-extraire.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules dans Excel pour extraire le texte"> <img src="img/logo/excel-formules-texte-extraire.svg" class="text-center d-inline background-icone" width="" alt="Formules dans Excel pour extraire le texte" > </button>
+              </a> </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0"> <a href="excel-formules-texte-modifier.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules dans Excel pour modifier le texte"> <img src="img/logo/excel-formules-texte-modifier.svg" class="text-center d-inline background-icone" width="" alt="Formules dans Excel pour modifier le texte" > </button>
+              </a> </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0"> <a href="excel-formules-texte-supprimer.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules dans Excel pour supprimer des éléments de texte"> <img src="img/logo/excel-formules-texte-supprimer.svg" class="text-center d-inline background-icone" width="" alt="Formules dans Excel pour supprimer des éléments de texte" > </button>
+              </a> </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0"> <a href="excel-base-fonctionnement.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Base de Excel"> <img src="img/logo/excel-base-fonctionnement.svg" class="text-center d-inline background-icone" width="" alt="Base de Excel" > </button>
+              </a> </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0"> <a href="excel-calendrier-2021.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Calendrier dans Excel"> <img src="img/logo/excel-calendrier-2021.svg" class="text-center d-inline background-icone" width="" alt="Calendrier dans Excel" > </button>
+              </a> </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0"> <a href="excel-formules-matricielles.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules matricielles"> <img src="img/logo/excel-formules-matricielles.svg" class="text-center d-inline background-icone" width="" alt="Formules matricielles" > </button>
+              </a> </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0"> <a href="excel-formules-statistiques.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Formules statistique dans Excel"> <img src="img/logo/excel-formules-statistiques.svg" class="text-center d-inline background-icone" width="" alt="Formules statistique dans Excel" > </button>
+              </a> </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0"> <a href="excel-graphique-selection-donnees.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Graphiques dans Excel"> <img src="img/logo/excel-graphique-selection-donnees.svg" class="text-center d-inline background-icone" width="" alt="Graphiques dans Excel" > </button>
+              </a> </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0"> <a href="excel-liste-deroulante.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Listes déroulantes dans Excel"> <img src="img/logo/excel-liste-deroulante.svg" class="text-center d-inline background-icone" width="" alt="Listes déroulantes dans Excel" > </button>
+              </a> </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0"> <a href="excel-protection-cellules-classeurs.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Protections de cellules dans Excel"> <img src="img/logo/excel-protection-cellules-classeurs.svg" class="text-center d-inline background-icone" width="" alt="Protections de cellules dans Excel" > </button>
+              </a> </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0"> <a href="excel-recherchev.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Fonctions recherchev() dans Excel"> <img src="img/logo/excel-recherchev.svg" class="text-center d-inline background-icone" width="" alt="Fonctions recherchev() dans Excel" > </button>
+              </a> </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0"> <a href="excel-references-cellules.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Référence de cellules dans Excel"> <img src="img/logo/excel-references-cellules.svg" class="text-center d-inline background-icone" width="" alt="Référence de cellules dans Excel" > </button>
+              </a> </div>
+          </div>
+          <div class="col text-center">
+            <div class="card wall text-center block border-0"> <a href="excel-tableau-croise-dynamique-calcul-champs-calcule.html">
+              <button type="button" href="" class="btn stretched-link" data-toggle="tooltip" data-placement="top" title="Tableau croisé dynamique dans Excel"> <img src="img/logo/excel-tableau-croise-dynamique-calcul-somme-nombre-champs-de-valeurs.svg" class="text-center d-inline background-icone" width="" alt="Tableau croisé dynamique dans Excel" > </button>
+              </a> </div>
+          </div>
+        </div>
+        <!-- #EndLibraryItem --></div>
+      <!-- InstanceEndEditable --> <!-- InstanceBeginEditable name="EditRegion4" -->
+      <div class="col-md-2 d-none d-md-block mr-auto background-blanc "></div>
+      <!-- InstanceEndEditable --></div>
+     </div>
+  <!-- /container --> 
+</main>
+<footer class="">
+  <nav class="navbar text-center row border-top">
+  </nav>
+</footer>
+<script>
+$(function () {
+  $('[data-toggle="tooltip"]').tooltip()
+})
+</script>
+<!-- Bootstrap core JavaScript
+    ================================================== -->
+<!-- Popper.js first, then Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-alpha3/dist/js/bootstrap.bundle.min.js" integrity="sha384-popRpmFF9JQgExhfw5tZT4I9/CI5e2QcuUZPOVXb1m7qUmeR2b50u+YFEYe1wgzy" crossorigin="anonymous"></script>
+<!--Lancement des pop up toast-->
+<script>
+$(document).ready(function(){
+  $('.toast').toast('show');
+});
+</script>
+</body>
+<!-- InstanceEnd --></html>
