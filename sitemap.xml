@@ -1,162 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-
-<url>
-  <loc>https://tuto-excel.com/</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/index.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-obtenir-aide-dans-excel.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-gerer-le-ruban-dans-excel.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-feuille-nom-onglet.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-feuille-couleur-onglet.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-base-fonctionnement.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-inserer-ligne.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-addition-cellules.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-date.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-calendrier-2021.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-protection-cellules-classeurs.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-liste-deroulante.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-references-cellules.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-nom-cellule.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-formules.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-formules-nommees.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-fonction.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-fonction-si.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-formules-texte.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-formules-texte-extraire.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-formules-texte-modifier.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-formules-texte-supprimer.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-formules-matricielles.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-formules-statistiques.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-recherchev.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-graphique-selection-donnees.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-diagramme-gantt.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-tableau-croise-dynamique-calcul-somme-nombre-champs-de-valeurs.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://tuto-excel.com/excel-tableau-croise-dynamique-calcul-champs-calcule.html</loc>
-  <lastmod>2021-01-04T20:17:36+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://tuto-excel.com/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/quel-abonnement-ou-licence-excel-choisir.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-obtenir-aide-dans-excel.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-gerer-le-ruban-dans-excel.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-feuille-nom-onglet.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-feuille-couleur-onglet.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-raccourcis-clavier-se-deplacer-naviguer-selectionner-dans-tableau.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-raccourcis-clavier.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-base-fonctionnement.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-inserer-ligne.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-addition-cellules.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-date.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-calendrier-2021.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-protection-cellules-classeurs.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-liste-deroulante.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-references-cellules.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-nom-cellule.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-formules.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-formules-nommees.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-formules-matricielles.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-fonction.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-fonction-si.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-fonction-somme-si.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-recherchev.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-formules-statistiques.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-formules-texte.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-formules-texte-extraire.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-formules-texte-modifier.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-formules-texte-supprimer.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-formules-texte-compter-nbcar.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-formules-texte-chercher-cherche.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-formules-texte-chercher-trouve.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-formules-texte-extraire-gauche.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-formules-texte-extraire-droite.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-formules-texte-extraire-stxt.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-graphique-selection-donnees.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-diagramme-gantt.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/excel-tableau-croise-dynamique-calcul-champs-calcule.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/contact.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://tuto-excel.com/regles-confidentialite.html</loc><lastmod>2026-12-28</lastmod></url>
 </urlset>

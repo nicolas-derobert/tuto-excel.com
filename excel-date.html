@@ -1,395 +1,46 @@
 <!DOCTYPE html>
-<html lang="fr" prefix="og: http://ogp.me/ns#"><!-- InstanceBegin template="/Templates/modele-imbrique.dwt" codeOutsideHTMLIsLocked="false" -->
+<html lang="fr">
 <head>
 <meta charset="UTF-8">
-<!-- Global site tag (gtag.js) - Google Analytics --> 
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FEBNGPJW3"></script> 
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-2FEBNGPJW3');
-</script> 
-
-<!-- Annonces automatiques Google --> 
-<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script> 
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({
-          google_ad_client: "ca-pub-3848499406324603",
-          enable_page_level_ads: true
-     });
-</script> 
-<script defer src="javascript/messcripts.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- InstanceBeginEditable name="zone-attributs" -->
-<meta name="description" content="Technique pour faire des calculs de date et d'heures dans Excel. Comprendre les différents formats. Utiliser des exemples. Calculer une durée">
-<meta name="author" content="Nicolas Dérobert" />
-<meta property="og:title" content="Apprendre à gérer les dates dans Excel" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://tuto-excel.com/excel-date.html" />
-<meta property="og:image" content="https://tuto-excel.com/img/logo/excel-calendrier.png" />
-<meta property="og:description" content="Toutes les techniques pour faire des calculs de date et d'heures dans Excel. Comprendre les différents formats. Télécharger des exemples. Calculer une durée">
-<meta property="og:site_name" content="tuto-excel.com" />
+<title>Dates et heures dans Excel : formats et calculs de durée</title>
+<meta name="description" content="Comprendre les dates dans Excel, changer leur format, calculer le nombre de jours entre deux dates et la durée entre deux heures.">
+<meta name="author" content="Nicolas Derobert">
+<link rel="canonical" href="https://tuto-excel.com/excel-date.html">
+<meta property="og:title" content="Dates et heures dans Excel : formats et calculs de durée">
+<meta property="og:description" content="Comprendre les dates dans Excel, changer leur format, calculer le nombre de jours entre deux dates et la durée entre deux heures.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://tuto-excel.com/excel-date.html">
+<meta property="og:image" content="https://tuto-excel.com/img/logo-site/tuto-excel-com.png">
+<meta property="og:site_name" content="tuto-excel.com">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FEBNGPJW3"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2FEBNGPJW3');</script>
+<!-- Annonces automatiques Google -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<script>(adsbygoogle=window.adsbygoogle||[]).push({google_ad_client:"ca-pub-3848499406324603",enable_page_level_ads:true});</script>
 <link rel="icon" href="img/tuto-excel-icone.ico">
-<title>Apprendre à gérer les dates dans Excel</title>
-<!-- InstanceEndEditable -->
-<!-- Font Awesome -->
-<!--<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">-->
-
-<!-- Bootstrap core CSS -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-CuOF+2SnTUfTwSZjCXf01h7uYhfOBuxIhGKPbfEJ3+FqH/s6cIFN9bGr1HmAg4fQ" crossorigin="anonymous">
-
-<!-- CSS Bouton social -->
-<link rel="stylesheet" type="text/css" href="css/jssocials.css" />
-<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/jsSocials/1.5.0/jssocials-theme-flat.css" />
-<!-- Mon CSS -->
-<link rel="stylesheet" href="css/couleur.css">
-<link rel="stylesheet" href="css/structure.css">
-<link rel="stylesheet" href="css/tv.css">
-<link rel="stylesheet" href="css/neon.css">
-<!-- Pour la gestion des typographies -->
-<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css?family=Abel|Julius+Sans+One|Rubik+Mono+One|Aclonica|Caveat|Comfortaa|Courgette|Crimson+Text|Days+One|Inconsolata|Indie+Flower|Montserrat|Notable|Oswald|Poiret+One|Ranga|Special+Elite|Zilla+SlabBenchNine:300|Wire+One|Work+Sans:400|Yantramanav:100&display=swap" rel="stylesheet">
-
-<!-- InstanceBeginEditable name="head" -->
-<!-- InstanceEndEditable -->
-
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&amp;family=Familjen+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<div class="text-center"> <a class="navbar-brand  fw-bolder abel deuxem text-vert" href="../"> <img src="img/logo-site/tuto-excel-com.png" alt="Site tuto-excel.com" width="60px" loading="lazy" class="m-4"> Tuto-excel.com</a> </div>
-<nav class="navbar navbar-expand-lg">
-  <button class="navbar-toggler navbar-dark background-bleu shadow" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation"> <span class="navbar-toggler-icon navbar-dark background-bleu"> </span> </button>
-  <div class="collapse navbar-collapse" id="navbarsExampleDefault">
-    <ul class="nav navbar-nav">
-      <a href="../"> <span class="material-icons text-blanc ml-2 mr-2 mt-3"> home </span> </a>
-      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Généralités<b class="caret"></b></a>
-        <ul class="dropdown-menu multi-column columns-2">
-          <div class="row">
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vert">VERSIONS DE EXCEL</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="quel-abonnement-ou-licence-excel-choisir.html"> Quelle version choisir ?</a> </li>
-                </span>
-              </ul>
-            </div>
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vertclair">INTERFACE EXCEL</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="excel-obtenir-aide-dans-excel.html"> <img  src="img/logo/excel-obtenir-aide-dans-excel.svg" class="img-fluid d-inline background-icone" alt=""> Aide dans Excel</a> </li>
-                <li> <a class="dropdown-item" href="excel-gerer-le-ruban-dans-excel.html"> <img  src="img/logo/excel-gerer-le-ruban-dans-excel.svg" class="img-fluid d-inline background-icone" alt=""> Gérer le ruban</a> </li>
-                <li> <a class="dropdown-item" href="excel-feuille-nom-onglet.html"> <img  src="img/logo/excel-feuille-nom-onglet.svg" class="img-fluid d-inline background-icone" alt=""> Renommer les feuilles</a> </li>
-                <li> <a class="dropdown-item" href="excel-feuille-couleur-onglet.html"> <img  src="img/logo/excel-feuille-couleur-onglet.svg" class="img-fluid d-inline background-icone" alt=""> Modifier la couleur des feuilles</a> </li>
-                <li> <a class="dropdown-item" href="excel-raccourcis-clavier-se-deplacer-naviguer-selectionner-dans-tableau.html"> <img  src="img/logo/excel-raccourcis-clavier-se-deplacer-naviguer-selectionner-dans-tableau.svg" class="img-fluid d-inline background-icone" alt=""> <strong></strong> Raccourcis clavier pour naviguer dans un tableau</a> </li>
-                </span>
-              </ul>
-            </div>
-          </div>
-        </ul>
-      </li>
-      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Les bases<b class="caret"></b></a>
-        <ul class="dropdown-menu multi-column columns-2">
-          <div class="row">
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vertclair">PREMIER NIVEAU</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="excel-base-fonctionnement.html"> <img  src="img/logo/excel-base-fonctionnement.svg" class="img-fluid d-inline background-icone" alt=""> Premiers pas</a> </li>
-                <li> <a class="dropdown-item" href="excel-inserer-ligne.html"> <img  src="img/logo/excel-inserer-ligne.svg" class="img-fluid d-inline background-icone" alt=""> Insérer une ligne</a> </li>
-                <li> <a class="dropdown-item" href="excel-addition-cellules.html"> <img  src="img/logo/excel-addition-cellules.svg" class="img-fluid d-inline background-icone" alt=""> Réaliser une addition</a> </li>
-                <li> <a class="dropdown-item" href="excel-date.html"> <img  src="img/logo/excel-date.svg" class="img-fluid d-inline background-icone" alt=""> Les dates</a> </li>
-                <li> <a class="dropdown-item" href="excel-calendrier-2021.html"> <img  src="img/logo/excel-calendrier-2021.svg" class="img-fluid d-inline background-icone" alt=""> Calendrier avec Excel</a> </li>
-                </span>
-              </ul>
-            </div>
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vert">DEUXIEME NIVEAU</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="excel-protection-cellules-classeurs.html"> <img  src="img/logo/excel-protection-cellules-classeurs.svg" class="img-fluid d-inline background-icone" alt=""> Protection de données</a> </li>
-                <li> <a class="dropdown-item" href="excel-liste-deroulante.html"> <img  src="img/logo/excel-liste-deroulante.svg" class="img-fluid d-inline background-icone" alt=""> Liste déroulante</a> </li>
-                <li> <a class="dropdown-item" href="excel-references-cellules.html"> <img  src="img/logo/excel-references-cellules.svg" class="img-fluid d-inline background-icone" alt=""> References de cellules</a> </li>
-                <li> <a class="dropdown-item" href="excel-nom-cellule.html"> <img  src="img/logo/excel-nom-cellule.svg" class="img-fluid d-inline background-icone" alt=""> Noms de cellules</a> </li>
-                <li> <a class="dropdown-item" href="excel-gerer-le-ruban-dans-excel.html"> <img  src="img/logo/excel-gerer-le-ruban-dans-excel.svg" class="img-fluid d-inline background-icone" alt=""> Raccourcis clavier</a> </li>
-                </span>
-              </ul>
-            </div>
-          </div>
-        </ul>
-      </li>
-      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Formules de calcul<b class="caret"></b></a>
-        <ul class="dropdown-menu multi-column columns-2">
-          <div class="row">
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vertclair">PREMIER NIVEAU</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="excel-addition-cellules.html"> <img  src="img/logo/excel-addition-cellules.svg" class="img-fluid d-inline background-icone" alt=""> Réaliser une addition</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules.html"> <img  src="img/logo/excel-formules.svg" class="img-fluid d-inline background-icone" alt=""> Formules</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-nommees.html"> <img  src="img/logo/excel-formules-nommees.svg" class="img-fluid d-inline background-icone" alt=""> Formules nommées</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-matricielles.html"> <img  src="img/logo/excel-formules-matricielles.svg" class="img-fluid d-inline background-icone" alt=""> Formules matricielles</a> </li>
-                </span>
-              </ul>
-            </div>
-          </div>
-        </ul>
-      </li>
-      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Fonctions<b class="caret"></b></a>
-        <ul class="dropdown-menu multi-column columns-2">
-          <div class="row">
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vertclair">FONCTION TEXTE</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="excel-formules-texte.html"> <img  src="img/logo/excel-formules-texte.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions text</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-texte-extraire.html"> <img  src="img/logo/excel-formules-texte-extraire.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions pour extraire texte</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-texte-modifier.html"> <img  src="img/logo/excel-formules-texte-modifier.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions pour modifier texte</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-texte-supprimer.html"> <img  src="img/logo/excel-formules-texte-supprimer.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions pour supprimer textes</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-texte-compter-nbcar.html"> <img  src="img/logo/excel-formules-texte-compter-nbcar.svg" class="img-fluid d-inline background-icone" alt=""> NBCAR</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-texte-chercher-cherche.html"> <img  src="img/logo/excel-formules-texte-chercher-cherche.svg" class="img-fluid d-inline background-icone" alt=""> CHERCHE</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-texte-chercher-trouve.html"> <img  src="img/logo/excel-formules-texte-chercher-trouve.svg" class="img-fluid d-inline background-icone" alt=""> TROUVE</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-texte-extraire-gauche.html"> <img  src="img/logo/excel-formules-texte-extraire-gauche.svg" class="img-fluid d-inline background-icone" alt=""> GAUCHE</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-texte-extraire-droite.html"> <img  src="img/logo/excel-formules-texte-extraire-droite.svg" class="img-fluid d-inline background-icone" alt=""> DROITE</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-texte-extraire-stxt.html"> <img  src="img/logo/excel-formules-texte-extraire-stxt.svg" class="img-fluid d-inline background-icone" alt=""> STXT</a> </li>
-                </span>
-              </ul>
-            </div>
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vert">DEUXIEME NIVEAU</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="excel-fonction.html"> <img  src="img/logo/excel-fonction.svg" class="img-fluid d-inline background-icone" alt=""> Fonction</a> </li>
-                <li> <a class="dropdown-item" href="excel-fonction-si.html"> <img  src="img/logo/excel-fonction-si.svg" class="img-fluid d-inline background-icone" alt=""> SI()</a> </li>
-                <li> <a class="dropdown-item" href="excel-fonction-somme-si.html"> <img  src="img/logo/excel-fonction-somme-si.svg" class="img-fluid d-inline background-icone" alt=""> SOMME.SI()</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-statistiques.html"> <img  src="img/logo/excel-formules-statistiques.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions statistiques</a> </li>
-                <li> <a class="dropdown-item" href="excel-recherchev.html"> <img  src="img/logo/excel-recherchev.svg" class="img-fluid d-inline background-icone" alt=""> RECHECHEV()</a> </li>
-                </span>
-              </ul>
-            </div>
-          </div>
-        </ul>
-      </li>
-      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Les graphiques<strong class="caret"></strong></a>
-        <ul class="dropdown-menu multi-column columns-2">
-          <div class="row">
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vertclair">PREMIER NIVEAU</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="excel-graphique-selection-donnees.html"> <img  src="img/logo/excel-graphique-selection-donnees.svg" class="img-fluid d-inline background-icone" alt=""> Graphique Excel</a> </li>
-                </span>
-              </ul>
-            </div>
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vert">DEUXIEME NIVEAU</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="excel-diagramme-gantt.html"> <img  src="img/logo/excel-diagramme-gantt.svg" class="img-fluid d-inline background-icone" alt=""> Diagramme de Gantt</a> </li>
-                </span>
-              </ul>
-            </div>
-          </div>
-        </ul>
-      </li>
-      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Tableau croisée dynamique<b class="caret"></b></a>
-        <ul class="dropdown-menu multi-column columns-2">
-          <div class="row">
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vertclair">PREMIER NIVEAU</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="excel-tableau-croise-dynamique-calcul-somme-nombre-champs-de-valeurs.html"> <img  src="img/logo/excel-tableau-croise-dynamique-calcul-somme-nombre-champs-de-valeurs.svg" class="img-fluid d-inline background-icone" alt=""> Tableau croisé dynamique - Champs valeur</a> </li>
-                </span>
-              </ul>
-            </div>
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vert">DEUXIEME NIVEAU</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="excel-tableau-croise-dynamique-calcul-champs-calcule.html"> <img  src="img/logo/excel-tableau-croise-dynamique-calcul-champs-calcule.svg" class="img-fluid d-inline background-icone" alt=""> Tableau croisé dynamique - Champs calculés</a> </li>
-                <li> <a class="dropdown-item" href="excel-diagramme-gantt.html"> <img  src="img/logo/excel-diagramme-gantt.svg" class="img-fluid d-inline background-icone" alt=""> Diagramme de Gantt</a> </li>
-                </span>
-              </ul>
-            </div>
-          </div>
-        </ul>
-      </li>
-      <!--<li class="dropdown">
-        <a href="#" class="" data-toggle="dropdown">Contact<b class="caret"></b></a>
-        <ul class="dropdown-menu multi-column">
-          <ul class="multi-column-dropdown">
-            <li>
-              <a class="dropdown-item" href="../contact.html">Contact</a>
-            </li>
-          </ul>
-        </ul>
-      </li>-->
-    </ul>
-  </div>
-
-</nav>
-<main role="main"> 
-  <div class="d-flex m-4 align-items-center justify-content-center flex-row"  > 
-    <!-- LEAN EN LIGNE--> 
-    <!--  <a class="w-25 m-1" href="https://www.leanenligne.com/link/ofJr5Q/KITGDP20?url=https%3A%2F%2Fwww.leanenligne.com%2Fcourse%2Fkit-gestion-de-projet"> <img class="w-75" src="../img/affiliation/affiliation.png" alt="Kit projet"/> </a> --> 
-    <div class="w-75 " >
-    <a class="" href="mailto:derobert.pro@gmail.com" ><img class="w-100 "src="img/affiliation/prestation.png" alt="Prestation conseil excel"/> </a> </div>
-    <!--<div class="row d-flex align-items-center background-vertmedian rounded">
-      <div class="col-12 col-sm-6"> 
-        <p><strong>🌟Accompagnement Sur-Mesure </strong>: De la question ponctuelle au parcours de formation complet, nous adaptons nos services à vos besoins.&nbsp;</p>
-        <p><strong>🔍Formations Ciblées</strong> : Accédez directement aux compétences essentielles, sans perte de temps.
-          
-        ⚡Réactivité Garantie : Obtenez des réponses en moins de 48 heures.&nbsp;</p>
-        <p><strong>🎁Votre Première Heure Offerte </strong>: Découvrez nos services sans engagement (Tarif suivant : 40€/heure).</p>
-        <p><strong>🚀Réservez votre session gratuite</strong> en m'envoyant un mail à <a class="" href="mailto:derobert.pro@gmail.com">derobert.pro@gmail.com</a></p>
-      </div>
-      <div class="col-12 col-sm-6"> <a class="" href="mailto:derobert.pro@gmail.com"><img src="../img/moi/nicolas.derobert-avec-bordure-et fond-vert.png" alt="Kit projet"/></a> </div>
-    </div>-->
-    <!----> 
-    
-  </div>
-  <!-- InstanceBeginEditable name="jumbotron" -->
-  <div class="jumbotron imagefond background-blanc">
-    <div class="row">
-      <div class="col-sm-2"></div>
-      <div class="col-sm-1 divlogo d-inline-block text-center">
-        <img  src="img/logo/excel-calendrier-2021.svg" class="img-fluid d-inline background-icone" alt="Gérer les dates dans Excel">
-      </div>
-      <div class="col-sm-6 vertical-center ">
-        <div class="container rounded">
-          <h1 class="text-center">Gérer les dates dans Excel</h1>
-        </div>
-      </div>
-      <div class="col-sm-3">
-      </div>
-    </div>
-  </div>
-  <!-- InstanceEndEditable -->
-  <div class="container-fluid"> 
-    <div class="row container-principal"> <!-- InstanceBeginEditable name="colonne-gauche" -->
-      <div class="col-md-3 text-center"> </div>
-    <!-- InstanceEndEditable --><!--Mon commentaire--><!-- InstanceBeginEditable name="colonne-centrale" -->
-    <div class="col-md-7 mr-auto background-blanc">
-      <div class=" mescadresblanc">
-        <p class="titrecadre">Ce que vous allez apprendre sur cette page</p>
-        <ul class="bulletspecial2">
-          <li>Comprendre le fonctionnement des dates dans Excel</li>
-          <li>Faire des calculs de dates avec Excel.</li>
-          <li>Appliquer le format date à vos données dans Excel.</li>
-        </ul>
-      </div>
-      <h2>Télécharger le fichier exemple pour gérer les dates dans Excel</h2>
-      <p class="lienfichier">Lien de téléchargement : <a href="fichiers/statistiques/variables/datesethoraires.xlsx">datesethoraires.xlsx</a>
-      </p>
-      <h2>Comprendre le fonctionnement des dates dans Excel</h2>
-      <h3>Les formats de dates</h3>
-      <p>Il y a de nombreuses manières de <strong data-toggle="tooltip" data-placement="top" title="C'est-à-dire de changer l'apparence de la date">formater</strong> les cellules au format date.</p>
-      <p>Dans l'exemple ci-dessous, 2 types de formats sont utilisés : le types 1 et le types 2. <br>
-        Le format date de <strong>type 1</strong> est constitué exclusivement de textes et de symboles. <br>
-        Le format date de <strong>type 2</strong> est constitué de texte. Mais, dans les 2 cas, la date de référence est la même, seule l'apparence change. </p>
-      <div class="text-center">
-        <img src="img/excel/dateetheure/excel-date-format.png" class="img-fluid d-inline" alt="Comprendre le fonctionnement des dates dans Excel" loading="lazy"/></div>
-      <h3>Le fontionnement de Excel </h3>
-      <p>La <strong>date de référence</strong> est un nombre. On peut découvrir ce nombre en changeant le format de la cellule de date à nombre. Pour plus de commodité, je l'ai indiqué dans la dernière ligne. Les cellules au-dessus utilisent ce nombre pour déterminer une date. Il s'agit en fait du nombre de jours écoulés depuis une date initiale. Excel a choisi par défaut la date initiale au <strong>1 janvier 1900</strong>. Ainsi, le  1 janvier 1900 correspond au nombre &quot;1&quot; le 2 janvier 1900 correspond au nombre 2, et cela se poursuit ainsi.</p>
-      <div class="text-center">
-        <img src="img/excel/dateetheure/excel-date-format-nombre.png" class="img-fluid d-inline" alt="Comprendre le fonctionnement des dates dans Excel" loading="lazy"/></div>
-      <h3>Travailler avec des heures</h3>
-      <div class="text-center">
-        <img src="img/excel/dateetheure/excel-heure-format.png" class="img-fluid d-inline" alt="Comprendre le fonctionnement des heures dans Excel" loading="lazy"/>
-      </div>
-      <p>Le nombre, en dernière ligne, correspond à la fraction d'une journée de 24H. Ainsi 12:00 correspond bien à la moitié d'une journée de 24h.</p>
-      <h2>Méthode pour appliquer le format date</h2>
-      <h3>1)  Sélectionner les cellules</h3>
-      <div class="text-center">
-        <img src="img/statistique/variable/datecalcul1.jpg" class="img-fluid d-inline" alt="La méthode pour appliquer le format date / étape 1" loading="lazy"/>
-      </div>
-      <h3>2) Modifier le format de cellule</h3>
-      <p>Dans l'onglet "Accueil" et la zone "Nombre" une liste déroulante vous permet de choisir le type de format de cellule que vous souhaitez appliquer.</p>
-      <div class="text-center">
-        <img src="img/statistique/variable/datecalcul2.jpg" class="img-fluid d-inline" alt="Modifier le format de cellule pour mettre en format date dans Excel" loading="lazy"/>
-      </div>
-      <p>Si vous avez des besoins  précis concernant la mise en forme de la date, vous pouvez sélectionner " Autre format numérique" .</p>
-      <div class="text-center">
-        <img src="img/statistique/variable/datecalcul3.jpg" class="img-fluid d-inline" alt="Modifier le format de cellule pour mettre en format date dans Excel - boite de dialogue" loading="lazy"/>
-      </div>
-      <p>Une nouvelle boîte de dialogue s'ouvre.</p>
-      <p>Dans la zone catégorie, vous pouvez choisir  "Date" puis dans "Type :" le type de date souhaité.</p>
-      <div class="text-center">
-        <img src="img/statistique/variable/datecalcul4.jpg" class="img-fluid d-inline" alt="Choisir  &quot;Date&quot; puis dans &quot;Type :&quot; le type de date souhaité dans la boite de dialogue" loading="lazy"/>
-      </div>
-      <p>
-      </p>
-      <h2>Calculer la durée entre 2 dates</h2>
-      <p>Calculer le nombre de jours entre 2 dates</p>
-      <h3>1) Inscrire les dates dans 2 cellules différentes</h3>
-      <h3>2) Faire la soustraction</h3>
-      <p>Dans une troisième cellule taper "=" suivi des adresses de la cellule de la première date, puis le signe "-" puis l'adresse de la cellule de la seconde date. Vous pouvez suivre l'exemple indiqué ci-dessous.</p>
-      <div class="text-center">
-        <img src="img/statistique/variable/datecalcul6.jpg" class="img-fluid d-inline" alt="Nombre de jours entre 2 dates - calcul" loading="lazy"/>
-      </div>
-      <p>Chaque ligne comporte les mêmes dates dans des formats différents, vous remarquerez que le résultat du calcul est le même quel que soit le format.</p>
-      <div class="text-center">
-        <img src="img/statistique/variable/datecalcul7.jpg" class="img-fluid d-inline" alt="Nombre de jours entre 2 dates - résultat" loading="lazy"/>
-      </div>
-      <p>Il y a donc 11818 jours d'écart entre les 2 dates.</p>
-      <h2>Calculer une durée entre 2 horaires</h2>
-      <p>La logique est identique au calcul effectué sur les dates.</p>
-      <p>Le résultat dans la dernière colonne correspond à une durée : </p>
-      <div class="text-center">
-        <img src="img/excel/dateetheure/excel-heure-ecart-duree.png" class="img-fluid d-inline" alt="Calculer une durée entre 2 heures" loading="lazy"/>
-      </div>
-    </div>
-    <!-- InstanceEndEditable --> <!-- InstanceBeginEditable name="EditRegion4" -->
-      <div class="col-md-2 d-none d-md-block mr-auto background-blanc "><p><img src="img/affiliation/Morpheus/livre-blanc-fonctions.webp" class="img-fluid d-inline" alt="Comprendre le fonctionnement des dates dans Excel" loading="lazy"/>
-    Désirez-vous maîtriser les fonctionnalités d'Excel de A à Z ? Le <a href="https://www.morpheus-formation.fr/produit/fonctions-excel/" target="_blank" rel="noopener noreferrer">e-book de Morpheus Formation</a> est l'outil qu'il vous faut ! Avec ses 143 fonctions détaillées à travers des fiches et des exercices pratiques, ce livre blanc est votre passeport pour devenir un expert d'Excel. Profitez de la promotion en cours et obtenez votre copie à un prix réduit de 19,90 € au lieu de 24,90 €. De plus, vous bénéficierez de mises à jour à vie, vous assurant ainsi d'avoir toujours accès aux dernières fonctions. N'attendez plus, <a href="https://www.morpheus-formation.fr/produit/fonctions-excel/" target="_blank" rel="noopener noreferrer">saisissez cette opportunité</a> pour optimiser votre maîtrise d'Excel !
-</p>
-</div>
-      <!-- InstanceEndEditable --></div>
-     </div>
-  <!-- /container --> 
+<a class="evite" href="#contenu">Aller au contenu</a>
+<header class="tete"><div class="l"><a class="marque" href="index.html"><img src="img/logo-site/tuto-excel-com.png" alt="" width="48" height="37">tuto-excel.com</a>
+<nav aria-label="Menu principal"><a id="ouvrir" href="index.html#fiches" role="button" aria-expanded="false" aria-controls="menu">Toutes les fiches</a><a href="excel-raccourcis-clavier.html">Raccourcis clavier</a><a href="contact.html">Contact</a></nav></div>
+<div id="menu" hidden><div class="l"><div class="champ"><label for="qm">Que voulez-vous faire ?</label><input id="qm" type="search" placeholder="Exemple : date, liste, extraire" autocomplete="off"></div><div class="colonnes"><div class="colonne"><h2>Généralités</h2><ul><li data-m="Quelle version choisir ? Abonnement, licence définitive ou Excel en ligne prix tarif microsoft 365 office Généralités"><a href="quel-abonnement-ou-licence-excel-choisir.html">Quelle version choisir ?</a></li><li data-m="Aide dans Excel Trouver une commande sans la chercher rechercher F1 Généralités"><a href="excel-obtenir-aide-dans-excel.html">Aide dans Excel</a></li><li data-m="Gérer le ruban Afficher, réduire ou masquer le ruban barre outils disparu plein écran Généralités"><a href="excel-gerer-le-ruban-dans-excel.html">Gérer le ruban</a></li><li data-m="Renommer les feuilles Donner un nom clair à chaque onglet feuille déplacer copier Généralités"><a href="excel-feuille-nom-onglet.html">Renommer les feuilles</a></li><li data-m="Colorer les onglets Repérer une feuille par sa couleur couleur feuille Généralités"><a href="excel-feuille-couleur-onglet.html">Colorer les onglets</a></li><li data-m="Naviguer au clavier Se déplacer et sélectionner dans un tableau touche ctrl flèche Généralités"><a href="excel-raccourcis-clavier-se-deplacer-naviguer-selectionner-dans-tableau.html">Naviguer au clavier</a></li><li data-m="Raccourcis clavier Les raccourcis les plus utiles touche ctrl alt Généralités"><a href="excel-raccourcis-clavier.html">Raccourcis clavier</a></li></ul></div><div class="colonne"><h2>Les bases</h2><ul><li data-m="Premiers pas Sélectionner, recopier, numéroter, saisir débuter débutant poignée recopie incrémenter fraction retour à la ligne Les bases"><a href="excel-base-fonctionnement.html">Premiers pas</a></li><li data-m="Insérer une ligne Ajouter une ligne ou une colonne dans un tableau supprimer Les bases"><a href="excel-inserer-ligne.html">Insérer une ligne</a></li><li data-m="Réaliser une addition Additionner des cellules somme total calculatrice Les bases"><a href="excel-addition-cellules.html">Réaliser une addition</a></li><li data-m="Dates et heures Calculer un nombre de jours ou une durée horaire format jour Les bases"><a href="excel-date.html" aria-current="page">Dates et heures</a></li><li data-m="Calendrier 2027 Télécharger ou créer un calendrier jours fériés date Les bases"><a href="excel-calendrier-2021.html">Calendrier 2027</a></li><li data-m="Protéger les cellules Verrouiller des cellules, une feuille, un classeur mot de passe bloquer validation Les bases"><a href="excel-protection-cellules-classeurs.html">Protéger les cellules</a></li><li data-m="Liste déroulante Proposer une liste de choix dans une cellule validation données menu choix Les bases"><a href="excel-liste-deroulante.html">Liste déroulante</a></li><li data-m="Références de cellules Comprendre A1, $A$1 et la touche F4 dollar absolue relative L1C1 recopier Les bases"><a href="excel-references-cellules.html">Références de cellules</a></li><li data-m="Noms de cellules Donner un nom à une cellule ou à une plage nommer zone Les bases"><a href="excel-nom-cellule.html">Noms de cellules</a></li></ul></div><div class="colonne"><h2>Formules de calcul</h2><ul><li data-m="Écrire une formule Calculer et comprendre les messages d’erreur erreur N/A NOM REF VALEUR DIV opérateur Formules de calcul"><a href="excel-formules.html">Écrire une formule</a></li><li data-m="Formules nommées Donner un nom à un calcul puissance nom fichier Formules de calcul"><a href="excel-formules-nommees.html">Formules nommées</a></li><li data-m="Formules matricielles Calculer sur toute une plage à la fois tableau somme conditions FILTRE Formules de calcul"><a href="excel-formules-matricielles.html">Formules matricielles</a></li></ul></div><div class="colonne"><h2>Fonctions</h2><ul><li data-m="Les fonctions Trouver et insérer une fonction NB NBVAL NB.SI compter erreur fx Fonctions"><a href="excel-fonction.html">Les fonctions</a></li><li data-m="SI Afficher un résultat selon une condition condition oui non test Fonctions"><a href="excel-fonction-si.html">SI</a></li><li data-m="SOMME.SI Additionner selon un critère addition condition somme Fonctions"><a href="excel-fonction-somme-si.html">SOMME.SI</a></li><li data-m="RECHERCHEV Retrouver une valeur dans un tableau vlookup chercher recherche recherchex N/A Fonctions"><a href="excel-recherchev.html">RECHERCHEV</a></li><li data-m="Fonctions statistiques Moyenne, rang, prévision, loi normale statistique MOYENNE MAX MIN RANG PREVISION médiane Fonctions"><a href="excel-formules-statistiques.html">Fonctions statistiques</a></li><li data-m="Fonctions de texte Choisir la bonne fonction de texte majuscule Fonctions"><a href="excel-formules-texte.html">Fonctions de texte</a></li><li data-m="Extraire du texte Choisir entre GAUCHE, DROITE et STXT séparer prénom nom Fonctions"><a href="excel-formules-texte-extraire.html">Extraire du texte</a></li><li data-m="Assembler et remplacer Réunir, remplacer ou répéter du texte CONCATENER CONCAT SUBSTITUE REMPLACER REPT texte Fonctions"><a href="excel-formules-texte-modifier.html">Assembler et remplacer</a></li><li data-m="SUPPRESPACE Supprimer les espaces en trop nettoyer texte espace Fonctions"><a href="excel-formules-texte-supprimer.html">SUPPRESPACE</a></li><li data-m="NBCAR Compter les caractères d’un texte longueur Fonctions"><a href="excel-formules-texte-compter-nbcar.html">NBCAR</a></li><li data-m="CHERCHE Trouver la position d’un texte recherche caractère Fonctions"><a href="excel-formules-texte-chercher-cherche.html">CHERCHE</a></li><li data-m="TROUVE Trouver un texte en respectant les majuscules recherche caractère Fonctions"><a href="excel-formules-texte-chercher-trouve.html">TROUVE</a></li><li data-m="GAUCHE Extraire les premiers caractères texte début Fonctions"><a href="excel-formules-texte-extraire-gauche.html">GAUCHE</a></li><li data-m="DROITE Extraire les derniers caractères texte fin Fonctions"><a href="excel-formules-texte-extraire-droite.html">DROITE</a></li><li data-m="STXT Extraire des caractères au milieu d’un texte texte Fonctions"><a href="excel-formules-texte-extraire-stxt.html">STXT</a></li></ul></div><div class="colonne"><h2>Graphiques</h2><ul><li data-m="Créer un graphique Sélectionner les bonnes données courbe histogramme secteurs filtre Graphiques"><a href="excel-graphique-selection-donnees.html">Créer un graphique</a></li><li data-m="Diagramme de Gantt Représenter un planning projet planification tâche Graphiques"><a href="excel-diagramme-gantt.html">Diagramme de Gantt</a></li></ul></div><div class="colonne"><h2>Tableau croisé dynamique</h2><ul><li data-m="Champ calculé Ajouter un calcul dans un tableau croisé TCD Tableau croisé dynamique"><a href="excel-tableau-croise-dynamique-calcul-champs-calcule.html">Champ calculé</a></li></ul></div></div><p class="vide" hidden>Aucune fiche ne correspond. Essayez un mot plus court.</p></div></div></header>
+<main id="contenu">
+<div class="l haut"><p class="fil"><a href="index.html#fiches">Fiches</a> / Les bases</p><h1>Calculer avec des dates et des heures</h1><p class="chapo">Pour Excel, une date est un nombre de jours. C’est pour cela que vous pouvez soustraire deux dates.</p><ul class="liens"><li><a href="fichiers/statistiques/variables/datesethoraires.xlsx" download>Télécharger le fichier d’exemple</a></li></ul></div>
+<section class="bloc"><div class="l"><h2>Combien de jours entre deux dates ?</h2><p>Changez une date et regardez le résultat. Écrivez-la sous la forme jour/mois/année.</p><div class="feuille" id="feuille-5" data-g="{&quot;nl&quot;:4,&quot;nc&quot;:3,&quot;w&quot;:[210,210,130],&quot;d&quot;:{&quot;A1&quot;:&quot;Date 1&quot;,&quot;B1&quot;:&quot;Date 2&quot;,&quot;C1&quot;:&quot;Écart en jours&quot;,&quot;A2&quot;:&quot;31/10/1983&quot;,&quot;B2&quot;:&quot;09/03/2016&quot;,&quot;C2&quot;:&quot;=B2-A2&quot;,&quot;A3&quot;:&quot;=A2&quot;,&quot;B3&quot;:&quot;=B2&quot;,&quot;C3&quot;:&quot;=B3-A3&quot;,&quot;A4&quot;:&quot;=A2&quot;,&quot;B4&quot;:&quot;=B2&quot;,&quot;C4&quot;:&quot;=B4-A4&quot;},&quot;titres&quot;:[1],&quot;fmt&quot;:{&quot;A3&quot;:&quot;J&quot;,&quot;B3&quot;:&quot;J&quot;,&quot;A4&quot;:&quot;g&quot;,&quot;B4&quot;:&quot;g&quot;,&quot;C2&quot;:&quot;g&quot;},&quot;f&quot;:&quot;C2&quot;,&quot;libre&quot;:1,&quot;fixe&quot;:[&quot;A1&quot;,&quot;B1&quot;,&quot;C1&quot;,&quot;A3&quot;,&quot;B3&quot;,&quot;A4&quot;,&quot;B4&quot;,&quot;C2&quot;,&quot;C3&quot;,&quot;C4&quot;],&quot;x&quot;:&quot;Les trois lignes contiennent les mêmes dates dans trois formats. L’écart ne change pas.&quot;}"><div class="cadre"><div class="barre"><span class="adr" aria-hidden="true">C2</span><span class="fx" aria-hidden="true">fx</span><textarea class="saisie" rows="1" aria-label="Contenu de la cellule C2" spellcheck="false" autocomplete="off" autocapitalize="off">=B2-A2</textarea></div><div class="defile"><table class="grille"><thead><tr><th scope="col"><span class="cache">Ligne</span></th><th scope="col" style="min-width:209px">A</th><th scope="col" style="min-width:200px">B</th><th scope="col" style="min-width:148px">C</th></tr></thead><tbody><tr><th scope="row">1</th><td data-c="A1" class="gras">Date 1</td><td data-c="B1" class="gras">Date 2</td><td data-c="C1" class="gras">Écart en jours</td></tr><tr><th scope="row">2</th><td data-c="A2" class="nb t1 ed"><input type="text" value="31/10/1983" aria-label="Cellule A2" size="11" spellcheck="false" autocomplete="off" autocapitalize="off"></td><td data-c="B2" class="nb t0 ed"><input type="text" value="09/03/2016" aria-label="Cellule B2" size="11" spellcheck="false" autocomplete="off" autocapitalize="off"></td><td data-c="C2" class="nb active">11818</td></tr><tr><th scope="row">3</th><td data-c="A3" class="nb">lundi 31 octobre 1983</td><td data-c="B3" class="nb">mercredi 9 mars 2016</td><td data-c="C3" class="nb">11818</td></tr><tr><th scope="row">4</th><td data-c="A4" class="nb">30620</td><td data-c="B4" class="nb">42438</td><td data-c="C4" class="nb">11818</td></tr></tbody></table></div></div><div class="sous"><p class="dire">Les trois lignes contiennent les mêmes dates dans trois formats. L’écart ne change pas.</p><button type="button" class="retablir" hidden>Rétablir l’exemple</button></div></div><p>Placez la date la plus récente en premier : <code>=B2-A2</code>. Si le résultat ressemble à une date, choisissez le format Standard.</p></div></section><section class="bloc pale"><div class="l"><h2>Ce qu’Excel enregistre</h2><div class="duo"><div><p>Excel compte les jours depuis le 1<sup>er</sup> janvier 1900, qui porte le numéro 1. Le 2 janvier 1900 porte le numéro 2, et ainsi de suite.</p><p>Le format change seulement l’apparence. La date « 01/02/1900 » et le nombre 32 sont la même valeur.</p></div><div><figure><a href="img/excel/dateetheure/excel-date-format.png"><img src="img/excel/dateetheure/excel-date-format.png" alt="Deux formats de date pour les mêmes valeurs" width="1161" height="115" loading="lazy"></a></figure><figure><a href="img/excel/dateetheure/excel-date-format-nombre.png"><img src="img/excel/dateetheure/excel-date-format-nombre.png" alt="Les mêmes dates avec leur numéro" width="1161" height="153" loading="lazy"></a><figcaption>La dernière ligne montre le numéro enregistré.</figcaption></figure></div></div></div></section><section class="bloc"><div class="l"><h2>Changer le format d’une date</h2><ol class="etapes"><li><p>Sélectionnez les cellules.</p><img src="img/statistique/variable/datecalcul1.jpg" alt="Capture d’écran : Sélectionnez les cellules." width="319" height="284" loading="lazy"></li><li><p>Dans l’onglet Accueil, groupe Nombre, ouvrez la liste et choisissez Date courte ou Date longue.</p><img src="img/statistique/variable/datecalcul2.jpg" alt="Capture d’écran : Dans l’onglet Accueil, groupe Nombre, ouvrez la liste et choisissez Date courte ou Date longue." width="242" height="306" loading="lazy"></li><li><p>Pour plus de choix, cliquez sur <strong>Autres formats numériques</strong>.</p><img src="img/statistique/variable/datecalcul3.jpg" alt="Capture d’écran : Pour plus de choix, cliquez sur Autres formats numériques." width="207" height="129" loading="lazy"></li><li><p>Dans la catégorie Date, choisissez le type voulu.</p><a href="img/statistique/variable/datecalcul4.jpg"><img src="img/statistique/variable/datecalcul4.jpg" alt="Capture d’écran : Dans la catégorie Date, choisissez le type voulu." width="542" height="293" loading="lazy"></a></li></ol></div></section><section class="bloc pale"><div class="l"><h2>Calculer une durée entre deux heures</h2><p>Une heure est une partie de la journée : 12:00 vaut 0,5, soit la moitié de 24 heures. La soustraction fonctionne donc aussi.</p><div class="feuille" id="feuille-6" data-g="{&quot;nl&quot;:3,&quot;nc&quot;:3,&quot;w&quot;:[130,130,130],&quot;d&quot;:{&quot;A1&quot;:&quot;Début&quot;,&quot;B1&quot;:&quot;Fin&quot;,&quot;C1&quot;:&quot;Durée&quot;,&quot;A2&quot;:&quot;10:30&quot;,&quot;B2&quot;:&quot;12:00&quot;,&quot;C2&quot;:&quot;=B2-A2&quot;,&quot;A3&quot;:&quot;=A2&quot;,&quot;B3&quot;:&quot;=B2&quot;,&quot;C3&quot;:&quot;=B3-A3&quot;},&quot;titres&quot;:[1],&quot;fmt&quot;:{&quot;C2&quot;:&quot;h&quot;,&quot;A3&quot;:&quot;2&quot;,&quot;B3&quot;:&quot;2&quot;,&quot;C3&quot;:&quot;2&quot;},&quot;f&quot;:&quot;C2&quot;,&quot;libre&quot;:1,&quot;fixe&quot;:[&quot;A1&quot;,&quot;B1&quot;,&quot;C1&quot;,&quot;A3&quot;,&quot;B3&quot;,&quot;C2&quot;,&quot;C3&quot;],&quot;x&quot;:&quot;La ligne 3 montre les nombres enregistrés par Excel.&quot;}"><div class="cadre"><div class="barre"><span class="adr" aria-hidden="true">C2</span><span class="fx" aria-hidden="true">fx</span><textarea class="saisie" rows="1" aria-label="Contenu de la cellule C2" spellcheck="false" autocomplete="off" autocapitalize="off">=B2-A2</textarea></div><div class="defile"><table class="grille"><thead><tr><th scope="col"><span class="cache">Ligne</span></th><th scope="col" style="min-width:71px">A</th><th scope="col" style="min-width:71px">B</th><th scope="col" style="min-width:71px">C</th></tr></thead><tbody><tr><th scope="row">1</th><td data-c="A1" class="gras">Début</td><td data-c="B1" class="gras">Fin</td><td data-c="C1" class="gras">Durée</td></tr><tr><th scope="row">2</th><td data-c="A2" class="nb t1 ed"><input type="text" value="10:30" aria-label="Cellule A2" size="6" spellcheck="false" autocomplete="off" autocapitalize="off"></td><td data-c="B2" class="nb t0 ed"><input type="text" value="12:00" aria-label="Cellule B2" size="6" spellcheck="false" autocomplete="off" autocapitalize="off"></td><td data-c="C2" class="nb active">01:30</td></tr><tr><th scope="row">3</th><td data-c="A3" class="nb">0,44</td><td data-c="B3" class="nb">0,50</td><td data-c="C3" class="nb">0,06</td></tr></tbody></table></div></div><div class="sous"><p class="dire">La ligne 3 montre les nombres enregistrés par Excel.</p><button type="button" class="retablir" hidden>Rétablir l’exemple</button></div></div><div class="duo"><figure><a href="img/excel/dateetheure/excel-heure-format.png"><img src="img/excel/dateetheure/excel-heure-format.png" alt="Des heures et leur valeur en nombre" width="1161" height="153" loading="lazy"></a></figure><figure><a href="img/excel/dateetheure/excel-heure-ecart-duree.png"><img src="img/excel/dateetheure/excel-heure-ecart-duree.png" alt="La durée entre deux heures" width="893" height="153" loading="lazy"></a></figure></div><p>Pour une durée de plus de 24 heures, choisissez le format personnalisé <code>[h]:mm</code>. Sinon, Excel repart de zéro après 24 heures.</p></div></section><section class="bloc"><div class="l"><h2>Dans la feuille d’exemple</h2><div class="duo"><div><figure><a href="img/statistique/variable/datecalcul6.jpg"><img src="img/statistique/variable/datecalcul6.jpg" alt="La formule =B2-A2 dans la feuille d’exemple" width="443" height="144" loading="lazy"></a></figure></div><div><figure><a href="img/statistique/variable/datecalcul7.jpg"><img src="img/statistique/variable/datecalcul7.jpg" alt="Le résultat, 11818 jours, sur les trois lignes" width="437" height="90" loading="lazy"></a></figure></div></div><p>Pour aller plus loin, Morpheus Formation propose un <a href="https://www.morpheus-formation.fr/produit/fonctions-excel/">e-book payant sur les fonctions d’Excel</a>, avec 143 fiches et des exercices.</p></div></section>
+<nav class="l suite" aria-label="Autres fiches"><a href="excel-addition-cellules.html"><span>Fiche précédente</span>Réaliser une addition</a><a href="excel-calendrier-2021.html"><span>Fiche suivante</span>Calendrier 2027</a></nav>
 </main>
-<footer class="">
-  <nav class="navbar text-center row border-top">
-  </nav>
-</footer>
-<script>
-$(function () {
-  $('[data-toggle="tooltip"]').tooltip()
-})
-</script>
-<!-- Bootstrap core JavaScript
-    ================================================== -->
-<!-- Popper.js first, then Bootstrap JS -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-alpha3/dist/js/bootstrap.bundle.min.js" integrity="sha384-popRpmFF9JQgExhfw5tZT4I9/CI5e2QcuUZPOVXb1m7qUmeR2b50u+YFEYe1wgzy" crossorigin="anonymous"></script>
-<!--Lancement des pop up toast-->
-<script>
-$(document).ready(function(){
-  $('.toast').toast('show');
-});
-</script>
+<section class="aide"><div class="l"><div><h2>Une formule vous résiste ?</h2><p>Je réponds à vos questions, j’automatise vos tâches répétitives et je vous forme sur le thème de votre choix, à partir de 5 euros. Je vous dis gratuitement si votre besoin est réalisable.</p></div><a class="bouton" href="mailto:derobert.pro@gmail.com">derobert.pro@gmail.com</a></div></section>
+<footer class="l pied"><span>tuto-excel.com</span><a href="contact.html">Contact</a><a href="regles-confidentialite.html">Politique de confidentialité</a></footer>
+<script src="javascript/calcul.js"></script>
+<script src="javascript/feuille.js"></script>
+<script src="javascript/site.js"></script>
 </body>
-<!-- InstanceEnd --></html>
+</html>

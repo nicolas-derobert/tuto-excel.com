@@ -1,370 +1,46 @@
 <!DOCTYPE html>
-<html lang="fr" prefix="og: http://ogp.me/ns#"><!-- InstanceBegin template="/Templates/modele-imbrique.dwt" codeOutsideHTMLIsLocked="false" -->
+<html lang="fr">
 <head>
 <meta charset="UTF-8">
-<!-- Global site tag (gtag.js) - Google Analytics --> 
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FEBNGPJW3"></script> 
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-2FEBNGPJW3');
-</script> 
-
-<!-- Annonces automatiques Google --> 
-<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script> 
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({
-          google_ad_client: "ca-pub-3848499406324603",
-          enable_page_level_ads: true
-     });
-</script> 
-<script defer src="javascript/messcripts.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- InstanceBeginEditable name="zone-attributs" -->
-<meta name="description" content="Apprenez à faire une addition avec Excel avec une ou plusieurs cellules.">
-<meta name="author" content="Nicolas Dérobert" />
-<meta name="twitter:site" content="https://tuto-excel.com/excel-addition-cellules.html">
-<meta name="twitter:title" content="Comment faire des additions dans Excel ?">
-<meta name="twitter:description" content="Apprenez à faire une addition avec Excel avec une ou plusieurs cellules.">
-<meta name="twitter:image:src" content="https://tuto-excel.com/img/logo/excel-addition-cellules.png">
-<meta property="og:title" content="Comment faire des additions dans Excel ?" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://tuto-excel.com/excel-addition-cellules.html" />
-<meta property="og:image" content="https://tuto-excel.com/img/logo/excel-addition-cellules.png" />
-<meta property="og:description" content="Apprenez à faire une addition avec Excel avec une ou plusieurs cellules." >
-<meta property="og:site_name" content="tuto-excel.com" />
+<title>Comment faire une addition dans Excel ?</title>
+<meta name="description" content="Additionner dans Excel : comme sur une calculatrice, avec des cellules, puis avec la fonction SOMME pour une longue liste.">
+<meta name="author" content="Nicolas Derobert">
+<link rel="canonical" href="https://tuto-excel.com/excel-addition-cellules.html">
+<meta property="og:title" content="Comment faire une addition dans Excel ?">
+<meta property="og:description" content="Additionner dans Excel : comme sur une calculatrice, avec des cellules, puis avec la fonction SOMME pour une longue liste.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://tuto-excel.com/excel-addition-cellules.html">
+<meta property="og:image" content="https://tuto-excel.com/img/logo-site/tuto-excel-com.png">
+<meta property="og:site_name" content="tuto-excel.com">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2FEBNGPJW3"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2FEBNGPJW3');</script>
+<!-- Annonces automatiques Google -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<script>(adsbygoogle=window.adsbygoogle||[]).push({google_ad_client:"ca-pub-3848499406324603",enable_page_level_ads:true});</script>
 <link rel="icon" href="img/tuto-excel-icone.ico">
-<title>Comment faire des additions dans Excel ?</title>
-<!-- InstanceEndEditable -->
-<!-- Font Awesome -->
-<!--<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">-->
-
-<!-- Bootstrap core CSS -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-CuOF+2SnTUfTwSZjCXf01h7uYhfOBuxIhGKPbfEJ3+FqH/s6cIFN9bGr1HmAg4fQ" crossorigin="anonymous">
-
-<!-- CSS Bouton social -->
-<link rel="stylesheet" type="text/css" href="css/jssocials.css" />
-<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/jsSocials/1.5.0/jssocials-theme-flat.css" />
-<!-- Mon CSS -->
-<link rel="stylesheet" href="css/couleur.css">
-<link rel="stylesheet" href="css/structure.css">
-<link rel="stylesheet" href="css/tv.css">
-<link rel="stylesheet" href="css/neon.css">
-<!-- Pour la gestion des typographies -->
-<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css?family=Abel|Julius+Sans+One|Rubik+Mono+One|Aclonica|Caveat|Comfortaa|Courgette|Crimson+Text|Days+One|Inconsolata|Indie+Flower|Montserrat|Notable|Oswald|Poiret+One|Ranga|Special+Elite|Zilla+SlabBenchNine:300|Wire+One|Work+Sans:400|Yantramanav:100&display=swap" rel="stylesheet">
-
-<!-- InstanceBeginEditable name="head" -->
-<!--Mon commentaire-->
-<!-- InstanceEndEditable -->
-
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&amp;family=Familjen+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<div class="text-center"> <a class="navbar-brand  fw-bolder abel deuxem text-vert" href="../"> <img src="img/logo-site/tuto-excel-com.png" alt="Site tuto-excel.com" width="60px" loading="lazy" class="m-4"> Tuto-excel.com</a> </div>
-<nav class="navbar navbar-expand-lg">
-  <button class="navbar-toggler navbar-dark background-bleu shadow" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation"> <span class="navbar-toggler-icon navbar-dark background-bleu"> </span> </button>
-  <div class="collapse navbar-collapse" id="navbarsExampleDefault">
-    <ul class="nav navbar-nav">
-      <a href="../"> <span class="material-icons text-blanc ml-2 mr-2 mt-3"> home </span> </a>
-      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Généralités<b class="caret"></b></a>
-        <ul class="dropdown-menu multi-column columns-2">
-          <div class="row">
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vert">VERSIONS DE EXCEL</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="quel-abonnement-ou-licence-excel-choisir.html"> Quelle version choisir ?</a> </li>
-                </span>
-              </ul>
-            </div>
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vertclair">INTERFACE EXCEL</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="excel-obtenir-aide-dans-excel.html"> <img  src="img/logo/excel-obtenir-aide-dans-excel.svg" class="img-fluid d-inline background-icone" alt=""> Aide dans Excel</a> </li>
-                <li> <a class="dropdown-item" href="excel-gerer-le-ruban-dans-excel.html"> <img  src="img/logo/excel-gerer-le-ruban-dans-excel.svg" class="img-fluid d-inline background-icone" alt=""> Gérer le ruban</a> </li>
-                <li> <a class="dropdown-item" href="excel-feuille-nom-onglet.html"> <img  src="img/logo/excel-feuille-nom-onglet.svg" class="img-fluid d-inline background-icone" alt=""> Renommer les feuilles</a> </li>
-                <li> <a class="dropdown-item" href="excel-feuille-couleur-onglet.html"> <img  src="img/logo/excel-feuille-couleur-onglet.svg" class="img-fluid d-inline background-icone" alt=""> Modifier la couleur des feuilles</a> </li>
-                <li> <a class="dropdown-item" href="excel-raccourcis-clavier-se-deplacer-naviguer-selectionner-dans-tableau.html"> <img  src="img/logo/excel-raccourcis-clavier-se-deplacer-naviguer-selectionner-dans-tableau.svg" class="img-fluid d-inline background-icone" alt=""> <strong></strong> Raccourcis clavier pour naviguer dans un tableau</a> </li>
-                </span>
-              </ul>
-            </div>
-          </div>
-        </ul>
-      </li>
-      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Les bases<b class="caret"></b></a>
-        <ul class="dropdown-menu multi-column columns-2">
-          <div class="row">
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vertclair">PREMIER NIVEAU</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="excel-base-fonctionnement.html"> <img  src="img/logo/excel-base-fonctionnement.svg" class="img-fluid d-inline background-icone" alt=""> Premiers pas</a> </li>
-                <li> <a class="dropdown-item" href="excel-inserer-ligne.html"> <img  src="img/logo/excel-inserer-ligne.svg" class="img-fluid d-inline background-icone" alt=""> Insérer une ligne</a> </li>
-                <li> <a class="dropdown-item" href="excel-addition-cellules.html"> <img  src="img/logo/excel-addition-cellules.svg" class="img-fluid d-inline background-icone" alt=""> Réaliser une addition</a> </li>
-                <li> <a class="dropdown-item" href="excel-date.html"> <img  src="img/logo/excel-date.svg" class="img-fluid d-inline background-icone" alt=""> Les dates</a> </li>
-                <li> <a class="dropdown-item" href="excel-calendrier-2021.html"> <img  src="img/logo/excel-calendrier-2021.svg" class="img-fluid d-inline background-icone" alt=""> Calendrier avec Excel</a> </li>
-                </span>
-              </ul>
-            </div>
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vert">DEUXIEME NIVEAU</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="excel-protection-cellules-classeurs.html"> <img  src="img/logo/excel-protection-cellules-classeurs.svg" class="img-fluid d-inline background-icone" alt=""> Protection de données</a> </li>
-                <li> <a class="dropdown-item" href="excel-liste-deroulante.html"> <img  src="img/logo/excel-liste-deroulante.svg" class="img-fluid d-inline background-icone" alt=""> Liste déroulante</a> </li>
-                <li> <a class="dropdown-item" href="excel-references-cellules.html"> <img  src="img/logo/excel-references-cellules.svg" class="img-fluid d-inline background-icone" alt=""> References de cellules</a> </li>
-                <li> <a class="dropdown-item" href="excel-nom-cellule.html"> <img  src="img/logo/excel-nom-cellule.svg" class="img-fluid d-inline background-icone" alt=""> Noms de cellules</a> </li>
-                <li> <a class="dropdown-item" href="excel-gerer-le-ruban-dans-excel.html"> <img  src="img/logo/excel-gerer-le-ruban-dans-excel.svg" class="img-fluid d-inline background-icone" alt=""> Raccourcis clavier</a> </li>
-                </span>
-              </ul>
-            </div>
-          </div>
-        </ul>
-      </li>
-      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Formules de calcul<b class="caret"></b></a>
-        <ul class="dropdown-menu multi-column columns-2">
-          <div class="row">
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vertclair">PREMIER NIVEAU</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="excel-addition-cellules.html"> <img  src="img/logo/excel-addition-cellules.svg" class="img-fluid d-inline background-icone" alt=""> Réaliser une addition</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules.html"> <img  src="img/logo/excel-formules.svg" class="img-fluid d-inline background-icone" alt=""> Formules</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-nommees.html"> <img  src="img/logo/excel-formules-nommees.svg" class="img-fluid d-inline background-icone" alt=""> Formules nommées</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-matricielles.html"> <img  src="img/logo/excel-formules-matricielles.svg" class="img-fluid d-inline background-icone" alt=""> Formules matricielles</a> </li>
-                </span>
-              </ul>
-            </div>
-          </div>
-        </ul>
-      </li>
-      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Fonctions<b class="caret"></b></a>
-        <ul class="dropdown-menu multi-column columns-2">
-          <div class="row">
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vertclair">FONCTION TEXTE</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="excel-formules-texte.html"> <img  src="img/logo/excel-formules-texte.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions text</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-texte-extraire.html"> <img  src="img/logo/excel-formules-texte-extraire.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions pour extraire texte</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-texte-modifier.html"> <img  src="img/logo/excel-formules-texte-modifier.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions pour modifier texte</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-texte-supprimer.html"> <img  src="img/logo/excel-formules-texte-supprimer.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions pour supprimer textes</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-texte-compter-nbcar.html"> <img  src="img/logo/excel-formules-texte-compter-nbcar.svg" class="img-fluid d-inline background-icone" alt=""> NBCAR</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-texte-chercher-cherche.html"> <img  src="img/logo/excel-formules-texte-chercher-cherche.svg" class="img-fluid d-inline background-icone" alt=""> CHERCHE</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-texte-chercher-trouve.html"> <img  src="img/logo/excel-formules-texte-chercher-trouve.svg" class="img-fluid d-inline background-icone" alt=""> TROUVE</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-texte-extraire-gauche.html"> <img  src="img/logo/excel-formules-texte-extraire-gauche.svg" class="img-fluid d-inline background-icone" alt=""> GAUCHE</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-texte-extraire-droite.html"> <img  src="img/logo/excel-formules-texte-extraire-droite.svg" class="img-fluid d-inline background-icone" alt=""> DROITE</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-texte-extraire-stxt.html"> <img  src="img/logo/excel-formules-texte-extraire-stxt.svg" class="img-fluid d-inline background-icone" alt=""> STXT</a> </li>
-                </span>
-              </ul>
-            </div>
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vert">DEUXIEME NIVEAU</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="excel-fonction.html"> <img  src="img/logo/excel-fonction.svg" class="img-fluid d-inline background-icone" alt=""> Fonction</a> </li>
-                <li> <a class="dropdown-item" href="excel-fonction-si.html"> <img  src="img/logo/excel-fonction-si.svg" class="img-fluid d-inline background-icone" alt=""> SI()</a> </li>
-                <li> <a class="dropdown-item" href="excel-fonction-somme-si.html"> <img  src="img/logo/excel-fonction-somme-si.svg" class="img-fluid d-inline background-icone" alt=""> SOMME.SI()</a> </li>
-                <li> <a class="dropdown-item" href="excel-formules-statistiques.html"> <img  src="img/logo/excel-formules-statistiques.svg" class="img-fluid d-inline background-icone" alt=""> Fonctions statistiques</a> </li>
-                <li> <a class="dropdown-item" href="excel-recherchev.html"> <img  src="img/logo/excel-recherchev.svg" class="img-fluid d-inline background-icone" alt=""> RECHECHEV()</a> </li>
-                </span>
-              </ul>
-            </div>
-          </div>
-        </ul>
-      </li>
-      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Les graphiques<strong class="caret"></strong></a>
-        <ul class="dropdown-menu multi-column columns-2">
-          <div class="row">
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vertclair">PREMIER NIVEAU</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="excel-graphique-selection-donnees.html"> <img  src="img/logo/excel-graphique-selection-donnees.svg" class="img-fluid d-inline background-icone" alt=""> Graphique Excel</a> </li>
-                </span>
-              </ul>
-            </div>
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vert">DEUXIEME NIVEAU</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="excel-diagramme-gantt.html"> <img  src="img/logo/excel-diagramme-gantt.svg" class="img-fluid d-inline background-icone" alt=""> Diagramme de Gantt</a> </li>
-                </span>
-              </ul>
-            </div>
-          </div>
-        </ul>
-      </li>
-      <li class="dropdown"> <a href="#" class="" data-toggle="dropdown">Tableau croisée dynamique<b class="caret"></b></a>
-        <ul class="dropdown-menu multi-column columns-2">
-          <div class="row">
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vertclair">PREMIER NIVEAU</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="excel-tableau-croise-dynamique-calcul-somme-nombre-champs-de-valeurs.html"> <img  src="img/logo/excel-tableau-croise-dynamique-calcul-somme-nombre-champs-de-valeurs.svg" class="img-fluid d-inline background-icone" alt=""> Tableau croisé dynamique - Champs valeur</a> </li>
-                </span>
-              </ul>
-            </div>
-            <div class="col-sm-6">
-              <ul class="multi-column-dropdown">
-                <span class="sous-section">
-                <li class="divider"></li>
-                <p class="dropdown-header background-vert">DEUXIEME NIVEAU</p>
-                <li class="divider"></li>
-                <li> <a class="dropdown-item" href="excel-tableau-croise-dynamique-calcul-champs-calcule.html"> <img  src="img/logo/excel-tableau-croise-dynamique-calcul-champs-calcule.svg" class="img-fluid d-inline background-icone" alt=""> Tableau croisé dynamique - Champs calculés</a> </li>
-                <li> <a class="dropdown-item" href="excel-diagramme-gantt.html"> <img  src="img/logo/excel-diagramme-gantt.svg" class="img-fluid d-inline background-icone" alt=""> Diagramme de Gantt</a> </li>
-                </span>
-              </ul>
-            </div>
-          </div>
-        </ul>
-      </li>
-      <!--<li class="dropdown">
-        <a href="#" class="" data-toggle="dropdown">Contact<b class="caret"></b></a>
-        <ul class="dropdown-menu multi-column">
-          <ul class="multi-column-dropdown">
-            <li>
-              <a class="dropdown-item" href="../contact.html">Contact</a>
-            </li>
-          </ul>
-        </ul>
-      </li>-->
-    </ul>
-  </div>
-
-</nav>
-<main role="main"> 
-  <div class="d-flex m-4 align-items-center justify-content-center flex-row"  > 
-    <!-- LEAN EN LIGNE--> 
-    <!--  <a class="w-25 m-1" href="https://www.leanenligne.com/link/ofJr5Q/KITGDP20?url=https%3A%2F%2Fwww.leanenligne.com%2Fcourse%2Fkit-gestion-de-projet"> <img class="w-75" src="../img/affiliation/affiliation.png" alt="Kit projet"/> </a> --> 
-    <div class="w-75 " >
-    <a class="" href="mailto:derobert.pro@gmail.com" ><img class="w-100 "src="img/affiliation/prestation.png" alt="Prestation conseil excel"/> </a> </div>
-    <!--<div class="row d-flex align-items-center background-vertmedian rounded">
-      <div class="col-12 col-sm-6"> 
-        <p><strong>🌟Accompagnement Sur-Mesure </strong>: De la question ponctuelle au parcours de formation complet, nous adaptons nos services à vos besoins.&nbsp;</p>
-        <p><strong>🔍Formations Ciblées</strong> : Accédez directement aux compétences essentielles, sans perte de temps.
-          
-        ⚡Réactivité Garantie : Obtenez des réponses en moins de 48 heures.&nbsp;</p>
-        <p><strong>🎁Votre Première Heure Offerte </strong>: Découvrez nos services sans engagement (Tarif suivant : 40€/heure).</p>
-        <p><strong>🚀Réservez votre session gratuite</strong> en m'envoyant un mail à <a class="" href="mailto:derobert.pro@gmail.com">derobert.pro@gmail.com</a></p>
-      </div>
-      <div class="col-12 col-sm-6"> <a class="" href="mailto:derobert.pro@gmail.com"><img src="../img/moi/nicolas.derobert-avec-bordure-et fond-vert.png" alt="Kit projet"/></a> </div>
-    </div>-->
-    <!----> 
-    
-  </div>
-  <!-- InstanceBeginEditable name="jumbotron" -->
-  <div class="jumbotron imagefond background-blanc">
-    <div class="row">
-      <div class="col-sm-2"></div>
-      <div class="col-sm-1 divlogo d-inline-block text-center"> <strong>
-        <img  src="img/logo/excel-addition-cellules.svg" class="img-fluid d-inline background-icone" alt="description-logo">
-        </strong></div>
-      <div class="col-sm-6 vertical-center ">
-        <div class="container rounded">
-          <h1 class="text-center">Comment additionner sur Excel ?</h1>
-        </div>
-      </div>
-      <div class="col-sm-3"> </div>
-    </div>
-  </div>
-  <!-- InstanceEndEditable -->
-  <div class="container-fluid"> 
-    <div class="row container-principal"> <!-- InstanceBeginEditable name="colonne-gauche" -->
-      <div class="col-md-3 text-center"> </div>
-    <!-- InstanceEndEditable --><!--Mon commentaire--><!-- InstanceBeginEditable name="colonne-centrale" -->
-    <div class="col-md-7 mr-auto background-blanc">
-        <h2 class="technique">Effectuer une addition comme une calculatrice        </h2>
-        <p>Excel peut fonctionner comme une <strong>calculatrice</strong> pour cela il faut suffit de réaliser les opérations suivantes :        </p>
-        <ol class="list-numbered">
-          <li>Double-clique dans la cellule A1 et insérer le signe égal<kbd class="caracteres">=</kbd>.</li>
-          <p class="text-center">
-            <img src="img/excel/addition/addition-methode-une-cellule-etape-1.png" class="img-fluid rounded " alt="Excel comme une calculatrice étape 1"  loading="lazy"/>
-          </p>
-          
-          <li>Taper les valeurs <kbd class="caracteres">1 + 1</kbd> à la suite dans la même cellule. </li>
-          
-          <p class="text-center">
-            <img src="img/excel/addition/addition-methode-une-cellule-etape-2.png" class="img-fluid rounded " alt="Excel comme une calculatrice étape 2"  loading="lazy"/>
-          </p>
-          <li>Terminer en appuyant sur la touche Entrée.&nbsp; </li>
-          <p class="text-center">
-            <img src="img/excel/addition/addition-methode-une-cellule-etape-3.png" class="img-fluid rounded " alt="Excel comme une calculatrice étape 3"  loading="lazy"/>
-          </p>
-          <p>Même si Excel peut fonctionner comme une calculatrice, l'intérêt d'utiliser un tableur et de pouvoir fonctionner en se basant sur des références de cellules. L'intéret est ainsi de pouvoir faire évoluer rapidement les différentes composantes de l'addition. Voyons cela simplement avec la technique ci-dessous.</p></ol>
-        <h2 class="technique">Effectuer une addition de cellules        </h2>
-          <ol class="list-numbered">
-            <li> Double-cliquer dans la cellule A1 et taper la valeur <kbd class="caracteres">1</kbd> puis appuyez sur Entrée.</li>
-            <p class="text-center">
-              <img src="img/excel/addition/addition-methode-cellules-distinctes-etape-1.png" class="img-fluid rounded " alt="Excel addition étape 1"  loading="lazy"/>
-            </p>
-            <li>Double-cliquer dans la cellule A2 et taper la valeur <kbd class="caracteres">1</kbd> puis appuyez sur Entrée.</li>
-            <p class="text-center">
-              <img src="img/excel/addition/addition-methode-cellules-distinctes-etape-2.png" class="img-fluid rounded " alt="Excel addition étape 2"  loading="lazy"/>
-            </p>
-            <li>Double-clique dans la cellule A3 et insérer le signe <kbd class="caracteres">=</kbd> </li>
-            <p class="text-center">
-              <img src="img/excel/addition/addition-methode-cellules-distinctes-etape-3.png" class="img-fluid rounded " alt="Excel addition étape 3"  loading="lazy"/>
-            </p>
-            <li>Puis la référence de la cellule A1 suivi du signe + suivi de la référence de la cellule A2. <kbd class="caracteres">=A1+A2</kbd></li>
-            <p class="text-center">
-              <img src="img/excel/addition/addition-methode-cellules-distinctes-etape-5.png" class="img-fluid rounded " alt="Excel addition étape 4"  loading="lazy"/>
-            </p>
-            <li>Terminer en appuyant sur la touche <kbd>Entrée</kbd> </li>
-            
-            <p class="text-center">
-              <img src="img/excel/addition/addition-methode-cellules-distinctes-etape-6.png" class="img-fluid rounded " alt="Excel addition étape 5"  loading="lazy"/>
-            </p><p>Si vous avez plus de cellules à additionner,  vous pouvez reproduire le mécanisme ci-dessus en ajoutant plus ainsi que la référence de la cellule à additionner.</p>
-          </ol>
-      </div>
-      <!-- InstanceEndEditable --> <!-- InstanceBeginEditable name="EditRegion4" -->
-      <div class="col-md-2 d-none d-md-block mr-auto background-blanc "></div>
-      <!-- InstanceEndEditable --></div>
-     </div>
-  <!-- /container --> 
+<a class="evite" href="#contenu">Aller au contenu</a>
+<header class="tete"><div class="l"><a class="marque" href="index.html"><img src="img/logo-site/tuto-excel-com.png" alt="" width="48" height="37">tuto-excel.com</a>
+<nav aria-label="Menu principal"><a id="ouvrir" href="index.html#fiches" role="button" aria-expanded="false" aria-controls="menu">Toutes les fiches</a><a href="excel-raccourcis-clavier.html">Raccourcis clavier</a><a href="contact.html">Contact</a></nav></div>
+<div id="menu" hidden><div class="l"><div class="champ"><label for="qm">Que voulez-vous faire ?</label><input id="qm" type="search" placeholder="Exemple : date, liste, extraire" autocomplete="off"></div><div class="colonnes"><div class="colonne"><h2>Généralités</h2><ul><li data-m="Quelle version choisir ? Abonnement, licence définitive ou Excel en ligne prix tarif microsoft 365 office Généralités"><a href="quel-abonnement-ou-licence-excel-choisir.html">Quelle version choisir ?</a></li><li data-m="Aide dans Excel Trouver une commande sans la chercher rechercher F1 Généralités"><a href="excel-obtenir-aide-dans-excel.html">Aide dans Excel</a></li><li data-m="Gérer le ruban Afficher, réduire ou masquer le ruban barre outils disparu plein écran Généralités"><a href="excel-gerer-le-ruban-dans-excel.html">Gérer le ruban</a></li><li data-m="Renommer les feuilles Donner un nom clair à chaque onglet feuille déplacer copier Généralités"><a href="excel-feuille-nom-onglet.html">Renommer les feuilles</a></li><li data-m="Colorer les onglets Repérer une feuille par sa couleur couleur feuille Généralités"><a href="excel-feuille-couleur-onglet.html">Colorer les onglets</a></li><li data-m="Naviguer au clavier Se déplacer et sélectionner dans un tableau touche ctrl flèche Généralités"><a href="excel-raccourcis-clavier-se-deplacer-naviguer-selectionner-dans-tableau.html">Naviguer au clavier</a></li><li data-m="Raccourcis clavier Les raccourcis les plus utiles touche ctrl alt Généralités"><a href="excel-raccourcis-clavier.html">Raccourcis clavier</a></li></ul></div><div class="colonne"><h2>Les bases</h2><ul><li data-m="Premiers pas Sélectionner, recopier, numéroter, saisir débuter débutant poignée recopie incrémenter fraction retour à la ligne Les bases"><a href="excel-base-fonctionnement.html">Premiers pas</a></li><li data-m="Insérer une ligne Ajouter une ligne ou une colonne dans un tableau supprimer Les bases"><a href="excel-inserer-ligne.html">Insérer une ligne</a></li><li data-m="Réaliser une addition Additionner des cellules somme total calculatrice Les bases"><a href="excel-addition-cellules.html" aria-current="page">Réaliser une addition</a></li><li data-m="Dates et heures Calculer un nombre de jours ou une durée horaire format jour Les bases"><a href="excel-date.html">Dates et heures</a></li><li data-m="Calendrier 2027 Télécharger ou créer un calendrier jours fériés date Les bases"><a href="excel-calendrier-2021.html">Calendrier 2027</a></li><li data-m="Protéger les cellules Verrouiller des cellules, une feuille, un classeur mot de passe bloquer validation Les bases"><a href="excel-protection-cellules-classeurs.html">Protéger les cellules</a></li><li data-m="Liste déroulante Proposer une liste de choix dans une cellule validation données menu choix Les bases"><a href="excel-liste-deroulante.html">Liste déroulante</a></li><li data-m="Références de cellules Comprendre A1, $A$1 et la touche F4 dollar absolue relative L1C1 recopier Les bases"><a href="excel-references-cellules.html">Références de cellules</a></li><li data-m="Noms de cellules Donner un nom à une cellule ou à une plage nommer zone Les bases"><a href="excel-nom-cellule.html">Noms de cellules</a></li></ul></div><div class="colonne"><h2>Formules de calcul</h2><ul><li data-m="Écrire une formule Calculer et comprendre les messages d’erreur erreur N/A NOM REF VALEUR DIV opérateur Formules de calcul"><a href="excel-formules.html">Écrire une formule</a></li><li data-m="Formules nommées Donner un nom à un calcul puissance nom fichier Formules de calcul"><a href="excel-formules-nommees.html">Formules nommées</a></li><li data-m="Formules matricielles Calculer sur toute une plage à la fois tableau somme conditions FILTRE Formules de calcul"><a href="excel-formules-matricielles.html">Formules matricielles</a></li></ul></div><div class="colonne"><h2>Fonctions</h2><ul><li data-m="Les fonctions Trouver et insérer une fonction NB NBVAL NB.SI compter erreur fx Fonctions"><a href="excel-fonction.html">Les fonctions</a></li><li data-m="SI Afficher un résultat selon une condition condition oui non test Fonctions"><a href="excel-fonction-si.html">SI</a></li><li data-m="SOMME.SI Additionner selon un critère addition condition somme Fonctions"><a href="excel-fonction-somme-si.html">SOMME.SI</a></li><li data-m="RECHERCHEV Retrouver une valeur dans un tableau vlookup chercher recherche recherchex N/A Fonctions"><a href="excel-recherchev.html">RECHERCHEV</a></li><li data-m="Fonctions statistiques Moyenne, rang, prévision, loi normale statistique MOYENNE MAX MIN RANG PREVISION médiane Fonctions"><a href="excel-formules-statistiques.html">Fonctions statistiques</a></li><li data-m="Fonctions de texte Choisir la bonne fonction de texte majuscule Fonctions"><a href="excel-formules-texte.html">Fonctions de texte</a></li><li data-m="Extraire du texte Choisir entre GAUCHE, DROITE et STXT séparer prénom nom Fonctions"><a href="excel-formules-texte-extraire.html">Extraire du texte</a></li><li data-m="Assembler et remplacer Réunir, remplacer ou répéter du texte CONCATENER CONCAT SUBSTITUE REMPLACER REPT texte Fonctions"><a href="excel-formules-texte-modifier.html">Assembler et remplacer</a></li><li data-m="SUPPRESPACE Supprimer les espaces en trop nettoyer texte espace Fonctions"><a href="excel-formules-texte-supprimer.html">SUPPRESPACE</a></li><li data-m="NBCAR Compter les caractères d’un texte longueur Fonctions"><a href="excel-formules-texte-compter-nbcar.html">NBCAR</a></li><li data-m="CHERCHE Trouver la position d’un texte recherche caractère Fonctions"><a href="excel-formules-texte-chercher-cherche.html">CHERCHE</a></li><li data-m="TROUVE Trouver un texte en respectant les majuscules recherche caractère Fonctions"><a href="excel-formules-texte-chercher-trouve.html">TROUVE</a></li><li data-m="GAUCHE Extraire les premiers caractères texte début Fonctions"><a href="excel-formules-texte-extraire-gauche.html">GAUCHE</a></li><li data-m="DROITE Extraire les derniers caractères texte fin Fonctions"><a href="excel-formules-texte-extraire-droite.html">DROITE</a></li><li data-m="STXT Extraire des caractères au milieu d’un texte texte Fonctions"><a href="excel-formules-texte-extraire-stxt.html">STXT</a></li></ul></div><div class="colonne"><h2>Graphiques</h2><ul><li data-m="Créer un graphique Sélectionner les bonnes données courbe histogramme secteurs filtre Graphiques"><a href="excel-graphique-selection-donnees.html">Créer un graphique</a></li><li data-m="Diagramme de Gantt Représenter un planning projet planification tâche Graphiques"><a href="excel-diagramme-gantt.html">Diagramme de Gantt</a></li></ul></div><div class="colonne"><h2>Tableau croisé dynamique</h2><ul><li data-m="Champ calculé Ajouter un calcul dans un tableau croisé TCD Tableau croisé dynamique"><a href="excel-tableau-croise-dynamique-calcul-champs-calcule.html">Champ calculé</a></li></ul></div></div><p class="vide" hidden>Aucune fiche ne correspond. Essayez un mot plus court.</p></div></div></header>
+<main id="contenu">
+<div class="l haut"><p class="fil"><a href="index.html#fiches">Fiches</a> / Les bases</p><h1>Réaliser une addition</h1><p class="chapo">Une addition commence toujours par le signe égal. Ensuite, désignez les cellules plutôt que les nombres : le total se met à jour tout seul.</p></div>
+<section class="bloc"><div class="l"><h2>Essayez</h2><p>Changez 1 en 25 dans la cellule A1. Le total en A3 suit.</p><div class="feuille" id="feuille-3" data-g="{&quot;nl&quot;:3,&quot;nc&quot;:2,&quot;w&quot;:[140,140],&quot;d&quot;:{&quot;A1&quot;:1,&quot;A2&quot;:1,&quot;A3&quot;:&quot;=A1+A2&quot;},&quot;f&quot;:&quot;A3&quot;,&quot;libre&quot;:1,&quot;x&quot;:&quot;La formule en A3 additionne A1 (en bleu) et A2 (en rouge).&quot;}"><div class="cadre"><div class="barre"><span class="adr" aria-hidden="true">A3</span><span class="fx" aria-hidden="true">fx</span><textarea class="saisie" rows="1" aria-label="Contenu de la cellule A3" spellcheck="false" autocomplete="off" autocapitalize="off">=A1+A2</textarea></div><div class="defile"><table class="grille"><thead><tr><th scope="col"><span class="cache">Ligne</span></th><th scope="col" style="min-width:56px">A</th><th scope="col" style="min-width:60px">B</th></tr></thead><tbody><tr><th scope="row">1</th><td data-c="A1" class="nb t0 ed"><input type="text" value="1" aria-label="Cellule A1" size="4" spellcheck="false" autocomplete="off" autocapitalize="off"></td><td data-c="B1" class="ed"><input type="text" value="" aria-label="Cellule B1" size="4" spellcheck="false" autocomplete="off" autocapitalize="off"></td></tr><tr><th scope="row">2</th><td data-c="A2" class="nb t1 ed"><input type="text" value="1" aria-label="Cellule A2" size="4" spellcheck="false" autocomplete="off" autocapitalize="off"></td><td data-c="B2" class="ed"><input type="text" value="" aria-label="Cellule B2" size="4" spellcheck="false" autocomplete="off" autocapitalize="off"></td></tr><tr><th scope="row">3</th><td data-c="A3" class="nb active ed"><input type="text" value="2" aria-label="Cellule A3" size="4" spellcheck="false" autocomplete="off" autocapitalize="off"></td><td data-c="B3" class="ed"><input type="text" value="" aria-label="Cellule B3" size="4" spellcheck="false" autocomplete="off" autocapitalize="off"></td></tr></tbody></table></div></div><div class="sous"><p class="dire">La formule en A3 additionne A1 (en bleu) et A2 (en rouge).</p><button type="button" class="retablir" hidden>Rétablir l’exemple</button></div></div></div></section><section class="bloc pale"><div class="l"><h2>Additionner des cellules</h2><ol class="etapes"><li><p>Dans A1, écrivez 1 et appuyez sur Entrée.</p><img src="img/excel/addition/addition-methode-cellules-distinctes-etape-1.png" alt="Capture d’écran : Dans A1, écrivez 1 et appuyez sur Entrée." width="367" height="222" loading="lazy"></li><li><p>Dans A2, écrivez 1 et appuyez sur Entrée.</p><img src="img/excel/addition/addition-methode-cellules-distinctes-etape-2.png" alt="Capture d’écran : Dans A2, écrivez 1 et appuyez sur Entrée." width="358" height="200" loading="lazy"></li><li><p>Dans A3, écrivez le signe =.</p><img src="img/excel/addition/addition-methode-cellules-distinctes-etape-3.png" alt="Capture d’écran : Dans A3, écrivez le signe =." width="378" height="191" loading="lazy"></li><li><p>Cliquez sur A1, écrivez +, puis cliquez sur A2. Vous obtenez <code>=A1+A2</code>.</p><img src="img/excel/addition/addition-methode-cellules-distinctes-etape-5.png" alt="Capture d’écran : Cliquez sur A1, écrivez +, puis cliquez sur A2. Vous obtenez =A1+A2." width="373" height="202" loading="lazy"></li><li><p>Appuyez sur Entrée. Le résultat s’affiche.</p><img src="img/excel/addition/addition-methode-cellules-distinctes-etape-6.png" alt="Capture d’écran : Appuyez sur Entrée. Le résultat s’affiche." width="376" height="199" loading="lazy"></li></ol></div></section><section class="bloc"><div class="l"><h2>Additionner une longue liste</h2><p>Pour dix cellules, la formule avec des + devient longue. Utilisez la fonction SOMME : <code>=SOMME(A1:A10)</code>. Les deux points veulent dire « de A1 jusqu’à A10 ».</p><p>Encore plus rapide : placez-vous sous la liste et appuyez sur <kbd>Alt</kbd> + <kbd>=</kbd>. Excel écrit la fonction SOMME pour vous.</p><div class="feuille" id="feuille-4" data-g="{&quot;nl&quot;:5,&quot;nc&quot;:2,&quot;w&quot;:[140,140],&quot;d&quot;:{&quot;A1&quot;:&quot;Lundi&quot;,&quot;B1&quot;:12,&quot;A2&quot;:&quot;Mardi&quot;,&quot;B2&quot;:8,&quot;A3&quot;:&quot;Mercredi&quot;,&quot;B3&quot;:15,&quot;A4&quot;:&quot;Jeudi&quot;,&quot;B4&quot;:9,&quot;A5&quot;:&quot;Total&quot;,&quot;B5&quot;:&quot;=SOMME(B1:B4)&quot;},&quot;gras&quot;:[&quot;A5&quot;],&quot;f&quot;:&quot;B5&quot;,&quot;libre&quot;:1}"><div class="cadre"><div class="barre"><span class="adr" aria-hidden="true">B5</span><span class="fx" aria-hidden="true">fx</span><textarea class="saisie" rows="1" aria-label="Contenu de la cellule B5" spellcheck="false" autocomplete="off" autocapitalize="off">=SOMME(B1:B4)</textarea></div><div class="defile"><table class="grille"><thead><tr><th scope="col"><span class="cache">Ligne</span></th><th scope="col" style="min-width:97px">A</th><th scope="col" style="min-width:56px">B</th></tr></thead><tbody><tr><th scope="row">1</th><td data-c="A1" class="ed"><input type="text" value="Lundi" aria-label="Cellule A1" size="6" spellcheck="false" autocomplete="off" autocapitalize="off"></td><td data-c="B1" class="nb t0 ed"><input type="text" value="12" aria-label="Cellule B1" size="4" spellcheck="false" autocomplete="off" autocapitalize="off"></td></tr><tr><th scope="row">2</th><td data-c="A2" class="ed"><input type="text" value="Mardi" aria-label="Cellule A2" size="6" spellcheck="false" autocomplete="off" autocapitalize="off"></td><td data-c="B2" class="nb t0 ed"><input type="text" value="8" aria-label="Cellule B2" size="4" spellcheck="false" autocomplete="off" autocapitalize="off"></td></tr><tr><th scope="row">3</th><td data-c="A3" class="ed"><input type="text" value="Mercredi" aria-label="Cellule A3" size="9" spellcheck="false" autocomplete="off" autocapitalize="off"></td><td data-c="B3" class="nb t0 ed"><input type="text" value="15" aria-label="Cellule B3" size="4" spellcheck="false" autocomplete="off" autocapitalize="off"></td></tr><tr><th scope="row">4</th><td data-c="A4" class="ed"><input type="text" value="Jeudi" aria-label="Cellule A4" size="6" spellcheck="false" autocomplete="off" autocapitalize="off"></td><td data-c="B4" class="nb t0 ed"><input type="text" value="9" aria-label="Cellule B4" size="4" spellcheck="false" autocomplete="off" autocapitalize="off"></td></tr><tr><th scope="row">5</th><td data-c="A5" class="gras ed"><input type="text" value="Total" aria-label="Cellule A5" size="6" spellcheck="false" autocomplete="off" autocapitalize="off"></td><td data-c="B5" class="nb active ed"><input type="text" value="44" aria-label="Cellule B5" size="4" spellcheck="false" autocomplete="off" autocapitalize="off"></td></tr></tbody></table></div></div><div class="sous"><p class="dire"></p><button type="button" class="retablir" hidden>Rétablir l’exemple</button></div></div></div></section><section class="bloc pale"><div class="l"><h2>Excel comme calculatrice</h2><p>Vous pouvez aussi écrire les nombres dans la formule. C’est pratique pour un calcul isolé, mais il faut réécrire la formule quand un nombre change.</p><ol class="etapes"><li><p>Dans A1, écrivez le signe =.</p><img src="img/excel/addition/addition-methode-une-cellule-etape-1.png" alt="Capture d’écran : Dans A1, écrivez le signe =." width="372" height="208" loading="lazy"></li><li><p>Ajoutez 1+1 dans la même cellule.</p><img src="img/excel/addition/addition-methode-une-cellule-etape-2.png" alt="Capture d’écran : Ajoutez 1+1 dans la même cellule." width="377" height="203" loading="lazy"></li><li><p>Appuyez sur Entrée.</p><img src="img/excel/addition/addition-methode-une-cellule-etape-3.png" alt="Capture d’écran : Appuyez sur Entrée." width="378" height="205" loading="lazy"></li></ol></div></section>
+<nav class="l suite" aria-label="Autres fiches"><a href="excel-inserer-ligne.html"><span>Fiche précédente</span>Insérer une ligne</a><a href="excel-date.html"><span>Fiche suivante</span>Dates et heures</a></nav>
 </main>
-<footer class="">
-  <nav class="navbar text-center row border-top">
-  </nav>
-</footer>
-<script>
-$(function () {
-  $('[data-toggle="tooltip"]').tooltip()
-})
-</script>
-<!-- Bootstrap core JavaScript
-    ================================================== -->
-<!-- Popper.js first, then Bootstrap JS -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-alpha3/dist/js/bootstrap.bundle.min.js" integrity="sha384-popRpmFF9JQgExhfw5tZT4I9/CI5e2QcuUZPOVXb1m7qUmeR2b50u+YFEYe1wgzy" crossorigin="anonymous"></script>
-<!--Lancement des pop up toast-->
-<script>
-$(document).ready(function(){
-  $('.toast').toast('show');
-});
-</script>
+<section class="aide"><div class="l"><div><h2>Une formule vous résiste ?</h2><p>Je réponds à vos questions, j’automatise vos tâches répétitives et je vous forme sur le thème de votre choix, à partir de 5 euros. Je vous dis gratuitement si votre besoin est réalisable.</p></div><a class="bouton" href="mailto:derobert.pro@gmail.com">derobert.pro@gmail.com</a></div></section>
+<footer class="l pied"><span>tuto-excel.com</span><a href="contact.html">Contact</a><a href="regles-confidentialite.html">Politique de confidentialité</a></footer>
+<script src="javascript/calcul.js"></script>
+<script src="javascript/feuille.js"></script>
+<script src="javascript/site.js"></script>
 </body>
-<!-- InstanceEnd --></html>
+</html>
