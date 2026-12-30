@@ -124,6 +124,21 @@ button.t0[aria-pressed=true]{background:#DCE8F8}button.t1[aria-pressed=true]{bac
 .aide .bouton{background:#fff;color:var(--v)}
 .pied{padding-top:20px;padding-bottom:26px;display:flex;flex-wrap:wrap;gap:4px 28px;color:var(--g);font-size:17px}
 .portrait{float:left;width:100px;margin:4px 20px 10px 0;border-radius:4px}
+/* Graphique à axe coupé, secteurs et barres, sources */
+.axes{margin:0 0 22px;max-width:720px}.axes .bascule{margin-bottom:12px}
+.cadre-axes{border:1px solid var(--b);border-radius:6px;background:#fff;padding:16px 18px 18px}
+.saisies{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:22px}.saisies label{color:var(--g);font-size:17px;min-width:0}
+.saisies input{display:block;width:100%;min-height:44px;margin-top:3px;padding:0 10px;border:1px solid #6E857A;border-radius:4px;background:#fff;color:var(--e);font-size:19px}
+.colonnes-axes{display:grid;grid-template-columns:repeat(3,1fr);gap:0 12px;text-align:center}
+.colonnes-axes>div>div{height:230px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;border-bottom:2px solid var(--e);margin:0 -6px}
+.colonnes-axes b{display:block;width:min(92px,72%);background:var(--v);transition:height .25s}.colonnes-axes span{display:block;padding-top:6px}
+.colonnes-axes[data-bas]::after{content:attr(data-bas);grid-column:1/-1;color:var(--g);font-size:17px;text-align:left;margin-top:8px}
+.axes .dire{margin:12px 0 0;font-weight:700}
+.dessin-secteurs,.dessin-barres{display:block;width:100%;max-width:360px;height:auto}.dessin-secteurs{max-width:300px}
+.dessin-secteurs path{fill:var(--v);stroke:#fff;stroke-width:3}.dessin-secteurs text{fill:#fff;font-size:19px;font-weight:700}
+.dessin-barres rect{fill:var(--v)}.dessin-barres text{fill:var(--e);font-size:18px}
+.sources{font-size:18px}
+@media(prefers-reduced-motion:reduce){.colonnes-axes b{transition:none}}
 @media (max-width:900px){.avec-arguments{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){
 .tete nav{margin-left:0;width:100%;justify-content:space-between;gap:0 14px;font-size:17px}
@@ -132,6 +147,7 @@ button.t0[aria-pressed=true]{background:#DCE8F8}button.t1[aria-pressed=true]{bac
 .grille th,.grille td{padding:0 7px;font-size:16px}.grille th{min-width:30px}.grille .ed{padding:0}.grille input,.grille select{font-size:16px;padding:0 7px}
 .gantt td,.gantt th{padding:0 8px;font-size:16px}.gantt input{padding:0 8px;font-size:16px;min-width:92px}.dessin{padding:18px 12px 8px}
 .empile thead{display:none}.empile tbody th,.empile tbody td{display:block;border:0;padding:2px 0;width:auto!important}.empile tbody tr{display:block;border-top:1px solid var(--l);padding:11px 0}.pale .empile{background:none}
+.empile td[data-t]::before{content:attr(data-t) "\00a0: ";color:var(--g)}
 .formule{font-size:19px;padding:10px 12px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

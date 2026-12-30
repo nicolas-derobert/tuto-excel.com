@@ -27,7 +27,7 @@
   }
   const general = v => {
     if (v === 0) return '0';
-    let s = Math.abs(v) >= 1e15 || Math.abs(v) < 1e-9 ? v.toExponential(5) : String(+v.toPrecision(10));
+    let s = Math.abs(v) >= 1e15 || Math.abs(v) < 1e-9 ? v.toExponential(5).toUpperCase().replace(/E([+-])(\d)$/, 'E$10$2') : String(+v.toPrecision(10));
     return s.replace('.', ',');
   };
   function affiche(v, f) {

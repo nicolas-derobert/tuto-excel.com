@@ -96,4 +96,23 @@
     }
     G.addEventListener('input', tracer); tracer();
   });
+
+  // ---- Histogramme avec un axe coupé ou non ----
+  qq('.axes').forEach(X => {
+    const I = qq('input', X), B = qq('[data-z]', X), dess = q('.colonnes-axes', X), dire = q('.dire', X); let zero = false;
+    const noms = qq('label', X).map(l => l.firstChild.textContent), fr = (v, n) => v.toLocaleString('fr-FR', { maximumFractionDigits: n });
+    function tracer() {
+      const V = I.map(i => Calcul.lire(i.value).v), ok = V.every(v => typeof v === 'number' && v > 0), ma = Math.max(...V), mi = Math.min(...V);
+      B.forEach(b => b.setAttribute('aria-pressed', (b.dataset.z === '1') === zero));
+      if (!ok || ma === mi) { dess.textContent = ''; dire.textContent = 'Écrivez trois nombres plus grands que 0, avec au moins une différence.'; return; }
+      const bas = zero ? 0 : Math.max(0, mi - (ma - mi) / 2), haut = v => (v - bas) / (ma - bas) * 100;
+      dess.textContent = '';
+      V.forEach((v, i) => { const d = document.createElement('div'), n = document.createElement('strong'), b = document.createElement('b'), t = document.createElement('span'), z = document.createElement('div'); n.textContent = fr(v, 2); b.style.height = haut(v) * .85 + '%'; z.append(n, b); t.textContent = noms[i]; d.append(z, t); dess.append(d); });
+      dess.dataset.bas = 'Axe : départ à ' + fr(bas, 2);
+      const g = V.indexOf(ma), p = V.indexOf(mi), r = haut(ma) / haut(mi);
+      dire.textContent = noms[g] + ' dépasse ' + noms[p] + ' de ' + fr((ma / mi - 1) * 100, 1) + '\u00a0%. ' + (zero || bas === 0 ? 'Les hauteurs des barres respectent cet écart.' : 'Avec cet axe, sa barre est pourtant ' + fr(r, 1) + ' fois plus haute.');
+    }
+    B.forEach(b => b.addEventListener('click', () => { zero = b.dataset.z === '1'; tracer(); }));
+    X.addEventListener('input', tracer); tracer();
+  });
 })();
