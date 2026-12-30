@@ -151,7 +151,10 @@ button.t0[aria-pressed=true]{background:#DCE8F8}button.t1[aria-pressed=true]{bac
 .formule{font-size:19px;padding:10px 12px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{.tete nav,.aide,.suite,.retablir,.evite{display:none}}
+.pub{padding-top:40px;padding-bottom:40px}.pub>div{border:1px solid var(--l);padding:10px 0 14px;text-align:center}.pub p{margin:0 auto 8px;font-size:14px;line-height:1.3;color:var(--g)}.pub ins{display:inline-block;width:300px;height:250px;vertical-align:top}
+@media(min-width:820px){.pub ins{width:728px;height:90px}}
+.pub:has(ins[data-ad-status=unfilled]){display:none}
+@media print{.pub,.tete nav,.aide,.suite,.retablir,.evite{display:none}}
 .feuille:not(.avec-arguments){max-width:900px}.defile{position:relative}
 .etapes img{max-height:360px;width:auto}
 .saisie{resize:none;overflow:hidden;display:block;overflow-wrap:anywhere;font-family:inherit;font-size:inherit;color:inherit;line-height:28px}
