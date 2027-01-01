@@ -16,11 +16,12 @@
     return T;
   }
   const format = (g, a, d) => { const k = a.replace(/\d/g, ''); const f = (g.fmt || {})[a] || (g.fmt || {})[k]; if (f) return f; const l = C.lire(d[a]); return l.f; };
-  function html(g, id) {
+  // x : les données d'un exercice corrigé, s'il y en a un
+  function html(g, id, x) {
     const d = donnees(g), val = C.feuille(d, g.nl, g.nc, g.noms), sel = aFor(g), T = teintes(g, d, sel, -1);
     // Largeur de colonne : assez pour le plus long texte de toutes les variantes
     const long = k => { let m = 0; for (let v = 0; v < (g.v ? g.v.length : 1); v++) { const D = donnees(g, v), V = C.feuille(D, g.nl, g.nc, g.noms); for (let r = 1; r <= g.nl; r++) { const a = C.num2col(k) + r; const t = C.affiche(V[a], format(g, a, D)); m = Math.max(m, t.length * (t[0] === '=' ? 1.12 : 1)); } } const w = (g.w || [])[k - 1] || 0, liste = Object.keys(g.sel || {}).some(a => a.replace(/\d/g, '') === C.num2col(k)); return !m ? Math.min(w, 60) : liste ? w : Math.max(56, Math.round(m * 8.6 + 28)); };
-    let o = `<div class="feuille${g.a ? ' avec-arguments' : ''}" id="${id}" data-g="${h(JSON.stringify(g))}">`;
+    let o = `<div class="feuille${g.a ? ' avec-arguments' : ''}${x ? ' exo' : ''}" id="${id}" data-g="${h(JSON.stringify(g))}"${x ? ` data-x="${h(JSON.stringify(x))}"` : ''}>`;
     if (g.v) o += `<div class="bascule" role="group" aria-label="${h(g.vt || 'Choisir un exemple')}">${g.v.map((v, i) => `<button type="button" data-v="${i}" aria-pressed="${!i}">${h(v.n)}</button>`).join('')}</div>`;
     o += `<div class="cadre"><div class="barre"><span class="adr" aria-hidden="true">${sel}</span><span class="fx" aria-hidden="true">fx</span>`;
     if (g.a) o += `<span class="parts">=${g.fn}(${g.a.map((x, i) => `<button type="button" class="t${i % NP}" data-a="${i}" aria-pressed="false" title="${h(x.n)}">${h(x.t)}</button>`).join('<i>;</i>')})</span>`;
@@ -43,7 +44,9 @@
     }
     o += '</tbody></table></div></div>';
     if (g.a) o += `<ol class="arguments">${g.a.map((x, i) => `<li><button type="button" class="t${i % NP}" data-a="${i}" aria-pressed="false"><strong>${i + 1}. ${h(x.n)}</strong> <span>${h(x.x)}</span></button></li>`).join('')}</ol>`;
-    o += `<div class="sous"><p class="dire">${h((g.v && g.v[0].x) || g.x || '')}</p><button type="button" class="retablir" hidden>Rétablir l’exemple</button></div></div>`;
+    if (x) o += `<div class="corrige"><div class="boutons"><button type="button" class="verifier">Vérifier ma formule</button><button type="button" class="indice">Un indice</button><button type="button" class="solution">Voir la solution</button></div><p class="retour" role="status"></p></div>`;
+    o += `<div class="sous"><p class="dire">${h((g.v && g.v[0].x) || g.x || '')}</p><button type="button" class="voir-pas" aria-expanded="false" hidden>Voir le calcul pas à pas</button><button type="button" class="retablir" hidden>${x ? 'Recommencer' : 'Rétablir l’exemple'}</button></div>`;
+    o += `<div class="pas" hidden><p class="pas-titre"></p><ol aria-live="polite"></ol><div class="boutons"><button type="button" class="suivant">Étape suivante</button><button type="button" class="tout">Tout afficher</button><button type="button" class="fermer">Fermer</button></div></div></div>`;
     return o;
   }
   G.Feuille = { html, donnees, aFor, teintes, format, editable };

@@ -56,9 +56,11 @@
 
   // ---- Lecture d'une formule ----
   const RE = /\s*(?:("(?:[^"]|"")*")|(\d+(?:,\d+)?)|(\$?[A-Z]{1,2}\$?\d+(?![\w(]))|(\$?[A-Z]{1,2}:\$?[A-Z]{1,2}(?![\w(]))|([A-Za-zÀ-ÿ_][\wÀ-ÿ.]*)|(<>|<=|>=|[-+*/^&=<>():;%]))/y;
+  // Hors des guillemets, Excel ne distingue pas b2 et B2, somme et SOMME
+  const maj = s => s.replace(/"(?:[^"]|"")*"?|[^"]+/g, m => m[0] === '"' ? m : m.toUpperCase());
   function jetons(s) {
     const L = []; RE.lastIndex = 0; let p = 0;
-    s = s.replace(/[\u00a0\u202f]/g, ' ').trimEnd();
+    s = maj(s.replace(/[\u00a0\u202f]/g, ' ').trimEnd());
     while (p < s.length) {
       RE.lastIndex = p; const m = RE.exec(s);
       if (!m) jette('#NOM?');
@@ -213,8 +215,8 @@
     FORMULETEXTE: (A, c) => { const r = A[0](); if (!r || !r.ref) jette('#N/A'); const s = c.d[num2col(r.ref[1]) + r.ref[0]]; return typeof s === 'string' && s[0] === '=' ? s : jette('#N/A'); }
   };
 
-  // Calcule toute la feuille. d : { A1: 'texte', B1: '=A1' }
-  function feuille(d, nl, nc, noms) {
+  // Prépare le calcul d'une feuille. d : { A1: 'texte', B1: '=A1' }
+  function prepare(d, nl, nc, noms) {
     const memo = {}, deb = {}, N = {}; for (const k in noms || {}) N[k.toUpperCase()] = noms[k];
     const c = { d, nl, nc, noms: N, lit: (r, k) => { const a = num2col(k) + r; const v = calc(a); return v && v.arr ? v.arr[0][0] : v; } };
     const calc = a => {
@@ -225,15 +227,25 @@
     };
     for (const a in d) if (typeof d[a] === 'string' && d[a][0] === '=') { const v = calc(a); if (v && v.arr) { const [r, k] = adr(a); v.arr.forEach((L, i) => L.forEach((x, j) => { if (i || j) deb[num2col(k + j) + (r + i)] = x; })); } }
     for (const a in deb) if (!(a in d) || d[a] === '') memo[a] = deb[a];
+    return { c, calc };
+  }
+  // Calcule toute la feuille
+  function feuille(d, nl, nc, noms) {
+    const { calc } = prepare(d, nl, nc, noms);
     const o = {}; for (let r = 1; r <= nl; r++) for (let k = 1; k <= nc; k++) { const a = num2col(k) + r; const v = calc(a); o[a] = v && v.arr ? v.arr[0][0] : v; } return o;
+  }
+  // Valeur d'un morceau de formule placé dans la feuille, tableau compris : pour le calcul pas à pas
+  function evalue(s, d, nl, nc, noms) {
+    const { c } = prepare(d, nl, nc, noms);
+    try { const v = valeur(analyse(s)(c), c); return v === undefined ? null : v; } catch (e) { if (!e || !e.err) throw e; return e; }
   }
   // Plages citées par une formule, dans l'ordre, pour les couleurs
   function plages(s, noms) {
-    if (typeof s !== 'string' || s[0] !== '=') return []; const L = []; let m; const re = /"(?:[^"]|"")*"|\$?([A-Z]{1,2})\$?(\d+)(?::\$?([A-Z]{1,2})\$?(\d+))?(?![\w(])|[A-Za-zÀ-ÿ_][\wÀ-ÿ.]*/g;
+    if (typeof s !== 'string' || s[0] !== '=') return []; s = maj(s); const L = []; let m; const re = /"(?:[^"]|"")*"|\$?([A-Z]{1,2})\$?(\d+)(?::\$?([A-Z]{1,2})\$?(\d+))?(?![\w(])|[A-Za-zÀ-ÿ_][\wÀ-ÿ.]*/g;
     const N = {}; for (const k in noms || {}) N[k.toUpperCase()] = noms[k];
     while ((m = re.exec(s))) { if (m[1]) { const k = [+m[2], col2num(m[1]), +(m[4] || m[2]), col2num(m[3] || m[1])]; if (!L.some(x => x.join() === k.join())) L.push(k); } else if (N[m[0].toUpperCase()]) for (const k of plages('=' + N[m[0].toUpperCase()].replace(/^=/, ''), {})) if (!L.some(x => x.join() === k.join())) L.push(k); }
     return L;
   }
-  G.Calcul = { feuille, affiche, lire, plages, num2col, col2num, adr, serie, dateDe };
+  G.Calcul = { feuille, affiche, lire, plages, num2col, col2num, adr, serie, dateDe, jetons, evalue, fonctions: Object.keys(FN) };
   if (typeof module !== 'undefined') module.exports = G.Calcul;
 })(typeof window !== 'undefined' ? window : globalThis);
